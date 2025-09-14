@@ -7692,7 +7692,7 @@
   <chapter>
     <title>США</title>
 
-    <section>
+    <section xml:id="sec_usa_hawaii">
       <title>Гавайи</title>
 
       <section>
@@ -12324,10 +12324,10 @@
         <para>Зоопарк в Сиэтле очень хороший. Много редких животных, и условия
         обитания для них созданы максимально напоминающие природные. В этом
         проблема - в природе большинство животных привыкло прятаться. И,
-        подходя к очередному шикарному вольеру, невольно вспоминаешь "Видишь
+        подходя к очередному шикарному вольеру, невольно вспоминаешь: "Видишь
         суслика? - Нет. - И я не вижу. А он есть." (С) "ДМБ". Территория
-        большая, за несколько часов охватить всё не представляется возможным.
-        </para>
+        большая, за несколько часов охватить всё не представляется
+        возможным.</para>
 
         <para>Летом в будние дни парковки обычно не переполнены. Паркоматы по
         кредитной карточке могут не работать, и остаётся единственный способ
@@ -12380,8 +12380,8 @@
         </figure>
 
         <figure xml:id="pic_usa_seattle_zoo_5">
-          <title>Такие шикарные аппартаменты для такого невзрачного
-          свинтуса</title>
+          <title>Такие шикарные аппартаменты, а свинтус худющий как
+          велосипед</title>
 
           <mediaobject>
             <imageobject>
@@ -12392,11 +12392,23 @@
         </figure>
 
         <figure xml:id="pic_usa_seattle_zoo_6">
-          <title>На зверей посмотреть, себя показать...</title>
+          <title>На людей посмотреть, себя показать... (С) Салтыков
+          Щедрин</title>
 
           <mediaobject>
             <imageobject>
               <imagedata fileref="usa/seattle/zoo/20250822_112829.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_zoo_61">
+          <title>Максимально комфортные условия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/zoo/20250822_113929.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
@@ -12471,6 +12483,227 @@
         <para>Зоопарк больше и лучше, чем видно на фотках. Было мало времени,
         не все звери были на виду, и происходила выдрочка в связи с нарушенным
         тонким душевным равновесием.</para>
+      </section>
+
+      <section>
+        <title>Китайгород и набережная</title>
+
+        <para>Эта поездка в Сиэтл была не запланированнаяя, а в результате
+        задержки рейса на Гавайи (<xref linkend="sec_usa_hawaii"/>) 5 августа
+        2025 года. Рейс задержали на 6 часов, принять багаж отказались,
+        сказав, что это возможно только за 4 часа до вылета. С трудом нашли
+        камеру хранения в аэропорту, заплатили $50 за сбережение сумок, и
+        поехали на электричке Link Light Rail в город погулять. Поездка на
+        электричке стоит $6 на весь день (или $3 один раз в одном
+        направлении), на линии очень много полицейских и другого персонала в
+        форме, но билеты ни разу никто не проверял.</para>
+
+        <figure xml:id="pic_usa_seattle_china_1">
+          <title>Реклама ВПН в общественном транспорте США: "Борись за свободу
+          думать"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/005_usa_seattle_china_vpn.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_2">
+          <title>Примерный маршрут прогулки - карта Гугл</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/001_usa_seattle_chinatown_map.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Вышли на станции Китайгород (Chinatown), сфотографировались
+        напротив главных городских ворот, купили кофе с булочками на вынос в
+        киоске-окошке Китайгорода, не дали чаевых, а нам за это не дали
+        салфетки. После этого пошли смотреть в супермаркет, что едят
+        китайцы.</para>
+
+        <figure xml:id="pic_usa_seattle_china_3">
+          <title>Китайгород</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/010_usa_seattle_china_gate.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_4">
+          <title>Настоящая китайская еда</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/020_usa_seattle_china_foodhall.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_5">
+          <title>Живые морепродукты</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/030_usa_seattle_china_foodhall_crab.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_6">
+          <title>"Вы продоёте рыбов?" ― "нет, просто показываю" ― "красивое…"
+          (С) "Мемы про котов (по ржать)"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/050_usa_seattle_china_foodhall_fish.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_7">
+          <title>О, это уже поинтереснее - свиная кровь</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/060_usa_seattle_china_foodhall_blood.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_8">
+          <title>Для меня Юкка - это высокий белый цветок. Оказывается, её
+          едят!</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/070_usa_seattle_china_foodhall_yukka.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_9">
+          <title>"Я не ем грибы - я им вчера обещал их не есть" (С)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/080_usa_seattle_china_foodhall_mashrooms.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_10">
+          <title>В каменных джунглях зелёный сад с водопадом - UPS на свой
+          юбилей построили</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/090_usa_seattle_ups_garden.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_11">
+          <title>Среди городской суеты - водичка журчит, рядом бомжики на
+          лавочках воняют, лепота!</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/095_usa_seattle_ups_garden_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_12">
+          <title>Возле мемориала погибшим пожарным - пожарный гидрант</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/100_usa_seattle_fireman.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_13">
+          <title>1890 год - ну очень старое здание по меркам тихоокеанского
+          побережья США</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/110_usa_seattle_old_building.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_14">
+          <title>Лук. Я его потрогал, потом руки неприятно пахли. На заднем
+          плане - чёрный Центр Коламбия, самый высокий небоскрёб Сиэтла
+          </title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/120_usa_seattle_onion.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_15">
+          <title>Дизайнеры парка предусмотрели защиту от палящего солнца, от
+          осадков и от ветра</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/130_usa_seattle_coast_branches.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_16">
+          <title>Паромный терминал</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/140_usa_seattle_ferry_terminal.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattle_china_17">
+          <title>Вид на набережную</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattle/chinatown/150_usa_seattle_costal_view.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Прогулялись, поели мороженого, и обратно в горку, на электричку
+        и в аэропорт. Сиэтл город прикольный, красивый, много интересного; но
+        грязный... И это портит всё впечатление. И много бездомных. И много
+        неадекватов.</para>
       </section>
     </section>
 
