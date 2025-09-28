@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<book version="5.1" xmlns="http://docbook.org/ns/docbook"
+<book version="5.1" xml:lang="ru" xmlns="http://docbook.org/ns/docbook"
       xmlns:xlink="http://www.w3.org/1999/xlink"
       xmlns:xila="http://www.w3.org/2001/XInclude/local-attributes"
       xmlns:xi="http://www.w3.org/2001/XInclude"
@@ -9,7 +9,7 @@
       xmlns:html="http://www.w3.org/1999/xhtml"
       xmlns:db="http://docbook.org/ns/docbook">
   <info>
-    <title>Путешествия</title>
+    <title xml:lang="ru">Путешествия</title>
 
     <author>
       <personname><firstname>Алексей</firstname><surname>Балабай</surname></personname>
@@ -4400,7 +4400,7 @@
         </figure>
       </section>
 
-      <section>
+      <section xml:id="sec_nordic_longyear_noth_pole">
         <title>Музей покорителей Северного полюса</title>
 
         <figure xml:id="pic_longyear_78">
@@ -5742,6 +5742,994 @@
             </imageobject>
           </mediaobject>
         </figure>
+      </section>
+    </section>
+
+    <section>
+      <title>Осло</title>
+
+      <section>
+        <title>Дата</title>
+
+        <para>Поездка была 19 - 20 октября 2024 года.</para>
+      </section>
+
+      <section>
+        <title>Маршрут</title>
+
+        <para>Поздний прилёт 19 октября, прогулка по ночной центральной
+        пешеходной улице Karl Juhans, ужин в отеле (ужин и завтрак были
+        включены в стоимость). В норвежских отелях питание очень достойное, с
+        элементами национального колорита, например коричневый сыр брюнуст со
+        вкусом варёной сгущенки.</para>
+
+        <para>На следующий день:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>рано утром - прогулка по крепости Акерсхус и её
+            окрестностям</para>
+          </listitem>
+
+          <listitem>
+            <para>тур на электрокатамаране по фьорду</para>
+          </listitem>
+
+          <listitem>
+            <para>посещение оперного театра с гидом</para>
+          </listitem>
+
+          <listitem>
+            <para>музей Мунка</para>
+          </listitem>
+
+          <listitem>
+            <para>дневная прогулка по центральной улице к королевскому
+            дворцу</para>
+          </listitem>
+
+          <listitem>
+            <para>дерево Осло</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Темнеет намного раньше, а светает - позже, чем по другую сторону
+        Балтийского моря. Низкая облачность, часто мелкий дождь, переходящий в
+        снег; на берегу иногда ветрено.</para>
+
+        <figure xml:id="pic_oslo_1">
+          <title>Осло на карте Гугл</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/005_oslo_map.png" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Из аэропорта и обратно в аэропорт добирался экспрессом. Билеты
+        прямо на перроне в аэропорту, взял туда и обратно.</para>
+
+        <figure xml:id="pic_oslo_2">
+          <title>Экспресс из аэропорта, быстрый и пустой</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241019_183623.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_3">
+          <title>Вид из окна гостиницы. Скандинавская классика, или это мне
+          так везёт?</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/007_oslo_hotel_view.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Пешеходная улица Karl Juhans</title>
+
+        <para>Центральная пешеходная улица Karl Juhans начинается от площади у
+        железнодорожного вокзала и заканчивается у королевского дворца.</para>
+
+        <figure xml:id="pic_oslo_4">
+          <title>Центральный железнодорожный вокзал Осло</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241019_191931.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_5">
+          <title>Кисенька перед вокзалом</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/010_oslo_tiger_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_6">
+          <title>Большая кися</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/020_oslo_tiger_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_7">
+          <title>Молот перед вокзалом. Серпа нет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/030_oslo_hammer.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_8">
+          <title>Суровые люди с нордическим характером сидят на открытой
+          террасе и пьют пиво. Обогреватели выключены</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/040_oslo_bar.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_9">
+          <title>Часы наручные в ассортименте</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/050_oslo_watches.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_10">
+          <title>Кафедральный собор</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/060_oslo_cathedral.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_11">
+          <title>Здания красивые и похожие</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/070_oslo_night_buildings.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_12">
+          <title>Парламент</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/080_oslo_parlament.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_13">
+          <title>Конец октября - предпраздничное настроение. Скоро день всех
+          святых Хэллоуин, только при чём здесь святые - непонятно</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/090_oslo_hellowin.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_14">
+          <title>Норвежский национальный театр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/100_oslo_theater.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_15">
+          <title>(Де)монстрация. "Израиль - террорист! Нетаньяху -
+          террорист!"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/110_oslo_monstracia.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_16">
+          <title>Королевский дворец</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/120_oslo_king_palace.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Крепость Акерсхус</title>
+
+        <para>Крепость Акерсхус расположена на небольшом мысе, выдающемся в
+        Осло-фьорд. Изначально, в конце XIII века, был построен замок Акерсхус
+        - первое каменное здание в Осло. В XVII веке замок был обнесен
+        крепостной стеной и перестроен в лучших традициях Ренессанса.</para>
+
+        <para>Замок выдерживал осады и ни разу не был взят. В 1940 году был
+        оставлен без боя, когда немецкие войска вошли в Осло. Разными режимами
+        власти использовался как тюрьма. Сейчас вход на территорию крепости
+        открыт, посещение музеев платное.</para>
+
+        <figure xml:id="pic_oslo_17">
+          <title>Перед крепостью стоит "Слава на костылях". В крепости - штаб
+          вооруженных сил Норвегии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/200_oslo_slava_na_kostilyah.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_18">
+          <title>Вход в крепость через мост над дорогой</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/210_oslo_bridge_to_kastle.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_19">
+          <title>Внутренний двор крепости. Раннее утро, будочка для почётного
+          караула пуста</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/220_oslo_inside_castle.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_20">
+          <title>Береговая батарея</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/230_oslo_cannon_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_21">
+          <title>"Они ставят пушку. Зачем? А, они будут стрелять!" (С) М\ф
+          "Остров сокровищ", капитан Смоллет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/240_oslo_cannon_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_22">
+          <title>Артиллерийская позиция с видом на Осло-фьорд</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/250_oslo_cannon_3.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_23">
+          <title>"А можно фото в цвете?" - "Это фото в цвете"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/260_oslo_color.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_24">
+          <title>Золотая осень на территории замка радует яркими красками
+          после морской серости</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/265_olso_color_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_25">
+          <title>В этих двух башнях вручают Нобелевскую премию мира. Городская
+          ратуша</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/270_oslo_radhus_view.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Электрокатамаран</title>
+
+        <para>Город Осло расположен в конце глубоко вонзившегося меж скал
+        Осло-фьорда. На островках фьорда, прямо у самой воды, стоят красочные
+        домики - знаменитые норвежские дачи. По этому фьорду можно покататься
+        на электрокатамаране. Прогулка занимает около двух часов, бронируется
+        и оплачивается на сайте. Катамаран отправляется от причала напротив
+        оперного театра. Можно скачать на телефон приложение с аудиогидом,
+        который расскажет о достопримечательностях, мимо которых проходит
+        катамаран; уделит внимание движению сопротивления и событиям Второй
+        Мировой войны. Дания была оккупирована немцами за 1 день, Швеция
+        сохраняла условный нейтралитет, а Норвегия сражалась по-настоящему.
+        Экологичный малошумный электрокатамаран провезет по водам, где,
+        правда, значительно южнее во фьорде, лежит потопленный норвежцами
+        тяжелый крейсер "Блюхер"; из него до сих пор сочатся нефтепродукты в
+        воду этого же фьорда. На берегу, по пути к музею современного
+        искусства, стоит якорь "Блюхера".</para>
+
+        <figure xml:id="pic_oslo_26">
+          <title>Электрокатамаран на приколе</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/310_oslo_katamaran.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_27">
+          <title>Катамараны хороши простором внутри. Есть буфет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/320_oslo_lkatamaran_inside.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_28">
+          <title>Фото с флагом. На сей раз норвежский</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/330_oslo_flag.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_29">
+          <title>Норвежцы очень любят сауны. Плавучие сауны в центре
+          города</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/340_oslo_sauna.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В своей любви к саунам норвежцы схожи с финнами (<xref
+        linkend="pic_helsinki_sauna"/>). У датчан сауны не особо
+        популярны.</para>
+
+        <figure xml:id="pic_oslo_30">
+          <title>Катамаран проходит мимо музея Мунка и какой-то груды стекла в
+          стиле модерн</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/350_oslo_munk_glass.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_31">
+          <title>С другого ракурса груда стекла превращается в парусные
+          корабли</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/360_oslo_glass_rakurs.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_32">
+          <title>Вид на замок с моря</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/370_oslo_castle_seaview.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_33">
+          <title>Яхта</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/380_oslo_yaht.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_34">
+          <title>Музей современного искусства</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/390_oslo_modern_art.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_35">
+          <title>Кажется, у лайнера внутри оперный театр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/400_oslo_opera_ship.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_36">
+          <title>Яхт-клуб</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/410_oslo_yaht_club.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Маленькая Норвегия - родина великих
+        исследователей-мореплавателей. О Нансене и Амундсене писал <xref
+        linkend="sec_nordic_longyear_noth_pole"/> - корабль "Фрам" Нансена в
+        музее в Осло. Рядом - музей "Кон-Тики" Тура Хейердала; на этом плоту
+        он пытался доказать, что Полинезия могла быть заселена миграцией
+        народов с территории Южной Америки. Традиционную теорию заселения
+        Полинезии описывал здесь: <xref linkend="sec_usa_hawaii_poli"/> и
+        <xref linkend="sec_usa_hawaii_poli_fidji"/>.</para>
+
+        <figure xml:id="pic_oslo_37">
+          <title>Музей корабля "Фрам" - на нём совершали свои подвиги Нансен и
+          Амундсен. Чуть подальше - "Кон Тики"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/420_oslo_fram.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_38">
+          <title>Норвежские дачи у моря - "дорого-богато"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/430_oslo_dacha_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_39">
+          <title>В глубине фьорда высокой волны не бывает. Не знаю насчет
+          наводнений - город Осло иногда затапливает в паводок</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/440_oslo_dacha_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_40">
+          <title>Маяк</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/450_oslo_lighthouse.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Опера</title>
+
+        <para>Оперный театр находится на берегу, напротив железнодорожного
+        вокзала. Здание новой современной постройки, спроектировано чтобы
+        впечатлять. Можно подняться на крышу по покатым склонам и посмотреть
+        на город с высоты; можно зайти внутрь погреться и купить сувениры;
+        можно приобрести на сайте экскурсию (на английском) по театру с гидом.
+        Идея сходить на спектакль как-то в голову не приходила.</para>
+
+        <para>Заказал экскурсию в субботу вечером на воскресенье днём. Внутри
+        здание оперы большое, но точка сбора экскурсий обозначена, возле
+        сувенирного магазина. Гид во вступительном слове рассказывает о
+        здании, упоминает о музее Мунка и несколько раз говорит это имя с
+        правильным норвежским произношением, просит уважать местные правила и
+        не фотографировать даже на улицах лица посторонних, и потом ведет по
+        переходам театра в главный зал - это территория, доступная посетителям
+        представлений. После этого группу ведут в производственные помещения,
+        и в ходе этой части экскурсии просят не фотографировать. Гид постоянно
+        подчёркивает, что театр - это производство, дорогое и сложное.
+        Проводят сквозь помещения, где хранятся костюмы - идешь среди полчищ
+        крыс "Щелкунчика" и лебёдушек "Лебединого озера". По корридорам бегают
+        маленькие лебёдушки: их тренировка и выращивание - это тоже часть
+        производственного процесса. Посещают сцены, их три в театре, но не
+        всякий раз все доступны для экскурсий. На сцене объясняют, как
+        происходит смена декораций: здесь сцена не крутится, а опускается -
+        поднимается. Понимаешь, насколько все декорации огромные, и какая это
+        сложная технически задача - их соорудить, а потом быстро сменить.
+        Швейные мастерские шьют новые наряды и чинят существующие. Постановка
+        нового спектакля требует больших трудозатрат и финансирования - без
+        денег окультуривание не работает.</para>
+
+        <figure xml:id="pic_oslo_41">
+          <title>Опера</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/510_oslo_opera.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_42">
+          <title>Опера. Вид с крыши</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/520_oslo_opera_top.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_43">
+          <title>Для кого-то - туристическая достопримечательность, а она тут
+          живёт</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/530_oslo_opera_gul.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_44">
+          <title>"Что мне надеть? Посмотри, в чём люди на улице ходят"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/540_oslo_opera_dress.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_45">
+          <title>Взгляд из оперы на окружающий мир</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/550_oslo_opera_inside.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_46">
+          <title>Главный зрительный зал</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/560_oslo_opera_zala.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_47">
+          <title>Я в опере</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/570_oslo_opera_zala_me.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_48">
+          <title>Современная опера - это производство. Не массовое, единичное
+          - поэтому дорогое</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/580_oslo_opera_fabrica.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_49">
+          <title>Навыки нужны специальные - приходится шить то щелкунчика, то
+          оловянного солдатика</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/590_oslo_opera_su.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_50">
+          <title>Оперные сувениры</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/600_oslo_opera_suvenir.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Мунк</title>
+
+        <para>Из Википедии: Э́двард Мунк (норв. Edvard Munch; 12 декабря 1863,
+        Лётен, Хедмарк — 23 января 1944, Экелю, близ Осло) — норвежский
+        живописец и график, один из первых представителей экспрессионизма,
+        самым узнаваемым образом которого стала картина "Крик". Его творчество
+        охвачено мотивами смерти, одиночества, но при этом и жаждой
+        жизни.</para>
+
+        <para>Самый известный норвежский художник (я других не знаю). Его
+        творчеству посвящён музей в Осло, около оперного театра.</para>
+
+        <figure xml:id="pic_oslo_51">
+          <title>Музей Мунка, вид с крыши оперного театра</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/700_oslo_munk.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Картина "Крик" (по-норвежски "скрик") написана в трёх вариантах,
+        есть вариант в цвете. Все три варианта по очереди экспонируются в
+        музее, при этом не цветной рисунок лучше переносит свет, и его
+        выставляют на большее время, чем цветную работу. Картина близко к
+        началу экспозиции, на нижнем этаже, в огороженной зоне с охранником и
+        специальным освещением.</para>
+
+        <figure xml:id="pic_oslo_52">
+          <title>Э. Мунк, "Крик"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/710_oslo_munk_skrik.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_53">
+          <title>Как же я понимаю персонажа</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/720_oslo_munk_skrik_me.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_54">
+          <title>Пример другой работы Э. Мунка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/730_oslo_munk_other.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_55">
+          <title>Инсталляции и перформансы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/740_oslo_munk_performance.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>С верхних этажей музея открывается прекрасный вид на Осло -
+        возможность посмотреть на город будущего.</para>
+      </section>
+
+      <section>
+        <title>Город будущего</title>
+
+        <figure xml:id="pic_oslo_56">
+          <title>В старой части - эклектика стилей</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/800_oslo_street.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_57">
+          <title>Можно встретить девочку, сидящую под дождём</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/810_oslo_girl.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_58">
+          <title>А может встретиться и конь, да не только памятник, а
+          настоящий, в пальто!</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/820_oslo_horse.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_59">
+          <title>"Я привык грудью встречать своих врагов!" - "Конечно, свой
+          куцый хвост вы не покажете никому!" (С) М\ф "Пёс в сапогах"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/830_oslo_lion.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_60">
+          <title>Но в новых районах всё меняется. Здесь архитекторы дали волю
+          фантазии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/840_oslo_new_region.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_61">
+          <title>"Ну чем бы ещё удивить... А давайте построим дырку!"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/850_oslo_dirka.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_62">
+          <title>Или построим балкон на полквартала</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/860_oslo_balkon.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_63">
+          <title>И висячие сады - чтоб Семирамида обзавидовалась</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/870_oslo_semiramida.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_64">
+          <title>Вид с крыши оперы на привокзальную площадь</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241020_115529.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_65">
+          <title>Окрестности оперного театра, обзор с его крыши</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241020_120005.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_66">
+          <title>Скульптура на воде</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241020_120559.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_67">
+          <title>Городские кварталы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241020_124247.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_68">
+          <title>Чудище обло, озорно, огромно, стозевно и строяй</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241020_124257.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_69">
+          <title>Вид с верхних этажей музея Мунка на оперный театр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241020_144534.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_70">
+          <title>Космонавты из Данского банка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241020_160853.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_71">
+          <title>Дерево Осло. Говорят, вечером светится красиво. Не
+          впечатлило, не рекомендую. И райончик странный, с непонятными
+          личностями, хоть и никто не приставал</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241020_161701.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_oslo_72">
+          <title>Катамаран, Опера и Мунк</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="nordic/oslo/20241019_203851.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Будущее наступило, и сделано оно из норвежской нефти.</para>
       </section>
     </section>
   </chapter>
@@ -9606,7 +10594,7 @@
           </figure>
         </section>
 
-        <section>
+        <section xml:id="sec_usa_hawaii_poli_fidji">
           <title>Фиджи</title>
 
           <para>Освоение Полинезии её нынешними обитателями началось из
