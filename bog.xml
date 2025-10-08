@@ -25,17 +25,107 @@
   <chapter>
     <title>Дания</title>
 
+    <section>
+      <title>О стране</title>
+
+      <table>
+        <title>Дания. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Копенгаген (660 000 жителей, 2022 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>6 000 000 (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>43 094 км² (2 043 630 км² с островами)</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Датская крона, DKK. EUR/DKK - 7.5 (2025.09)</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$83 454, 10-й в мире (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Констируционная монархия</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Роскилле (Roskilde)</entry>
+
+              <entry>06.05.2025</entry>
+            </row>
+
+            <row>
+              <entry>Копенгаген за 15 минут</entry>
+
+              <entry>19.06.2025</entry>
+            </row>
+
+            <row>
+              <entry>Нуук, Гренландия</entry>
+
+              <entry>11-13.04.2025</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
     <section xml:id="sec_roskilde">
       <title>Роскилле (Roskilde)</title>
 
       <section>
-        <title>Дата</title>
+        <title>Дата и маршрут</title>
 
-        <para>Поездка была в воскресенье, 6 апреля 2025 года</para>
-      </section>
-
-      <section>
-        <title>Маршрут</title>
+        <para>Поездка была в воскресенье, 6 апреля 2025 года.</para>
 
         <para>Из Копенгагена проще всего добираться поездом с центрального
         вокзала. Поездка занимает около 30 минут, поезда ходят часто. Обратно
@@ -43,6 +133,17 @@
         кораблей викингов, до него от железнодорожной станции еще около 30
         минут пешком под горку по красивым улочкам и паркам; обратно,
         соответственно, в гору.</para>
+
+        <figure xml:id="pic_roskilde_map">
+          <title>Роскилле на карте Гугл</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Roskilde/roskilde_map.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
       </section>
 
       <section>
@@ -89,17 +190,6 @@
             <para>тусовка байкеров и обладателей ретро-автомобилей</para>
           </listitem>
         </itemizedlist>
-
-        <figure xml:id="pic_roskilde_map">
-          <title>Роскилле на карте Гугл</title>
-
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="denmark/Roskilde/roskilde_map.png"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
 
         <figure xml:id="pic_viking_ship">
           <title>Поднятие мачты по технологиям викингов</title>
@@ -553,7 +643,7 @@
             </mediaobject>
           </figure>
 
-          <figure xml:id="pic_cph_15_11">
+          <figure xlink:title="Эресуннская линия" xml:id="pic_cph_15_11">
             <title>Дорога в Швецию - туннель, переходящий в мост</title>
 
             <mediaobject>
@@ -1018,7 +1108,7 @@
       <title>Нуук, Гренландия</title>
 
       <section>
-        <title>Дата</title>
+        <title>Дата и маршрут</title>
 
         <para>Поездка была в апреле 2025 года, с 11 по 13 число. Из них 11 и
         13 были днями дороги, а собственно Нуук получилось посмотреть только
@@ -1034,10 +1124,6 @@
             </imageobject>
           </mediaobject>
         </figure>
-      </section>
-
-      <section>
-        <title>Маршрут</title>
 
         <para>Из Копенгагена проще всего добираться прямым рейсом авиакомпании
         Air Greenland в столицу Гренландии город Нуук (Nuuk, произносят как
@@ -1883,17 +1969,95 @@
     <title>Италия</title>
 
     <section>
+      <title>О стране</title>
+
+      <table>
+        <title>Италия. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Рим (2 780 000 жителей, 2023 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>58 800 000 (2023)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>302 073 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Евро, EUR</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$60 992, 30-й в мире (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Парламентская республика</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Болонья</entry>
+
+              <entry>07-08.06.2025</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <section>
       <title>Болонья</title>
 
       <section>
-        <title>Дата</title>
+        <title>Дата и маршрут</title>
 
         <para>Поездка была на выходные, 7-8 июня 2025 года, совпало с
         праздником Троицы и у католиков, и у православных.</para>
-      </section>
-
-      <section>
-        <title>Маршрут</title>
 
         <para>Прилетел в пятницу поздно вечером, можно даже сказать, в субботу
         утром. Аэропорт не большой и организованный. Из аэропорта до Болоньи
@@ -3384,10 +3548,98 @@
     <title>Норвегия</title>
 
     <section>
+      <title>О стране</title>
+
+      <table>
+        <title>Норвегия. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Осло (717 000 жителей, 2024 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>5 600 000 (2023)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>385 207 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Норвежская крона, NOK. EUR/NOK - 11.7 (2025.09)</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$103 446, 8-й в мире (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Конституционная монархия</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Лонгйир</entry>
+
+              <entry>29.06 - 02.07.2025</entry>
+            </row>
+
+            <row>
+              <entry>Осло</entry>
+
+              <entry>19-20.10.2024</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <section>
       <title>Лонгйир (Longyearbyen)</title>
 
       <section>
-        <title>Дата</title>
+        <title>Дата и маршрут</title>
 
         <para>Поездка была с 29 июня по 2 июля 2025 года. 29 июня и 2 июля -
         дни дороги, 30 июня - Лонгйир, 1 июля - морская прогулка к посёлку
@@ -3403,10 +3655,6 @@
             </imageobject>
           </mediaobject>
         </figure>
-      </section>
-
-      <section>
-        <title>Маршрут</title>
 
         <para>Город Лонгйир расположен на архипелаге Шпицберген. Шпицберген
         входит в состав Норвегии. Норвежское название Шпицбергена - Свальбард,
@@ -5749,13 +5997,9 @@
       <title>Осло</title>
 
       <section>
-        <title>Дата</title>
+        <title>Дата и маршрут</title>
 
         <para>Поездка была 19 - 20 октября 2024 года.</para>
-      </section>
-
-      <section>
-        <title>Маршрут</title>
 
         <para>Поздний прилёт 19 октября, прогулка по ночной центральной
         пешеходной улице Karl Juhans, ужин в отеле (ужин и завтрак были
@@ -6738,113 +6982,197 @@
     <title>Португалия</title>
 
     <section>
-      <title>Дата</title>
+      <title>О стране</title>
 
-      <para>Поездка была 7-10 мая 2025 года:</para>
+      <table>
+        <title>Португалия. Коротко о главном</title>
 
-      <itemizedlist>
-        <listitem>
-          <para>поздний прилёт 7 мая, поселение в гостинице ближе к
-          полуночи</para>
-        </listitem>
+        <tgroup cols="2">
+          <colspec align="center"/>
 
-        <listitem>
-          <para>8-9 мая - Лиссабон</para>
-        </listitem>
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
 
-        <listitem>
-          <para>10 мая - выселение из гостиницы, автобусный тур в Синтру,
-          поздний вылет</para>
-        </listitem>
-      </itemizedlist>
-    </section>
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
 
-    <section>
-      <title>Маршрут</title>
+          <tbody>
+            <row>
+              <entry>Столица</entry>
 
-      <para>Из аэропорта в город:</para>
+              <entry>Лиссабон (545 000 жителей, 2021 год)</entry>
+            </row>
 
-      <itemizedlist>
-        <listitem>
-          <para>метро - если гостиница в пешей доступности от станции
-          метрополитена. Билеты продаются в автомате перед входом в метро,
-          выгодно покупать билет на 1 день на общественный транспорт (метро,
-          автобус, трамвай). При выходе из таможенной зоны в аэропорт метро
-          направо, есть указатель, потом выйти на улицу из здания аэропорта и
-          сразу станция. Обычно есть указатели о станциях, до которых довезёт
-          поезд по данной колее, но для более лёгкой ориентации нужно
-          учитывать, что движение в метро левостороннее (по крайней мере на
-          зелёной и красной ветках)</para>
-        </listitem>
+            <row>
+              <entry>Население страны</entry>
 
-        <listitem>
-          <para>такси - при выходе из таможенной зоны в аэропорт повернуть
-          налево, есть указатель. По таксометру, около 15-20 евро в
-          зависимости от района города</para>
-        </listitem>
-      </itemizedlist>
+              <entry>5 600 000 (2023)</entry>
+            </row>
 
-      <para>По городу - ножками и общественным транспортом. Центральная часть
-      (площадь Коммерции, улица R. Augusta, площади Rossio, Figueira) -
-      достаточно ровная; собор Лиссабона, Алфама, замок святого Георгия -
-      крутые подъемы и спуски, но всё относительно не далеко. Очень много
-      предлагается экскурсий на открытых маленьких авто, но даже не узнавал
-      цены (<xref linkend="pic_cathedral_balcony"/>). По Алфаме бегают
-      трамвайчики, включая знаменитый маршрут 28, к замку везёт
-      автобус.</para>
+            <row>
+              <entry>Площадь</entry>
 
-      <para>В замостье, к башне Торри-ди-Белен, монастырю Жеронимуш
-      можно:</para>
+              <entry>92 225 км²</entry>
+            </row>
 
-      <itemizedlist>
-        <listitem>
-          <para>метро до Cais do Sodre, поездом с Cais do Sodre до Belem. Была
-          забастовка и поезда не ходили</para>
-        </listitem>
+            <row>
+              <entry>Валюта</entry>
 
-        <listitem>
-          <para>метро до Cais do Sodre, автобусом до Belem. Была забастовка и
-          в автобусы стояли огромные очереди</para>
-        </listitem>
+              <entry>Евро, EUR</entry>
+            </row>
 
-        <listitem>
-          <para>налево от площади Коммерции паромный причал Terreiro do Paço,
-          от него каждый час ходит желтый прогулочный кораблик, он делает
-          остановку в Belem. Там можно выйти, а потом сесть на следующий
-          кораблик, чтобы вернуться. Цена вопроса 24 евро</para>
-        </listitem>
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
 
-        <listitem>
-          <para>автобусный тур hop-on hop-off в Белем, около 22 евро</para>
-        </listitem>
+              <entry>$49 237, 40-й в мире (2024)</entry>
+            </row>
 
-        <listitem>
-          <para>метро до Cais do Sodre, потом пешком - реализовал на практике
-          в связи с забастовкой общественного транспорта, не рекомендую:
-          дорога через промзону, и далеко</para>
-        </listitem>
-      </itemizedlist>
+            <row>
+              <entry>Форма правления</entry>
 
-      <para>Синтра и мыс Рока - покупал автобусный тур.</para>
+              <entry>Президентско-парламентская республика</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
 
-      <para>Коротко о погоде: в городе жарко, на берегу ветрено и холодно; тот
-      случай, когда что бы не надел - всё равно не угадаешь. Синтра и мыс Рока
-      - ощутимо прохладнее.</para>
+      <table>
+        <title>Даты поездок</title>
 
-      <figure xml:id="pic_lisbon_map">
-        <title>Лиссабон на карте Гугл</title>
+        <tgroup cols="2">
+          <colspec align="center"/>
 
-        <mediaobject>
-          <imageobject>
-            <imagedata fileref="portugal/lisbon/lisbon_map.png" format="PNG"
-                       width="750"/>
-          </imageobject>
-        </mediaobject>
-      </figure>
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Лиссабон</entry>
+
+              <entry>07-10.05.2025</entry>
+            </row>
+
+            <row>
+              <entry>Синтра</entry>
+
+              <entry>10.05.2025</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
     </section>
 
     <section>
       <title>Лиссабон</title>
+
+      <section>
+        <title>Дата и маршрут</title>
+
+        <para>Поездка была 7-10 мая 2025 года:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>поздний прилёт 7 мая, поселение в гостинице ближе к
+            полуночи</para>
+          </listitem>
+
+          <listitem>
+            <para>8-9 мая - Лиссабон</para>
+          </listitem>
+
+          <listitem>
+            <para>10 мая - выселение из гостиницы, автобусный тур в Синтру,
+            поздний вылет</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Из аэропорта в город:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>метро - если гостиница в пешей доступности от станции
+            метрополитена. Билеты продаются в автомате перед входом в метро,
+            выгодно покупать билет на 1 день на общественный транспорт (метро,
+            автобус, трамвай). При выходе из таможенной зоны в аэропорт метро
+            направо, есть указатель, потом выйти на улицу из здания аэропорта
+            и сразу станция. Обычно есть указатели о станциях, до которых
+            довезёт поезд по данной колее, но для более лёгкой ориентации
+            нужно учитывать, что движение в метро левостороннее (по крайней
+            мере на зелёной и красной ветках)</para>
+          </listitem>
+
+          <listitem>
+            <para>такси - при выходе из таможенной зоны в аэропорт повернуть
+            налево, есть указатель. По таксометру, около 15-20 евро в
+            зависимости от района города</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>По городу - ножками и общественным транспортом. Центральная
+        часть (площадь Коммерции, улица R. Augusta, площади Rossio, Figueira)
+        - достаточно ровная; собор Лиссабона, Алфама, замок святого Георгия -
+        крутые подъемы и спуски, но всё относительно не далеко. Очень много
+        предлагается экскурсий на открытых маленьких авто, но даже не узнавал
+        цены (<xref linkend="pic_cathedral_balcony"/>). По Алфаме бегают
+        трамвайчики, включая знаменитый маршрут 28, к замку везёт
+        автобус.</para>
+
+        <para>В замостье, к башне Торри-ди-Белен, монастырю Жеронимуш
+        можно:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>метро до Cais do Sodre, поездом с Cais do Sodre до Belem.
+            Была забастовка и поезда не ходили</para>
+          </listitem>
+
+          <listitem>
+            <para>метро до Cais do Sodre, автобусом до Belem. Была забастовка
+            и в автобусы стояли огромные очереди</para>
+          </listitem>
+
+          <listitem>
+            <para>налево от площади Коммерции паромный причал Terreiro do
+            Paço, от него каждый час ходит желтый прогулочный кораблик, он
+            делает остановку в Belem. Там можно выйти, а потом сесть на
+            следующий кораблик, чтобы вернуться. Цена вопроса 24 евро</para>
+          </listitem>
+
+          <listitem>
+            <para>автобусный тур hop-on hop-off в Белем, около 22 евро</para>
+          </listitem>
+
+          <listitem>
+            <para>метро до Cais do Sodre, потом пешком - реализовал на
+            практике в связи с забастовкой общественного транспорта, не
+            рекомендую: дорога через промзону, и далеко</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Синтра и мыс Рока - покупал автобусный тур.</para>
+
+        <para>Коротко о погоде: в городе жарко, на берегу ветрено и холодно;
+        тот случай, когда что бы не надел - всё равно не угадаешь. Синтра и
+        мыс Рока - ощутимо прохладнее.</para>
+
+        <figure xml:id="pic_lisbon_map">
+          <title>Лиссабон на карте Гугл</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="portugal/lisbon/lisbon_map.png" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
 
       <section>
         <title>Площадь Коммерции, центр</title>
@@ -8680,18 +9008,114 @@
   <chapter>
     <title>США</title>
 
+    <section>
+      <title>О стране</title>
+
+      <table>
+        <title>США. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Вашингтон (690 000 жителей, 2020 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>340 000 000 (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>9 833 517 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Доллар США, USD</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$85 810, 11-й в мире (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Президентская республика</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Гавайи</entry>
+
+              <entry>05-15.08.2025</entry>
+            </row>
+
+            <row>
+              <entry>Каньон Антилопы</entry>
+
+              <entry>31.01.2025</entry>
+            </row>
+
+            <row>
+              <entry>Лас-Вегас</entry>
+
+              <entry>27.01 - 03.02.2025</entry>
+            </row>
+
+            <row>
+              <entry>Сиэтл, Сиэтльщина</entry>
+
+              <entry>июль и август 2025</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
     <section xml:id="sec_usa_hawaii">
       <title>Гавайи</title>
 
       <section>
-        <title>Дата</title>
+        <title>Дата и маршрут</title>
 
         <para>Поездка была с 5 по 15 августа 2025 года. 5 и 15 августа - дни
         дороги.</para>
-      </section>
-
-      <section>
-        <title>Маршрут</title>
 
         <para>Жили в Гонолулу, по дням активность распределилась следующим
         образом:</para>
@@ -12013,13 +12437,9 @@
       <title>Каньон Антилопы</title>
 
       <section>
-        <title>Дата</title>
+        <title>Дата и маршрут</title>
 
-        <para>Поездка была в пятницу, 31 января 2025 года</para>
-      </section>
-
-      <section>
-        <title>Маршрут</title>
+        <para>Поездка была в пятницу, 31 января 2025 года.</para>
 
         <para>Маршрут включал в себя:</para>
 
@@ -12320,13 +12740,9 @@
       <title>Лас-Вегас</title>
 
       <section>
-        <title>Дата</title>
+        <title>Дата и маршрут</title>
 
         <para>Поездка была с 27 января по 3 февраля 2025 года.</para>
-      </section>
-
-      <section>
-        <title>Маршрут</title>
 
         <para>Аэропорт Лас-Вегаса расположен очень близко к городу, поэтому
         такси стоит не дорого (меньше $50), и доставит прямо к отелю.</para>
@@ -14419,10 +14835,92 @@
     <title>Финляндия</title>
 
     <section>
+      <title>О стране</title>
+
+      <table>
+        <title>Финляндия. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Хельсинки (686 000 жителей, 2025 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>5 600 000 (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>338 145 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Евро, EUR</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$64 657, 24-й в мире (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Парламентская республика</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Хельсинки</entry>
+
+              <entry>29.11 - 01.12.2024</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <section>
       <title>Хельсинки</title>
 
       <section>
-        <title>Дата</title>
+        <title>Дата и маршрут</title>
 
         <para>Поездка была с 29 ноября (поздний прилёт) по 1 декабря 2024
         года.</para>
@@ -14437,10 +14935,6 @@
             </imageobject>
           </mediaobject>
         </figure>
-      </section>
-
-      <section>
-        <title>Маршрут</title>
 
         <para>Поздний прилёт в аэропорт, потом электричкой в город. Билеты
         продаются прямо на перроне в аэропорту, можно взять туда и обратно.
@@ -15585,17 +16079,701 @@
     <title>Швеция</title>
 
     <section>
-      <title>Стокгольм</title>
+      <title>О стране</title>
+
+      <table>
+        <title>Швеция. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Стокгольм (1 000 000 жителей, 2022 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>10 500 000 (2017)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>447 435 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Шведская крона, SEK. EUR/SEK - 11 (2025.09)</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$71 730, 17-й в мире (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Констируционная монархия</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Мальмё</entry>
+
+              <entry>12.10.2024</entry>
+            </row>
+
+            <row>
+              <entry>Стокгольм</entry>
+
+              <entry>22-24.11.2024</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <section>
+      <title>Мальмё</title>
 
       <section>
-        <title>Дата</title>
+        <title>Дата и маршрут</title>
 
-        <para>Поездка была 22-24 ноября 2024 года. Поздний прилёт в аэропорт
-        22 числа и поселение в гостиницу. Вечерний отлёт 24 числа.</para>
+        <para>Поездка была 12 октября 2024 года.</para>
+
+        <para>Мальмё - третий по величине город Швеции, его с Копенгагеном
+        соединяет "Эресуннская линия" - мост, искусственный остров и подводный
+        тоннель (<xref linkend="pic_cph_15_11"/>). На сложности, связанные со
+        строительством тоннеля, пошли по двум причинам:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>обеспечить беспрепятственный проход кораблям (хотя высота
+            пролета моста 57 метров для большинства достаточна)</para>
+          </listitem>
+
+          <listitem>
+            <para>обеспечить беспрепятственный заход на посадку и взлёт
+            самолётам копенгагенского аэропорта Каструп.</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Ехал на поезде из Копенгагена утром. Билет покупал прямо на
+        вокзале в автомате, купил сразу "туда и обратно". Людей много,
+        вспоминались толпы огородников в электричках из лихих девяностых;
+        особенно много людей с вещами садится в аэропорту, чтобы ехать в
+        Швецию. Поезда ходят часто. Ехать до центрального вокзала Мальмё.
+        Никокого паспортного контроля нет, билеты проверяли проходившие по
+        вагонам контролёры на обратном пути.</para>
+
+        <para>Наличные не нужны - везде расчёт карточкой. В первый момент цены
+        кажутся выше, чем в Копенгагене, но потом понимаешь, что шведская
+        крона - это не датская крона, а где-то на 20% дешевле.</para>
+
+        <figure xml:id="pic_sweden_malmo_1">
+          <title>Основные места, которые удалось посетить - карта Гугл</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/005_sveden_malmo_map.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
       </section>
 
       <section>
-        <title>Маршрут</title>
+        <title>Улицы и площади</title>
+
+        <para>Исторический центр города находится на острове, омываемом
+        каналом. Очень близко от железнодорожного вокзала.</para>
+
+        <figure xml:id="pic_sweden_malmo_2">
+          <title>Центральный железнодорожный вокзал Мальмё</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/007_sveden_malmo_central_station.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>На центральной площади:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>Городская ратуша - богато украшенное здание. Современный вид
+            приобрела в XIX веке, но строительство началось в XVI веке</para>
+          </listitem>
+
+          <listitem>
+            <para>Фонтан - украшен сложными фигурками, повествующих об истории
+            города от казней до символов ремёсел</para>
+          </listitem>
+
+          <listitem>
+            <para>Памятник королю Карлу X Густаву - правил с 1654 по 1660 ,
+            всё время воевал, причём на несколько фронтов, с переменным
+            успехом; к концу царствования вышел примерно на то же, с чего
+            начинал. Осаждал Копенгаген, к которому его конь стоит задом. Умер
+            от воспаления лёгких.</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_sweden_malmo_3">
+          <title>Ратуша и фонтан</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/010_sveden_malmo_ratusha.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_4">
+          <title>Ратуша с иного ракурса. Позади - церковь Петра</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/015_sveden_malmo_ratusha_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_5">
+          <title>Карл X Густа́в (швед. Karl X Gustav; 8 ноября 1622, Нючёпинг
+          — 13 февраля 1660, Гётеборг)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/020_sveden_malmo_karl_x_gustav.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_6">
+          <title>Церковь Святого Петра, кирпичная готика, примерно XV
+          век</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/030_sveden_malmo_peter.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_7">
+          <title>Карлова церковь, XIX век, недавно отреставрирована</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/040_sveden_malmo_karlova_church.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_8">
+          <title>Судя по оформлению улицы, где-то рядом музей современного
+          искусства</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/050_sveden_malmo_close_to_modern_art.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_9">
+          <title>Музей современного искусства. Маленький, небольшая экспозиция
+          и выставочные залы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/060_sveden_malmo_modern_art.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_10">
+          <title>В музее современного искусства выставка украинской художницы
+          Марии Примаченко</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/070_sveden_malmo_maria_primachenko.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_11">
+          <title>Кажется, такое мы в школе на уроках труда вырезали</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/080_sveden_malmo_toad.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_12">
+          <title>А это основная экспозиция, не выставка. "Всё страньше и
+          страньше" (С) "Алиса в стране чудес"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/090_sveden_malmo_non_primachenko.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Возвращение на улицу от высоких материй. Площадь Густава
+        Адольфа, на ней - фонтаны и ярмарка. От неё в направлении главной
+        площади начинается пешеходная улица с кафе и фирменными магазинами -
+        традиционно для скандинавских городов.</para>
+
+        <figure xml:id="pic_sweden_malmo_13">
+          <title>Площадь Густава Адольфа</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/100_sveden_malmo_gustav_adolf_plaza.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_14">
+          <title>Бродвей города Мальмё</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/110_sveden_malmo_broadway.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_15">
+          <title>По бродвею шагает оркестр оптимистов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/120_sveden_malmo_optimistic_orhestra.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_16">
+          <title>Малая площадь</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/130_sveden_malmo_lilla_torg.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>К малой площади примыкает дворик, в котором располагается Form
+        Design Center - коммерческая организация, но в её помещениях
+        представлен ещё один взгляд на современное искусство, можно зайти
+        полюбоваться бесплатно.</para>
+
+        <figure xml:id="pic_sweden_malmo_17">
+          <title>Дворик Form Design Center</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/140_sveden_malmo_form_design_center.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_18">
+          <title>Современное искусство от Form Design Center</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/150_sveden_malmo_form_design_modern_art.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_19">
+          <title>Есть и свой пассаж в городе - Lwjonpassagen, отходит от
+          бродвея около оптимистов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/160_sveden_malmo_lwjonpassagen.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Ботанический сад</title>
+
+        <para>Ботанический сад очень скромный по размерам, и, как я понял из
+        надписей, в основном это плод работы энтузиастов.</para>
+
+        <figure xml:id="pic_sweden_malmo_20">
+          <title>Забор ботанического сада</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/200_sveden_malmo_botanic_garden.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_21">
+          <title>Если позвонить в колокольчик, то появится ведерко с маленькой
+          тыквой, которую можно забрать с собой</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/210_sveden_malmo_pumkins.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_22">
+          <title>Тыквенный базар. Скоро Хеллоуин</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/220_sveden_malmo_pamkins_bazar.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Одним из символов Мальмё является Turning Torso - современный,
+        экологичный по самое нехочу, спирального вида небоскрёб. Это жилой
+        дом, в нём квартиры и офисы. Его видно с противоположного берега моря,
+        из Копенгагена.</para>
+
+        <figure xml:id="pic_sweden_malmo_23">
+          <title>Из ботанического сада виден небоскрёб Turning Torso</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/230_sveden_malmo_turning_torso.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_24">
+          <title>Мельница в ботаническом саду</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/240_sveden_malmo_mill.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Замок Мальмё</title>
+
+        <para>На острове за водяным рвом стоит замок Мальмё. Это музейный
+        комплекс. Здесь в одном месте собраны различные коллекции:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>современное искусство и мода</para>
+          </listitem>
+
+          <listitem>
+            <para>традиционные скульптура и живопись</para>
+          </listitem>
+
+          <listitem>
+            <para>краеведческие экспонаты</para>
+          </listitem>
+
+          <listitem>
+            <para>королевские портреты в королевских покоях</para>
+          </listitem>
+
+          <listitem>
+            <para>тушки и чучелки зоологического музея</para>
+          </listitem>
+
+          <listitem>
+            <para>аквариумы</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>В здании через дорогу располагается технологический музей со
+        старыми велосипедами, паровыми машинами, автомобилями, поездами и
+        самолётами. Есть даже настоящая подводная лодка. Очень много
+        интерактивного, что можно потрогать и с чем можно поиграться.</para>
+
+        <para>На всё это продаётся общий билет. Людей не много. Есть кафетерий
+        с самообслуживанием, можно сытно поесть, но без изысков.</para>
+
+        <figure xml:id="pic_sweden_malmo_25">
+          <title>Замок за рвом, наполненным водой</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/300_sveden_malmo_castle.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_26">
+          <title>Гуси-лебеди. Вы гуси, или лебеди?</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/310_sveden_malmo_swan.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_27">
+          <title>Во внутреннем дворике замка - большое ничего</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/320_sveden_malmo_castle_inside.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_28">
+          <title>Современные предметы искусства</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/330_sveden_malmo_modern_staff.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Шведы умеют и картины писать, и статуи ваять. Портреты написаны
+        очень хорошо. Портрет Карла X Густава очень реалистичен, надеюсь
+        художник после этого выжил. Портреты властителей замка и прочей знати
+        украшают покои короля - там всё было настолько просто и без пафоса,
+        что даже ничего не стал фоткать.</para>
+
+        <figure xml:id="pic_sweden_malmo_29">
+          <title>Старые экспонаты</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/340_sveden_malmo_old_staff.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_30">
+          <title>Инсталляция</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/350_sveden_malmo_installation.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_31">
+          <title>Генеральский пирог. "Сейчас бы супчику горяченького, да с
+          потрошками!" (С) "Место встречи". Зачем же вы сейчас подливаете,
+          если такие умные? Или прививка нейтралитета от Барклая де Толли и
+          Багратиона перестала действовать спустя два века?</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/360_sveden_malmo_general_tart.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Спросил у знакомого датчанина, когда собирался на денёк поехать
+        в Мальмё: "А мне хватит дня, чтобы Мальмё посмотреть?" Ответ был: "Это
+        же Швеция. На Швецию хватит 15 минут." Фотография ниже из небольшой
+        комнатки в музее, куда заглянул скорее по ошибке, чем намеренно;
+        думаю, ни один датчанин в неё не заходил, они вообще по шведским
+        музеям не любят ходить.</para>
+
+        <figure xml:id="pic_sweden_malmo_32">
+          <title>"Иностранцы, пожалуйста, не оставляйте нас наедине с
+          датчанами!"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/370_sveden_malmo_danske.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_33">
+          <title>Песец аж удивился, когда такое увидел (относится к фоткам как
+          сверху, так и снизу)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/390_sveden_malmo_pesec.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_34">
+          <title>Синий рак</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/380_sveden_malmo_blu_cancer.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Технологический музей</title>
+
+        <para>В здании напротив замка (ну, почти напротив, немного ближе к
+        Дании) - технологический музей. Развлекательно и познавательно для
+        детей, мне тоже было интересно. Есть магазинчик с забавными
+        сувенирами.</para>
+
+        <para>Подводная лодка маленькая, не сравнить с океанской (<xref
+        linkend="sec_usa_hawaii_perlharbor"/>). Внутри подводной лодки играет
+        аудиозапись звуков, которые реально возникают в идущей под водой
+        субмарине.</para>
+
+        <figure xml:id="pic_sweden_malmo_35">
+          <title>Подводная лодка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/400_sveden_malmo_sub.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_36">
+          <title>Носовой торпедный отсек</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/410_sveden_malmo_bow_torpeda.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_37">
+          <title>Торпедные аппараты</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/420_sveden_malmo_torpeda.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_38">
+          <title>Зал технологического музея</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/430_sveden_malmo_technical.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_sweden_malmo_39">
+          <title>Выставка современной моды в технологическом музее</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="sweden/malmo/440_sveden_malmo_modern_close.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+    </section>
+
+    <section>
+      <title>Стокгольм</title>
+
+      <section>
+        <title>Дата и маршрут</title>
+
+        <para>Поездка была 22-24 ноября 2024 года. Поздний прилёт в аэропорт
+        22 числа и поселение в гостиницу. Вечерний отлёт 24 числа.</para>
 
         <para>Из аэропорта добирался в Стокгольм экспрессом Арланда (Arlanda
         Express), обратно - так же.</para>
@@ -15648,7 +16826,7 @@
         </figure>
 
         <figure xml:id="pic_sweden_5">
-          <title>Основные места, которые удалось посетить</title>
+          <title>Основные места, которые удалось посетить - карта Гугл</title>
 
           <mediaobject>
             <imageobject>
