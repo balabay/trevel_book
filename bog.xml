@@ -104,6 +104,18 @@
             </row>
 
             <row>
+              <entry>Копенгаген. Ночь музеев</entry>
+
+              <entry>11.10.2024</entry>
+            </row>
+
+            <row>
+              <entry>Копенгаген. Кастеллет и окрестности</entry>
+
+              <entry>14.12.2024</entry>
+            </row>
+
+            <row>
               <entry>Копенгаген за 15 минут</entry>
 
               <entry>19.06.2025</entry>
@@ -361,7 +373,7 @@
     <section>
       <title>Копенгаген</title>
 
-      <section>
+      <section xml:id="sec_denmark_cph_museum_night">
         <title>Ночь музеев</title>
 
         <para>Ночь с 11 на 12 октября 2024 года была объявлена ночью музеев в
@@ -644,6 +656,349 @@
         <para>Метро в Копенгагене работает круглосуточно всегда, а билет на
         ночь музеев давал ещё и бесплатный проезд в общественном
         транспорте.</para>
+      </section>
+
+      <section>
+        <title>Кастеллет и окрестности</title>
+
+        <para>Прогулка была 14 декабря 2024 года; также есть несколько летних
+        фотографий.</para>
+
+        <para>В центральной части Копенгагена, в историческом центре, есть
+        искусственный остров в окружении каналов, на котором расположена
+        крепость Кастеллет - звездообразной формы, с бастионами. Аэропорт с
+        гидросамолетом (<xref linkend="sec_denmark_cph_15"/>) расположен прямо
+        возле неё, и во время обзорного полёта над Копенгагеном летающая лодка
+        проходит над крепостью.</para>
+
+        <figure xml:id="pic_denmark_cph_castellet_1">
+          <title>Кастеллет, вид с гидроплана</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/005_denmark_cph_castallet_.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Воспользовавшись морским трамвайчиком Копенгагена (на фото выше
+        он, жёлтенький, швартуется в левом нижнем углу), дождливым декабрьским
+        днём я добрался в окнестности Кастеллета. И обнаружил визит
+        империализма.</para>
+
+        <figure xml:id="pic_denmark_cph_castellet_2">
+          <title>Империализм</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/010_denmark_cph_castallet_imperiallism.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_3">
+          <title>Под немецким флагом</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/030_denmark_cph_castallet_imperiallism_3.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>До музея датского сопротивления гитлеровской оккупации меньше
+        200 метров. Но я понимаю, "это другое" (С).</para>
+
+        <figure xml:id="pic_denmark_cph_castellet_4">
+          <title>Пришвартован у причала рядом с кафешками</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/020_denmark_cph_castallet_imperiallism_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_5">
+          <title>На этот причал летом местные приходят с шезлонгами, загорают
+          под солнышком</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/040_denmark_cph_castallet_piers.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_6">
+          <title>Здесь же краны, которыми выгружали добро, привезенное из
+          колоний</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/045_denmark_cph_castallet_crane.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_7">
+          <title>Рядом сидит почти "Мыслитель" Родена</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/050_denmark_cph_castallet_rodden.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_8">
+          <title>Чуть подальше, за аэропортом - главный символ города</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/060_denmark_cph_castallet_mermeid.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_9">
+          <title>Ещё дальне - яхтклуб на фоне ветряных мельниц</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/070_denmark_cph_castallet_yaht.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>За яхт-клубом начинается причал старого порта, он больше не
+        используется как причал. Совсем недавно на нём стояла большая русалка,
+        но теперь её нет (<xref linkend="pic_cph_mermaid_7"/>).</para>
+
+        <figure xml:id="pic_denmark_cph_castellet_10">
+          <title>Мимо старого причала, погудев, прошёл лайнер на Осло</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/080_denmark_cph_castallet_old_port_piers.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_11">
+          <title>В акватории бывшего порта развлекается
+          каякер-одиночка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/090_denmark_cph_castallet_boat.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_12">
+          <title>Генномодифицированная русалка возле генномодифированного
+          рая</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/100_denmark_cph_castallet_gmo.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Русалкам Копенгагена посвящён отдельный обзор - <xref
+        linkend="sec_denmark_cph_mermains"/>.</para>
+
+        <figure xml:id="pic_denmark_cph_castellet_13">
+          <title>На старом пирсе - здание пенсионного фонда Дании</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/110_denmark_cph_castallet_pension_fund.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_14">
+          <title>На этом же пирсе - здание национального банка Дании</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/120_denmark_cph_castallet_national_bank.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_15">
+          <title>Напротив, через канал - городок Организации Объединённых
+          Наций</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/130_denmark_cph_castallet_UN.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_16">
+          <title>Район старого порта был застроен недавно. Новая застройка в
+          Копенгагене красивая и вычурная</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/140_denmark_cph_castallet_new_buildings.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_17">
+          <title>Новые дома района старого порта</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/150_denmark_cph_castallet_new_buildings_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_18">
+          <title>Старый маяк. Когда-то порт здесь заканчивался. Теперь он
+          только начинается</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/160_denmark_cph_castallet_old_lighthouse.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Возвращаясь с летней прогулки по пирсу к зимнему Кастеллету,
+        встречаем Гефион - скандинавская богиня плодородия, бороздящая море с
+        четырьмя волами.</para>
+
+        <figure xml:id="pic_denmark_cph_castellet_19">
+          <title>Фонтан Гефион. Как и Русалочка, подарен городу пивоварней
+          Карлсберг</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/170_denmark_cph_castallet_gefion.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_20">
+          <title>Англиканская церков Святого Албана, конец XIX века</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/180_denmark_cph_castallet_alban_church.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_21">
+          <title>Бастионы Кастеллета</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/200_denmark_cph_castallet_bastions.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_22">
+          <title>Суровая датская зима</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/210_denmark_cph_castallet_winter.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_23">
+          <title>Даже в крепости улицы по-датски прямые, широкие и длинные.
+          Копенгаген на равнине, в отличие от Осло и Стокгольма</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/220_denmark_cph_castallet_streets.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_24">
+          <title>Дом офицеров флота</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/240_denmark_cph_castallet_seaofficers.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_25">
+          <title>Бараки в цвета национального флага</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/250_denmark_cph_castallet_baraks.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_26">
+          <title>Мельница</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/260_denmark_cph_castallet_mill.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_castellet_27">
+          <title>Мельница и промокший я</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/castellet/270_denmark_cph_castallet_mill_and_me.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Туалеты на территории крепости обозначены на карте, но закрыты.
+        Есть работающий возле старого маяка, и напротив гидроаэродрома -
+        найдётся по указателям.</para>
       </section>
 
       <section xml:id="sec_denmark_cph_15">
@@ -1389,346 +1744,536 @@
       </section>
 
       <section>
-        <title>Кастеллет и окрестности</title>
+        <title>Морской трамвай</title>
 
-        <para>Прогулка была 14 декабря 2024 года; также есть несколько летних
-        фотографий.</para>
+        <para>В Копенгагене действует морской трамвай. Его ещё именуют
+        "паромом" или "havnebus." Расплачиваться в нём можно картой Rejsekort,
+        как и во всех других видах городского общественного транспорта.
+        Курсирует он от станции метро Sluseholmen (нужно немного пройти до
+        причала Teglholmen) до станции метро Orientkaj и в обратном
+        направлении (в расписании это два разных номера маршрута, №991 в
+        направлении Teglholmen и №992 в направлении Orientkaj). Движется он не
+        быстро, много времени проводит, выполняя швартовку на остановках, и
+        ходит не часто. Поэтому использовать его как регулярный вид
+        транспорта, наверное, неудобно. Зато он проходит по красивым местам, и
+        вместо подземного тоннеля можно посмотреть на окрестности и подышать
+        свежим воздухом. Соответственно, на нём любят кататься туристы. Вода
+        есть вода, требования по безопасности никто не отменял, поэтому
+        перегруз судна не допускается; если ты простоял на причале полчаса в
+        ожидании парома, а на нём нет мест, то придётся ждать следующего. А в
+        туристический сезон мест, скорее всего, не будет и на следующем. Вне
+        летнего туристического сезона мне не приходилось ожидать следующего, а
+        вот в сезон лучше всего садиться на трамвай на конечной остановке, и
+        выйти где-то в центре, или доехать до другой конечной, а далее метро
+        куда угодно.</para>
 
-        <para>В центральной части Копенгагена, в историческом центре, есть
-        искусственный остров в окружении каналов, на котором расположена
-        крепость Кастеллет - звездообразной формы, с бастионами. Аэропорт с
-        гидросамолетом (<xref linkend="sec_denmark_cph_15"/>) расположен прямо
-        возле неё, и во время обзорного полёта над Копенгагеном летающая лодка
-        проходит над крепостью.</para>
+        <para>Фотографии собраны с нескольких поездок, некоторые сделаны с
+        причалов, мостов или с берега.</para>
 
-        <figure xml:id="pic_denmark_cph_castellet_1">
-          <title>Кастеллет, вид с гидроплана</title>
+        <figure xml:id="pic_denmark_cph_tram_1">
+          <title>Морской трамвай</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/005_denmark_cph_castallet_.png"
+              <imagedata fileref="denmark/Copenhagen/tram/010_denmark_cph_tram.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <para>Воспользовавшись морским трамвайчиком Копенгагена (на фото выше
-        он, жёлтенький, швартуется в левом нижнем углу), дождливым декабрьским
-        днём я добрался в окнестности Кастеллета. И обнаружил визит
-        империализма.</para>
-
-        <figure xml:id="pic_denmark_cph_castellet_2">
-          <title>Империализм</title>
+        <figure xml:id="pic_denmark_cph_tram_2">
+          <title>Обстановка внутри трамвая</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/010_denmark_cph_castallet_imperiallism.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/020_denmark_cph_tram_inside.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_3">
-          <title>Под немецким флагом</title>
+        <figure xml:id="pic_denmark_cph_tram_3">
+          <title>Иногда встречаются очень даже симпатичные пассажирки</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/030_denmark_cph_castallet_imperiallism_3.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/030_denmark_cph_tram_passanger.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <para>До музея датского сопротивления гитлеровской оккупации меньше
-        200 метров. Но я понимаю, "это другое" (С).</para>
+        <para>Удивительно, но на картах Гугла маршрут трамвая показан не
+        полностью и не в соответствии с реальным положением дел на 2024-2025
+        год. Ниже на карте отмечена всамделишная картина.</para>
 
-        <figure xml:id="pic_denmark_cph_castellet_4">
-          <title>Пришвартован у причала рядом с кафешками</title>
+        <figure xml:id="pic_denmark_cph_tram_4">
+          <title>Актуальный маршрут морского трамвая 2024 - 2025 год.</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/020_denmark_cph_castallet_imperiallism_2.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/040_denmark_cph_tram_path.png"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_5">
-          <title>На этот причал летом местные приходят с шезлонгами, загорают
-          под солнышком</title>
+        <figure xml:id="pic_denmark_cph_tram_5">
+          <title>Начало пути - станция метро Orientkaj. Это городской
+          порт</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/040_denmark_cph_castallet_piers.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/050_denmark_cph_tram_orientkaj.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_6">
-          <title>Здесь же краны, которыми выгружали добро, привезенное из
-          колоний</title>
+        <figure xml:id="pic_denmark_cph_tram_6">
+          <title>Проходим мимо острова Trekroner</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/045_denmark_cph_castallet_crane.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/060_denmark_cph_tram_trecroner.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_7">
-          <title>Рядом сидит почти "Мыслитель" Родена</title>
+        <figure xml:id="pic_denmark_cph_tram_7">
+          <title>Городок Организации Объединённых Наций, построенный на
+          территории старого порта</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/050_denmark_cph_castallet_rodden.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/065_denmark_cph_tram_un.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_8">
-          <title>Чуть подальше, за аэропортом - главный символ города</title>
+        <figure xml:id="pic_denmark_cph_tram_8">
+          <title>Первая остановка - Refshaleoen. Аппартаменты на воде (от 1000
+          евро в месяц без мебели, мест нет)</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/060_denmark_cph_castallet_mermeid.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/070_denmark_cph_tram_refshaleoen.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_9">
-          <title>Ещё дальне - яхтклуб на фоне ветряных мельниц</title>
+        <para>Эта остановка оказывается очень популярной у народа, здесь рядом
+        что-то типа базарчика и развлекательных павильонов, а транспортная
+        развязка - не очень, это окраина города. Иногда она оказывается
+        конечной для парома, идущего из центра города, без предварительных
+        уведомлений (или я не понял, если они были только на датском) -
+        приходится выходить и ждать трамвая.</para>
+
+        <figure xml:id="pic_denmark_cph_tram_9">
+          <title>Королевская яхта, фрегат "Peder Skram" и старый кран для
+          установки мачт на парусные корабли</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/070_denmark_cph_castallet_yaht.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/080_denmark_cph_tram_yaht.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <para>За яхт-клубом начинается причал старого порта, он больше не
-        используется как причал. Совсем недавно на нём стояла большая русалка,
-        но теперь её нет (<xref linkend="pic_cph_mermaid_7"/>).</para>
+        <para>Королевская яхта иногда стоит, иногда нет. Про фрегат, кран и
+        оперу (встретится позднее) писал в <xref
+        linkend="sec_denmark_cph_museum_night"/>.</para>
 
-        <figure xml:id="pic_denmark_cph_castellet_10">
-          <title>Мимо старого причала, погудев, прошёл лайнер на Осло</title>
+        <figure xml:id="pic_denmark_cph_tram_10">
+          <title>Экскурсионная лодка везет туристов смотреть на
+          Русалочку</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/080_denmark_cph_castallet_old_port_piers.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/090_denmark_cph_tram_excursion.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_11">
-          <title>В акватории бывшего порта развлекается
-          каякер-одиночка</title>
+        <para>Экскурсионные лодки, в отличие от морского трамвая, очень
+        низкие. Это сделано специально, чтобы проходить под низкими мостами,
+        так что туристы могут прокатиться не только по центральному каналу, но
+        и по его ответвлениям в вольном городе Христиании. Лодка длинная,
+        широкая (на волне залива скорее трусит, чем качает), но очень
+        манёвренная, разворачивается практически на месте.</para>
+
+        <figure xml:id="pic_denmark_cph_tram_11">
+          <title>Подводная лодка на фоне мусоросжигательного завода</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/090_denmark_cph_castallet_boat.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/100_denmark_cph_tram_sub.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_12">
-          <title>Генномодифицированная русалка возле генномодифированного
-          рая</title>
+        <figure xml:id="pic_denmark_cph_tram_12">
+          <title>У крайнего справа красного здания когда-то стояла огромная
+          статуя Давида. Теперь нет, куда-то пошёл</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/100_denmark_cph_castallet_gmo.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/105_denmark_cph_tram_no_david.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <para>Русалкам Копенгагена посвящён отдельный обзор - <xref
-        linkend="sec_denmark_cph_mermains"/>.</para>
-
-        <figure xml:id="pic_denmark_cph_castellet_13">
-          <title>На старом пирсе - здание пенсионного фонда Дании</title>
+        <figure xml:id="pic_denmark_cph_tram_13">
+          <title>Оперный театр Копенгагена</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/110_denmark_cph_castallet_pension_fund.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/110_denmark_cph_tram_opera.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_14">
-          <title>На этом же пирсе - здание национального банка Дании</title>
+        <figure xml:id="pic_denmark_cph_tram_14">
+          <title>Вид на Мраморную церковь от оперного театра</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/120_denmark_cph_castallet_national_bank.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/111_denmark_cph_tram_mramor_kirk_from_opera.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_15">
-          <title>Напротив, через канал - городок Организации Объединённых
-          Наций</title>
+        <figure xml:id="pic_denmark_cph_tram_15">
+          <title>Аппартаменты на Бумажном острове (Papirøen). Дорогие, "нутром
+          чую" (С) "Понедельник начинается в субботу"</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/130_denmark_cph_castallet_UN.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/120_denmark_cph_tram_paper.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_16">
-          <title>Район старого порта был застроен недавно. Новая застройка в
-          Копенгагене красивая и вычурная</title>
+        <figure xml:id="pic_denmark_cph_tram_16">
+          <title>Причал центра туристического центра - Nyhavn. Театральный
+          дом</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/140_denmark_cph_castallet_new_buildings.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/125_denmark_cph_tram_newhavn_pirse.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_17">
-          <title>Новые дома района старого порта</title>
+        <figure xml:id="pic_denmark_cph_tram_17">
+          <title>Собственно Новая гавань (Nyhavn). Отсюда выходят низкие
+          туристические лодки. Это аппендикс, не канал</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/150_denmark_cph_castallet_new_buildings_2.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/130_denmark_cph_tram_newhavn.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_18">
-          <title>Старый маяк. Когда-то порт здесь заканчивался. Теперь он
-          только начинается</title>
+        <figure xml:id="pic_denmark_cph_tram_18">
+          <title>В Новой гавани огромная концентрация киосков, кафе и
+          ресторанов: в домах, на открытых площадках и на воде</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/160_denmark_cph_castallet_old_lighthouse.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/131_denmark_cph_tram_newhavn_2.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <para>Возвращаясь с летней прогулки по пирсу к зимнему Кастеллету,
-        встречаем Гефион - скандинавская богиня плодородия, бороздящая море с
-        четырьмя волами. </para>
-
-        <figure xml:id="pic_denmark_cph_castellet_19">
-          <title>Фонтан Гефион. Как и Русалочка, подарен городу пивоварней
-          Карлсберг</title>
+        <figure xml:id="pic_denmark_cph_tram_19">
+          <title>Вид от Новой гавани на Бумажный остров и оперный
+          театр</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/170_denmark_cph_castallet_gefion.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/135_denmark_cph_tram_from_newhavn_to_opera_view.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_20">
-          <title>Англиканская церков Святого Албана, конец XIX века</title>
+        <figure xml:id="pic_denmark_cph_tram_20">
+          <title>Главный канал</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/180_denmark_cph_castallet_alban_church.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/135_denmark_cph_tram_midel_main_channel.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_21">
-          <title>Бастионы Кастеллета</title>
+        <figure xml:id="pic_denmark_cph_tram_21">
+          <title>Главный канал. Рестораны продолжаются</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/200_denmark_cph_castallet_bastions.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/136_denmark_cph_tram_ship_restorants.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_22">
-          <title>Суровая датская зима</title>
+        <figure xml:id="pic_denmark_cph_tram_22">
+          <title>Украинский дом</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/210_denmark_cph_castallet_winter.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/140_denmark_cph_tram_ua.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_23">
-          <title>Даже в крепости улицы по-датски прямые, широкие и длинные.
-          Копенгаген на равнине, в отличие от Осло и Стокгольма</title>
+        <figure xml:id="pic_denmark_cph_tram_23">
+          <title>Трамвай уходит в жилые районы. Вид назад на центральную
+          часть</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/220_denmark_cph_castallet_streets.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/145_denmark_cph_tram_central_part_view.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_24">
-          <title>Дом офицеров флота</title>
+        <figure xml:id="pic_denmark_cph_tram_24">
+          <title>Парусник пришвартовался прямо возле причала речных трамваев
+          на острове Христиания. На следующий день ушёл</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/240_denmark_cph_castallet_seaofficers.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/147_denmark_cph_tram_knippelsbro.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_25">
-          <title>Бараки в цвета национального флага</title>
+        <figure xml:id="pic_denmark_cph_tram_25">
+          <title>Напротив паромного причала - особняк влиятельного датского
+          финансиста Карла Фредерика Титгена, здесь располагалась
+          штаб-квартира датского (не украинского) "Приватбанка"</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/250_denmark_cph_castallet_baraks.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/148_denmark_cph_tram_tietgen.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_26">
-          <title>Мельница</title>
+        <figure xml:id="pic_denmark_cph_tram_26">
+          <title>"Пятимачтовый мост". Новые дома примерно той же формы и
+          габаритов, что и старые, чтобы не нарушать гармонию района</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/260_denmark_cph_castallet_mill.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/149_denmark_cph_tram_new_and_old_building_2.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <figure xml:id="pic_denmark_cph_castellet_27">
-          <title>Мельница и промокший я</title>
+        <figure xml:id="pic_denmark_cph_tram_27">
+          <title>Одна из остановок трамвая - библиотека, наклонное чёрное
+          здание</title>
 
           <mediaobject>
             <imageobject>
-              <imagedata fileref="denmark/Copenhagen/castellet/270_denmark_cph_castallet_mill_and_me.jpg"
+              <imagedata fileref="denmark/Copenhagen/tram/150_denmark_cph_tram_librabry.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
         </figure>
 
-        <para>Туалеты на территории крепости обозначены на карте, но закрыты.
-        Есть работающий возле старого маяка, и напротив гидроаэродрома -
-        найдётся по указателям.</para>
+        <figure xml:id="pic_denmark_cph_tram_28">
+          <title>Новые дома в старом районе. Левый шпиль - церковь Спасителя
+          на острове Христиания, с винтовой лестницей на смотровую
+          площадку</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/155_denmark_cph_tram_new_buildings.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Когда катают на туристической лодке, то заплывают в каналы
+        Христиании и кадры шпиля церкви Спасителя получаются очень
+        впечатляющие. Я катался, но фотки потерял.</para>
+
+        <figure xml:id="pic_denmark_cph_tram_29">
+          <title>Причал парома возле библиотеки</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/157_denmark_cph_tram_librabry_piers.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_30">
+          <title>Гармония старых и новых построек</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/160_denmark_cph_tram_new_and_old_buildings.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_31">
+          <title>Дом культуры</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/170_denmark_cph_tram_culture.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_32">
+          <title>"Не зарастёт народная тропа" (С) А.С. Пушкин. Заросла, прям
+          возле дома культуры</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/171_denmark_cph_tram_tree_rails.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_33">
+          <title>Плавательный бассейн при доме культуры</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/172_denmark_cph_tram_culture_bassin.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_34">
+          <title>Монументально</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/180_denmark_cph_tram_monumentalism.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_35">
+          <title>Деловые и жилые районы вдоль канала</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/181_denmark_cph_tram_central_channel_buildings.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_36">
+          <title>Эти башни - возле центрального железнодорожного вокзала
+          Copenhagen H. (H. - главный)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/183_denmark_cph_tram_railay_tarnet.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_37">
+          <title>Мост через канал рядом с паромным причалом Bryggebroen (broen
+          - мост)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/190_denmark_cph_tram_bryggebroen_pirse.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_38">
+          <title>Жилой комплекс "Кактус"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/200_denmark_cph_tram_cactus.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_39">
+          <title>Жилое здание "Gemini" на противоположном от "Кактуса"
+          берегу</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/210_denmark_cph_tram_gemini.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_40">
+          <title>Канал чистый, лебеди в грязном плавать не станут. Только
+          лебеди какие-то серые</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/220_denmark_cph_tram_swan.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_denmark_cph_tram_41">
+          <title>Дельнейший путь парома к конечной остановке
+          Teglholmen</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/tram/230_denmark_cph_tram_to_end.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Многие из видов канала также доступны с воздуха при полёте на
+        гидроплане - <xref linkend="sec_denmark_cph_15"/>.</para>
       </section>
     </section>
 
