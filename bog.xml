@@ -15,12 +15,1199 @@
       <personname><firstname>Алексей</firstname><surname>Балабай</surname></personname>
 
       <affiliation>
-        <orgname>(С) Путник</orgname>
+        <orgname>(С) путник</orgname>
       </affiliation>
     </author>
 
     <pubdate>2025-04-19</pubdate>
   </info>
+
+  <chapter>
+    <title>Венгрия</title>
+
+    <section>
+      <title>О стране</title>
+
+      <table>
+        <title>Венгрия. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Будапешт (1 685 000 жителей, 2025 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>9 600 000 (2000)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>93 000 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Венгерский форинт, HUF. EUR/HUF - 387 (2025.11)</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$36 848, 41-й в мире (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Парламентская республика</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Будапешт</entry>
+
+              <entry>17-20.10.2025</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <section>
+      <title>"Будапешт - гордость мадьяров"</title>
+
+      <para>"Будапешт - гордость мадьяров" - так называлась экскурсия, которую
+      я посетил и которую проводил коренной венгр (мадьяр). Тур
+      включал:</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>Площадь Героев</para>
+        </listitem>
+
+        <listitem>
+          <para>Центр Пешта</para>
+        </listitem>
+
+        <listitem>
+          <para>Буда</para>
+        </listitem>
+      </itemizedlist>
+
+      <figure xml:id="pic_hungary_budapest_tour_1">
+        <title>Маршрут экскурсии</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/010_hungary_budapest_tour_map.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Далее - пересказ экскурсии, сопровождаемый фотографиями.</para>
+
+      <para>О происхождении венгров есть две теории:</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>языковая теория. Её преподают в школе. Основана на анализе
+          языка, язык принадлежит финно-угорской группе, очень сильно
+          отличается от языка соседей, имеет общие корни с языком хантов и
+          мансов. Согласно этой теории, венгры вышли из степей, где сливаются
+          Волга и Кама.</para>
+        </listitem>
+
+        <listitem>
+          <para>генетическая теория. Получила развитие в последнее время,
+          благодаря возросшим возможностям по анализу генома. Согласно этой
+          теории, пра-родина венгров - степи Казахстана.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para>Независимо от теории происхождения, древние венгры были
+      кочевниками-скотоводами. Примерно в V веке их вытеснили более
+      агрессивные племена из родных мест, и они двинулись на запад. К IX веку
+      венгры дошли до Карпат.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_2">
+        <title>Переселение венгров на Дунай (карта с Википедии)</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/030_hungary_budapest_tour_magyarok_vandorlasa.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Переход через горы вожди венгерских племён посчитали судьбоносным;
+      прежде чем двинуться, семь вождей собрались вместе, породнились (смешали
+      капли крови каждого в одной чаше кумыса, и испили из нее), выбрали
+      Арпада первым среди равных, и пошли. По легенде, вёл их турул - птица,
+      летевшая впереди с мечом в лапах. Где турул бросил меч, и меч вонзился в
+      землю - там венгры и обрели новую родину, по преданию произошло это в
+      896 году.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_3">
+        <title>В центре - Арпад, по бокам от него - остальные вожди, всего
+        семеро</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/040_hungary_budapest_tour_heroes_arpad.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_4">
+        <title>Турул</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/050_hungary_budapest_tour_heroes_turul.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Местные племена были разрознены и сопротивления не оказали;
+      некоторые оказались даже родственными и приняли пришельцев дружелюбно,
+      слились с ними. Венгры вели кочевой образ жизни, были язычниками. Очень
+      скоро они обнаружили, что вновь обретённая родина со всех сторон
+      окружена горами, и мест для пастбищ в кочевом режиме не хватает. Воинами
+      они были крепкими, их боялись; поэтому венгры начали выступать в роли
+      наёмников.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_5">
+        <title>Площадь Героев. Фигура ангела с вершины столба - на
+        реставрации</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/020_hungary_budapest_tour_heroes.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>На площади Героев в двух колоннадах стоят выдающиеся деятели
+      венгерской истории, по семь человек в каждой, в хронологическом порядке
+      слева направо. Самым первым стоит Иштван (Степан, Стефан) - креститель
+      Венгрии, внук Арпада. Незадолго до 1000 года он провёл (зачастую
+      насильственную) христианизацию Венгрии, и, когда ему исполнилось 23
+      года, написал Папе римскому письмо: я обратил в Христову веру множество
+      людей, дай мне корону. Папа римский корону прислал. Коронация прошла в
+      1000 году.</para>
+
+      <para>Сейчас эта корона, присланная Иштвану, хранится в здании
+      парламента, в главном зале под центральным куполом.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_6">
+        <title>Корона Иштвана</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/060_hungary_budapest_tour_crown.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Корона сварена достаточно небрежно из двух разных частей. Нижний
+      обруч очень большого размера, видимо, это была изначально диадема, на
+      нём надписи на кириллице. Верхние обручи содержат надписи на латыни.
+      Корона относится к тысячному году, ещё нет церковного раскола (1054
+      год). Чтобы корона такого большого диаметра держалась на голове, внутни
+      неё сделана тканевая подкладка, чем-то похожая на иудейскую кипу. Крест
+      на короне наклонён - это делает венгерскую корону узнаваемой; причина
+      наклона креста неизвестна, точно не ювелир при изготовлении - казнили бы
+      за такое. Когда Венгрия была присоединена к Австрии, австрийцы корону
+      забрали. У Марии Терезии (1717 - 1780) было 3 короны: австрийская,
+      венгерская и чешская. В период мировых войн венгерские фашисты корону
+      украли, спрятали; американцы - нашли, вернул её венграм только Картер в
+      1978 году.</para>
+
+      <para>Монах Геллерт обучал сына Иштвана и готовил его к царствованию, но
+      сын погиб на охоте раньше самого Иштвана. После смерти Иштвана язычники
+      схватили Геллерта, посадили в бочку и скинули с горы. Теперь это гора
+      Геллерт, и на ней стоит памятник монаху (<xref
+      linkend="sec_hungary_budapest_gelet"/>).</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_7">
+        <title>Монах Геллерт на горе Геллерт</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/065_hungary_budapest_tour_gellert.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Иштван не только крестил, но и сумел перевести народ с кочевого на
+      осёдлый образ жизни, и начало развиваться сельское хозяйство. Развитие
+      успешно продолжалось, пока в 1240 году не пришло монголо-татарское
+      войско. Венгры собрали свою армию, дали бой пришельцам, но были разбиты.
+      Король бежал с поля боя, пронёсся через всю страну, прихватив по пути
+      жену, и укрылся на одном из островов в Адриатике, ныне Хорватия. Там он
+      дал обет, что, если вернётся к власти, то посвятит первого родившегося
+      ребенка богу. Через год монголо-татарское войско получило весть, что
+      умер верховный хан. Предводитель войска решил, что имеет основания
+      претендовать на ханский престол, и завоеватели покинули территорию
+      Венгрии. У короля родилась дочка, её сделали монахиней, и она прожила
+      жизнь на Заячьем острове Дуная; теперь этот остров назван в её честь -
+      остров Маргит (Маргарита). Остров соединён мостом с берегами Дуная,
+      проектировал мост Эйфель, но во время войны немцы все мосты взорвали, и
+      новый мост отличается от оригинала.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_8">
+        <title>Остров Маргит и мост Эйфеля</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/070_hungary_budapest_tour_margarit.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Удачно избавившись от захватчиков, король сделал выводы и приказал
+      строить по всей стране каменные крепости. Татары больше не пришли, но
+      пришли турки в XV веке. Первое нашествие турок укрепления выдержали.
+      Воевода, отразивший нашествие - первый во второй колоннаде на площади
+      Героев, Янош Хуньяди. Статуя его сына, Матьяша Корвина, - следующая в
+      колоннаде; он был уже не воеводой, а королём. Эти двое венгерских героев
+      считаются самыми успешными правителями Венгрии. Матьяш - народный
+      любимец, персонаж многих легенд. Его называют Справедливым;
+      рассказывают, что он тайно ходил в народ, и, если видел нарушение
+      законов, открывался и наказывал нарушителя по всей строгости. Привнёс
+      идеи Ренессанса, покровительствовал учёным, создал богатую
+      библиотеку.</para>
+
+      <para>Турки собрали новое войско, и повторился ордынский сценарий -
+      венгры были разбиты, король бежал. В этот раз финал был более печальный
+      - король при бегстве утонул в болотах, и Венгрия в один день лишилась
+      войска, короля и королевства. Страна разделилась на три части. Западную
+      часть взяла под контроль Австрия, восточная Трансильвания переходила из
+      рук в руки, а остальное на 160 лет поработили турки. Разрушались церкви,
+      очень много готических храмов было уничтожено; иногда церкви
+      превращались в мечети. Мужчин убивали, женщин угоняли в рабство.</para>
+
+      <para>Настало время, и Папа римский объявил крестовый поход против
+      мусульман в Европе. Костяк армии составляли австрийцы. Они выгнали
+      турок, заняли крепости и забыли уйти. В это время начал застраиваться
+      Пешт, что на низком берегу Дуная; прежде была населена только Буда. Но
+      наводнение смыло все первые постройки Пешта.</para>
+
+      <para>Владычество австрийцев было несравнимо мягче для венгров, чем
+      турецкое. И, если при турках никакой борьбы представить было нельзя, то
+      при австрийцах начались национально-освободительные движения. Первое
+      восстание произошло в начале XVIII века, возглавил его предпоследний на
+      колоннаде Ференц II Ракоци. Он попытался заручиться поддержкой Перта I в
+      России, даже послал ему в подарок токайского вина; Пётр подарок принял,
+      но против австрийцев не помог, и восстание было подавлено. Сам Ракоци,
+      используя принцип "враг моего врага - мой друг", конец жизни провёл в
+      Турции.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_9">
+        <title>Памятник князю Ференцу II Ракоци возле здания
+        парламента</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/075_hungary_budapest_tour_rakozi.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Второе крупное восстание венгров против австрийцев произошло в
+      1848 году, и в этот раз его помогали усмирять русские казаки, присланные
+      по просьбе Австрии. Восстание было мощным, и чувствовалось, что оно не
+      последнее. Надо было что-то менять. На престол Австрийской империи
+      взошёл новый император - Франц Иосиф, и поменял. Венгрия получила
+      автономию практически во всём, за Австрией остались армия и внешняя
+      политика. </para>
+
+      <para>Начался период бурного экономического роста, две столицы - Вена и
+      Будапешт - соревновались между собой, кто краше. В 1896 году было решено
+      отметить 1000-летие обретения родины венгерским народом. Празднование
+      было помпезным, город получил то, чем гордится до сих пор:</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>первая на континенте (Англия - это остров) линия метрополитена
+          вдоль центрального проспекта Андраша. Действует до сих пор - жёлтая
+          линия М1. Сразу была построена на электрической тяге</para>
+        </listitem>
+
+        <listitem>
+          <para>площадь Героев</para>
+        </listitem>
+
+        <listitem>
+          <para>купальни Сечени. Когда проектировалась площадь Героев, были
+          произведены геологические изыскания, и обнаружена горячая вода,
+          около 70 градусов, на доступной глубине прямо на площади Героев.
+          Решили построить купальни неподалёку от площади, они работают
+          круглый год, вода горячая и её надо дополнительно остужать</para>
+        </listitem>
+
+        <listitem>
+          <para>потешные домики, потом перестроенные в камне и ставшие
+          архитектурным музеем под открытым небом </para>
+        </listitem>
+
+        <listitem>
+          <para>пруд, который зимой превращается в каток, рядом с площадью
+          Героев</para>
+        </listitem>
+
+        <listitem>
+          <para>Рыбацкий бастион на стороне Буды</para>
+        </listitem>
+
+        <listitem>
+          <para>и многое другое</para>
+        </listitem>
+      </itemizedlist>
+
+      <figure xml:id="pic_hungary_budapest_tour_10">
+        <title>Первое на континенте метро</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/080_hungary_budapest_tour_metro.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_11">
+        <title>Отель Андраша на проспекте Андраша в Пеште</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/090_hungary_budapest_tour_andrash_hotel.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_12">
+        <title>Ближе к площади Героев на проспекте Андраша - отдельно стоящие
+        особняки</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/100_hungary_budapest_tour_andrash_building.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_13">
+        <title>Ближе к центру на проспекте Андраша дома стоят уже вплотную, не
+        особняком, дорога стала уже. Перекрёсток Октагон</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/110_hungary_budapest_tour_andrash_oktagon.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_14">
+        <title>Собственно Андраш Хадик (1710 - 1790) в Буде, граф, воин,
+        национальный герой Венгрии и Словакии</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/120_hungary_budapest_tour_andrash_buda.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_15">
+        <title>Купальни Сечени. Очередь может быть большая. Онлайн можно
+        купить билет с приоритетным входом</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/130_hungary_budapest_tour_kupalni_secheni.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_16">
+        <title>Архитектурный музей под открытым небом</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/140_hungary_budapest_tour_arch_museum.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_17">
+        <title>Романский храм, уменьшенная в 2 раза копия. Ещё не умели делать
+        большие своды</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/150_hungary_budapest_tour_roman.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>От романского храма идут портики - можно в любое время года ходить
+      на свежем воздухе, читать молитвы, и не намокает псалтырь.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_18">
+        <title>Перед портиками можно посидеть на коленях у министра сельского
+        хозяйства - в основном здании замка находится сельскохозяйственный
+        музей</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/160_hungary_budapest_tour_agriculture.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_19">
+        <title>Над озером с фонтанами - образец трансильванской архитектуры
+        (восточная Венгрия), оборонительная башня</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/170_hungary_budapest_tour_transilvania.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_20">
+        <title>Дальше - Ренессанс, Венеция</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/180_hungary_budapest_tour_venus.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_21">
+        <title>Завершается внутрений двор перенасыщенным барокко</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/190_hungary_budapest_tour_barokko.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_22">
+        <title>А снаружи - сецессион (?)</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/200_hungary_budapest_tour_neogotica.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_23">
+        <title>Имя венгерского летописца (типа Нестора на Руси) неизвестно,
+        поэтому он без лица - Анонимус</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/210_hungary_budapest_tour_anon.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_24">
+        <title>Над парком можно воспарить на 150 метров на воздушном
+        шаре</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/220_hungary_budapest_tour_ball.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_25">
+        <title>С Буды видно как парят - на привязи</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/230_hungary_budapest_tour_ball_buda.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Возвращаясь к венгерской истории. Отпраздновав тысячелетие
+      обретения родины, жили венгры в составе Австро-Венгрии, поживали, да
+      добра наживали. Но случилась Первая мировая война, Австрия выступила на
+      стороне Германии, а Венгрия в вопросах армии и внешней политики
+      самостоятельности не имела, и была зависима от Австрии. После окончания
+      Первой мировой произошёл крах империи Габсбургов, и в Венгрии на 130
+      дней установилась власть коммунистического правительства. Призрак
+      коммунизма быстро задавили, чтобы зараза не расползлась по Европе, но
+      эта коммунистическая республика сыграла неожиданно большую роль в
+      дальнейших событиях.</para>
+
+      <para>Венгрия по итогам Первой мировой войны оказалась в числе
+      проигравших, и её наказали, в том числе отобрав территории.
+      Правительство сумело преподнести народу, что это наказание - за грех
+      коммунистической республики. Во главе той республики стояло много
+      евреев. И виноваты оказались евреи. В Венгрии происходит рост
+      антисемитизма, а также страна начинает пытаться вернуть территории.
+      Венгрия становится союзницей Германии. Союзником Германии также
+      становится Румыния, и Чехия попадает под крыло немцев. А это именно те
+      страны, которым отошли огромные территории Венгрии. Венгрия обращается
+      за помощью к Гитлеру, тот давит на союзников, и Венгрии отдают половину
+      территорий. </para>
+
+      <para>Начинается война с СССР, Гитлер расчитывает на экономическую
+      поддержку со стороны Венгрии, но последняя сама предлагает 200 тысяч
+      солдат. Германия не отказывается, и венгерские войска попадают на
+      восточный фронт. Вначале они выполняют обеспечивающие функции в тылу, но
+      потом, в окло-Сталинградские времена, им выделяют участок фронта под
+      Воронежем, где они терпят поражение от армии СССР. Под Воронежем есть 3
+      венгерских кладбища, Россия их охраняет и сохраняет; в замен за это
+      Венгрия сохраняет и охраняет монумент, стоящий на площади Свободы в
+      центральной части Пешта.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_26">
+        <title>Слава советским героям освободителям</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/240_hungary_budapest_tour_su.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Монумент стоит рядом с посольством США, там же рядом памятник
+      Джорджу Бушу, и будет памятник Рональду Рейгану.</para>
+
+      <para>Венгрия долго сохраняла верность своей союзнице Германии, но,
+      после долгой череды военных неудач в 1943 и 1944 годах, начала контакты
+      с Англией на тему выхода из войны. Гитлер узнал об этих контактах и
+      "оккупировал" Венгрию. Формально ничего не поменялось, союзники остались
+      союзниками, немецкие войста как располагались на территории Венгрии, так
+      там и остались; оккупация прошла мирно. Но Германия начала решать
+      еврейский вопрос, а венгерские власти не сильно этому противились.
+      Евреев с периферии вывезли в Освенцием, откуда мало кто вернулся. За
+      будапештских евреев вступилась Европа, и на какое-то время это
+      подействовало, их просто загнали в гетто. Но потом начали топить в
+      Дунае, сейчас на этом месте стоит памятник с туфлями.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_27">
+        <title>Туфли</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/250_hungary_budapest_tour_tufli.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>На площади Свободы есть еще один памятник еврейским жертвам. Но он
+      евреям очень не нравится: они считают, что памятник полностью возлагает
+      ответственность за расправы на Германию, и требуют признать, что и сами
+      венгры активно участвовали в этих процессах. Оппозиция обещает, что,
+      если придёт к власти, то памятник снесут. Тем не менее, евреям многие
+      венгры помогали убежать и уехать, и многим евреям это удалось.
+      Водородную бомбу для США делали венгерские евреи, и существует легенда,
+      что в целях повышенной секретности совещания проходили на венгерском
+      языке (руководитель проекта Эдвард Теллер уехал в США из Венгрии в
+      1930-х годах, до Второй мировой войны).</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_28">
+        <title>Памятник еврейским жертвам</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/260_hungary_budapest_tour_juda.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Площадь Свободы окружена красивыми монументальными зданиями:
+      Национального банка, бывшей Биржи (после биржи в нём располагалось
+      телевидение, сейчас пустует, ждёт нового хозяина), Почтового
+      сберегательного банка.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_29">
+        <title>Национальный банк Венгрии</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/270_hungary_budapest_tour_nacbank.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>В убранстве зданий преобладает стиль модерн, все здания Пешта не
+      старые - это максимум середина XIX века; тогда строили монументально и
+      со вкусом. Специфический для Венгрии элемент декора - глянцевая
+      облицовочная плитка.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_30">
+        <title>Блестящие вставки - знаменитая венгерская керамика</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/280_hungary_budapest_tour_ceramic.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_31">
+        <title>Дерево в отделке встречается крайне редко - леса остались в
+        Румынии</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/290_hungary_budapest_tour_tree.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>При взгляде на здание Почтового сберегательного банка вспоминается
+      Гауди. Шишки на верхушках - это ульи, и пчёлы в эти ульи несут мёд;
+      такая была задумка архитектора. Когда его спросили, почему он сделал
+      стольк красивую крышу, он ответил: "Чтобы было приятно птицам и
+      Господу".</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_32">
+        <title>Почтовый сберегательный банк, аллегория улья</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/300_hungary_budapest_tour_bee.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_33">
+        <title>Кованные решетка и фонари на входе в Почтовый сбербанк тоже
+        заслуживают внимания</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/310_hungary_budapest_tour_bee_dor.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_34">
+        <title>Адмиралтейство с ростром корабля в центральном орнаменте -
+        раньше у Венгрии был выход на Адриатику</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/320_hungary_budapest_tour_admiral.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>От площади Свободы можно пройти мимо исполнителя желаний к собору
+      Св. Иштвана.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_35">
+        <title>Испольнитель желаний - угадайте, что надо сделать?</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/330_hungary_budapest_tour_wishes.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_36">
+        <title>Собор Святого Иштвана - главный храм Пешта, но не страны.
+        Кафедральный собор Венгрии - в её древней столице</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/340_hungary_budapest_tour_ishtvan.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Здесь нужно обратить внимание на простую коробку здания слева от
+      собора, которая вернёт к событиям Второй мировой войны.</para>
+
+      <para>Советские войска начали штурм Будапешта на Рождество
+      (католическое) 1944 года. К этому моменту уже было известно, что
+      Будапешт после победы над державами Оси перейдет в зону контроля СССР, и
+      было принято решение вести штурм в щадящем режиме, стараясь сохранить
+      город, без бомбардировок и артиллерии. Это означало дополнительные
+      потери. При штурме Будапешта погибло около 220 тысяч советских солдат, и
+      80 тысяч немцев. Немцы держали оборону на высотах Буды, и ожесточённо
+      сопротивлялись в городских кварталах Пешта. Штурм занял около трёх
+      недель. Город старались не бомбить, но авиация союзников усиленно
+      обрабатывала производственные мощности в окрестностях Будапешта; если
+      бомбардировщик получал повреждения, то он сбрасывал бомбы куда придётся,
+      и старался дотянуть до своего аэродрома. Некоторые бомбы падали на Пешт.
+      На местах их падений в послевоенное время появились здания, гораздо
+      более простые по архитектуре, чем строения вокруг.</para>
+
+      <para>Буду бомбили сильно. Это была крепость, фестунг, охраняемая
+      сильными боеспособными подразделениями численностью около 40 тысяч, и
+      они стояли насмерть. Когда уже всё было решено, части гарнизона удалось
+      убежать в леса, и сейчас каждый год неонацисты празднуют это
+      событие.</para>
+
+      <para>От собора Св. Иштвана, через площадь Свободы попадаем к зданию
+      парламента Венгрии.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_37">
+        <title>Парламент Венгрии (вид сбоку) и князь Ференц II Ракоци</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/350_hungary_budapest_tour_parlament_1.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_38">
+        <title>Парламент Венгрии (вид с Буды)</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/360_hungary_budapest_tour_parlament_2.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Конкурс на строительство парламента проходил под флагом
+      тысячелетия обретения родины венграми в 1896 году, поэтому высота здания
+      в 96 метров - "Кажется, это 'ж-ж-ж' неспроста..." (C) Винни-Пух.
+      Закончено строительство было в 1904 году. В то время территория Венгрии
+      была значительно обширнее, и здание строилось для гораздо более крупной
+      страны. На конкурсе было представлено много проектов парламента; здания,
+      занявшие второе и третье место, были также возведены, находятся позади
+      парламента, дальше от реки. Много представительских залов, мало рабочих
+      кабинетов. Какое-то время в здании также работал премьер, но сейчас он
+      перебрался в крепость Буды. </para>
+
+      <para>Чтобы закончить с исторической частью:</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>В Венгрию пришли лидеры, пересидевшие войну в СССР, и начали
+          повторять сталинские ошибки</para>
+        </listitem>
+
+        <listitem>
+          <para>В 1956 году была студенческая демонстрация, переросшая в
+          восстание и смену правительства. Требования улицы всё возрастали, и,
+          когда стали требовать выхода из Варшавского договора, СССР применил
+          армию (которая в Венгрии базировалась на постоянной основе)</para>
+        </listitem>
+
+        <listitem>
+          <para>Во времена холодной войны в Европе шутили, что Венгрия - самый
+          цветущий барак соцлагеря</para>
+        </listitem>
+
+        <listitem>
+          <para>При Горбачёве всё мирно трансформировалось в "европейский
+          выбор", сейчас Шенген, Евросоюз, НАТО. Своя валюта. И неоднократно
+          переизбираемый премьер-министр, который идеализирует Венгрию периода
+          1930 годов</para>
+        </listitem>
+      </itemizedlist>
+
+      <figure xml:id="pic_hungary_budapest_tour_39">
+        <title>Маршрут по центральной части Пешта (парковка в подземном
+        паркинге под площадью Свободы)</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/365_hungary_budapest_tour_route_pesht.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>По дороге из Пешта в Буду проезжаем мост Сечени - восстановлен
+      после Второй мировой войны. Граф Сечени - покровитель учёных, основатель
+      венгерской академии наук, также построил и мост, названный его
+      именем.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_40">
+        <title>Мост Сечени и лёва на нём</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/370_hungary_budapest_tour_secheni.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_41">
+        <title>Напротив моста Сечени - самая дорогая гостиница Будапешта
+        "Дворец Грешем"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/380_hungary_budapest_tour_greshem.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_42">
+        <title>Будайская крепость</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/400_hungary_budapest_tour_buda_bastion.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_43">
+        <title>Королевский дворец</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/410_hungary_budapest_tour_buda_palace.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Франц-Иосиф не приезжал во дворец часто, любил домик, подаренный
+      дворянством за автономию Венгрии. Во дворце жил наместник.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_44">
+        <title>Церковь Св. Матьяша. Это тот, который Справедливый, стоит
+        второй во второй колоннаде на площади Героев. Он здесь женился. XIII
+        век</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/420_hungary_budapest_tour_st_matiash.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_45">
+        <title>Здание Красного креста (крест виден под шторками на фронтоне),
+        делили его с МИД</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/430_hungary_budapest_tour_red_cross.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_46">
+        <title>Минобороны на реставрации. Что будет - неведомо</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/440_hungary_budapest_tour_military.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_47">
+        <title>Гусар</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/450_hungary_budapest_tour_gusar.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Гусары появились в Венгрии при короле Матьяше (1458 год).
+      Происхождение слова вызывает споры. На венгерском húsz - "двадцать", но
+      двадцать чего? Версия гида - они воевали за 20 денежных единиц.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_48">
+        <title>Монастырь кармелиток</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/460_hungary_budapest_tour_carmel.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>В этом здании располагался монастырь кармелиток; потом театр, где
+      выступал Бетховет; потом пустовало при коммунистах; вернули церкви, но
+      церковь брать не захотела. Сейчас дворец премьера, если я правильно
+      понял гида.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_49">
+        <title>Рядом с монастырём кармелиток - дворец Шандора, резиденция
+        президента.</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/470_hungary_budapest_tour_president.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Президент в Венгрии играет представительскую роль, реальной власти
+      он не имеет.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_50">
+        <title>Здесь после реставрации будет какой-то суд</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/480_hungary_budapest_tour_cort.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Очень много реставрационных работ, заборы и краны портят
+      фотографии, проходы загорожены. Но будет красиво.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_51">
+        <title>Смена караула. Красивое действо с бросанием винтовок друг
+        другу</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/490_hungary_budapest_tour_karaul.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_52">
+        <title>Птичка в Буде</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/500_hungary_budapest_tour_turul_buda.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_53">
+        <title>Фонтан около королевского дворца, называется "Дети
+        рыбачат"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/505_hungary_budapest_tour_deti_ribachat.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_54">
+        <title>Дворец и конная статуя Евгения Савойского (1663 - 1736)</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/510_hungary_budapest_tour_savojskij.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Евгений Савойский - генералиссимус Священной Римской Империи. В
+      Вене дворец Бельведер - это его.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_55">
+        <title>Старый фуникулёр. Вагончики названы в честь монаха и
+        принцессы</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/520_hungary_budapest_tour_funikulor.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Если подниматься к Будайской крепости на машине, то это сложные
+      развязки, длинный серпантин и удовольствие поиска парковки - "Наш путь
+      извилист, но перспективы светлые" (С) Мао Цзэдун. Можно на фуникулёре,
+      можно пешком по тропинкам - на самом деле это не так долго, как кажется,
+      и несколько прекрасных смотровых площадок по пути.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_57">
+        <title>Фонтан со сценой охоты короля Матьяша</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/530_hungary_budapest_tour_matiash_hunt.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>В 1930-е годы Венгрия была королевством без короля, правил ей
+      Миклош Хорти, именовался регентом, по сути был мини-диктатором. Жил в
+      королевском дворце, а рядом в домике жила его охрана. Сейчас в домике
+      охраны кафе, но на верхнем этаже есть небольшая музейная
+      экспозиция.</para>
+
+      <figure xml:id="pic_hungary_budapest_tour_58">
+        <title>"Ох, рано встаёт охрана" (С) М\ф "Бременские музыканты"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/540_hungary_budapest_tour_guard.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_59">
+        <title>Ворота объединения Буды и Пешта (1873 год). Изгиб ворот
+        соответствует руслу Дуная</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/550_hungary_budapest_tour_gate.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_60">
+        <title>Чумной столб, за ним - МВД</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/560_hungary_budapest_tour_mvd.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_61">
+        <title>Св. Иштван в Будайской крепости</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/570_hungary_budapest_tour_ishtvan.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_62">
+        <title>Единственная настоящая башня Рыбацкого бастиона, остальные -
+        потешные, для праздника обретения родины</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/580_hungary_budapest_tour_bastion.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_tour_63">
+        <title>Ратуша Буды</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/tour/590_hungary_budapest_tour_ratusha_buda.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+    </section>
+
+    <section xml:id="sec_hungary_budapest_gelet">
+      <title>Гора Гелет</title>
+
+      <para/>
+    </section>
+  </chapter>
 
   <chapter>
     <title>Дания</title>
