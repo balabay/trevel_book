@@ -107,7 +107,7 @@
       </table>
     </section>
 
-    <section>
+    <section xml:id="sec_hungary_budapest_madiar">
       <title>"Будапешт - гордость мадьяров"</title>
 
       <para>"Будапешт - гордость мадьяров" - так называлась экскурсия, которую
@@ -238,7 +238,7 @@
       <para>Сейчас эта корона, присланная Иштвану, хранится в здании
       парламента, в главном зале под центральным куполом.</para>
 
-      <figure xml:id="pic_hungary_budapest_tour_6">
+      <figure xml:id="pic_hungary_budapest_tour_crown">
         <title>Корона Иштвана</title>
 
         <mediaobject>
@@ -269,7 +269,7 @@
       Геллерт, и на ней стоит памятник монаху (<xref
       linkend="sec_hungary_budapest_gelet"/>).</para>
 
-      <figure xml:id="pic_hungary_budapest_tour_7">
+      <figure xml:id="pic_hungary_budapest_tour_gellert">
         <title>Монах Геллерт на горе Геллерт</title>
 
         <mediaobject>
@@ -363,7 +363,7 @@
       последнее. Надо было что-то менять. На престол Австрийской империи
       взошёл новый император - Франц Иосиф, и поменял. Венгрия получила
       автономию практически во всём, за Австрией остались армия и внешняя
-      политика. </para>
+      политика.</para>
 
       <para>Начался период бурного экономического роста, две столицы - Вена и
       Будапешт - соревновались между собой, кто краше. В 1896 году было решено
@@ -391,7 +391,7 @@
 
         <listitem>
           <para>потешные домики, потом перестроенные в камне и ставшие
-          архитектурным музеем под открытым небом </para>
+          архитектурным музеем под открытым небом</para>
         </listitem>
 
         <listitem>
@@ -618,7 +618,7 @@
       становится Румыния, и Чехия попадает под крыло немцев. А это именно те
       страны, которым отошли огромные территории Венгрии. Венгрия обращается
       за помощью к Гитлеру, тот давит на союзников, и Венгрии отдают половину
-      территорий. </para>
+      территорий.</para>
 
       <para>Начинается война с СССР, Гитлер расчитывает на экономическую
       поддержку со стороны Венгрии, но последняя сама предлагает 200 тысяч
@@ -858,7 +858,7 @@
       занявшие второе и третье место, были также возведены, находятся позади
       парламента, дальше от реки. Много представительских залов, мало рабочих
       кабинетов. Какое-то время в здании также работал премьер, но сейчас он
-      перебрался в крепость Буды. </para>
+      перебрался в крепость Буды.</para>
 
       <para>Чтобы закончить с исторической частью:</para>
 
@@ -1203,9 +1203,828 @@
     </section>
 
     <section xml:id="sec_hungary_budapest_gelet">
-      <title>Гора Гелет</title>
+      <title>Гора Геллерт</title>
 
-      <para/>
+      <para>На правом берегу Дуная, чуть ниже по течению, чем королевский
+      дворец, расположена гора Геллерт. Древняя легенда о происхождении
+      названия описана здесь: <xref
+      linkend="pic_hungary_budapest_tour_gellert"/>. </para>
+
+      <figure xml:id="pic_hungary_budapest_gellert_0">
+        <title>На горе колоннада и памятник монаху Геллерту</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/005_hungary_budapest_gellert_statue.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Потом, когда венгры начали восставать против австрийцев, на этой
+      горе Австрия построила крепость, чтобы было удобно контролировать и, при
+      случае, обстреливать Буду и Пешт.</para>
+
+      <para>Добраться из Пешта проще всего на метро, по зелёной линии до
+      станции Геллерт (Szent Gellért tér-Műegyetem). Я покупал проездной на
+      день на все виды транспорта. Первый день купил онлайн, у меня почему-то
+      не включился роуминг на телефоне, и я обнаружил, что без интернета не
+      могу провалидировать билет при посадке. Ездил без валидации. Контролёров
+      видел, они стояли один раз на входе в станцию метро, один раз на выходе,
+      но меня не трогали, и я тихонько прошёл мимо. На второй день решил, что
+      надо купить в автомате. Обнаружил, что на жёлтой линии большинство
+      автоматов не работают, так пешочком и дошёл до центра, от станции к
+      станции; на Оперу посмотрел по пути. Купил суточный проездной в автомате
+      на станции метро перед парламентом, и не понял, как его валидировать
+      (может суточный и не надо) при посадке. В общем, ездил с
+      невалидированным.</para>
+
+      <para>На выходе из метро - купальни Геллерт; пишут в отзывах, что очень
+      красиво внутри. Но моя цель была гора, а не бани:</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>монастырь паолинов в пещере</para>
+        </listitem>
+
+        <listitem>
+          <para>крепость и монумент Свободы</para>
+        </listitem>
+
+        <listitem>
+          <para>смотровые площадки</para>
+        </listitem>
+      </itemizedlist>
+
+      <figure xml:id="pic_hungary_budapest_gellert_1">
+        <title>Церковь паолинов в\на горе Геллерт</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/030_hungary_budapest_paoline.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Паолины (последователи святого Павла) обустроили себе небольшую,
+      но симпатичную церковь в искусственно вырытой пещере в горе Геллерт.
+      Сами монахи живут рядом, но в обычных домах, не в пещере; в пещере
+      только церковь-музей. Добродушные и весёлые билетёры при покупке билета
+      предлагают и аудиогид (есть на русском, входит в стоимость
+      билета).</para>
+
+      <figure xml:id="pic_hungary_budapest_gellert_2">
+        <title>Вход в церковь паолинов</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/040_hungary_budapest_paoline_entrance.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_3">
+        <title>Основная экспозиция - за нижней дверцей</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/050_hungary_budapest_paoline_holl.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_4">
+        <title>Церковная пещера</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/060_hungary_budapest_cave.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_5">
+        <title>Пещера внутри</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/070_hungary_budapest_paoline_cave_inside_1.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_6">
+        <title>Венгерская корона узнаваема по склонённому кресту</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/080_hungary_budapest_paoline_cave_ishtvan.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Подробнее о короне здесь: <xref
+      linkend="pic_hungary_budapest_tour_crown"/>.</para>
+
+      <figure xml:id="pic_hungary_budapest_gellert_7">
+        <title>Один из залов в пещере</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/090_hungary_budapest_paoline_church.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_8">
+        <title>Колокол и архангел</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/100_hungary_budapest_paoline_bell.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_9">
+        <title>Это - липа. В смысле, всё из липы вырезано</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/110_hungary_budapest_paoline_lipa.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Я думал, что в католических храмах даты на стене - это посещение
+      храма папскими легатами. Но здесь иначе, здесь - наиболее значимые даты
+      в истории ордена паолинов:</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>1250 - основание ордена</para>
+        </listitem>
+
+        <listitem>
+          <para>1934 - возвращение монахов в пещеры</para>
+        </listitem>
+
+        <listitem>
+          <para>1956 - запрет ордена после подавления венгерского
+          восстания</para>
+        </listitem>
+
+        <listitem>
+          <para>1989 - восстановление деятельности ордена в этих
+          пещерах</para>
+        </listitem>
+      </itemizedlist>
+
+      <para>Венгры по дереву работают мало. Все деревянные изделия - подарок
+      резчика из Румынии; изготовлены из липы - мягкое и удобное в обработке
+      дерево.</para>
+
+      <para>Справа - бочонок со святой водой, рядом с ним стоят бутылочки;
+      можно набрать святой воды, и оплатить символическую цену в кассе на
+      выходе.</para>
+
+      <figure xml:id="pic_hungary_budapest_gellert_10">
+        <title>Вид из пещеры</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/120_hungary_budapest_paoline_view.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_11">
+        <title>Свечи ставят на свежем воздухе, а не в пещере</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/130_hungary_budapest_candles.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Свечи настоящие, а не как в Лиссабоне - лампочки, включающиеся за
+      монетку (<xref linkend="pic_cathedral_lamps"/>).</para>
+
+      <figure xml:id="pic_hungary_budapest_gellert_12">
+        <title>Перед церковью паолинов - святой Иштван, не в короне</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/010_hungary_budapest_gellert_ishtvan.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_13">
+        <title>Мост Свободы, за ним - вычурной формы выставочный зал,
+        напоминающий тбилисский Мост Мира ("прокладка Always-Ultra" в
+        народе)</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/020_hungary_budapest_always_ultra.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>От паолинов - долгий подъём к крепости и статуе Свободы.</para>
+
+      <figure xml:id="pic_hungary_budapest_gellert_14">
+        <title>Свобода. От чего - каждый решает для себя</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/150_hungary_budapest_libre.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Со смотровых площадок открываются замечательные виды.</para>
+
+      <figure xml:id="pic_hungary_budapest_gellert_15">
+        <title>Мост Свободы</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/160_hungary_budapest_libre_bridge.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_16">
+        <title>Круизы по Дунаю, многодневные</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/170_hungary_budapest_libre_ships.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_17">
+        <title>Правый берег Дуная, Буда</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/180_hungary_budapest_libre_buda.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_18">
+        <title>Левый берег Дуная, Пешт. Собор святого Иштвана</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/190_hungary_budapest_libre_pest.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_19">
+        <title>Наверху горы - отличные смотровые площадки</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/200_hungary_budapest_libre_view_point.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_20">
+        <title>Только вот если б ещё деревья около смотровых площадок
+        пообрезали</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/230_hungary_budapest_libre_trees.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_21">
+        <title>"Освободителям советским героям от благодарного венгерского
+        народа". Уже этой надписи нет.</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/210_hungary_budapest_libre_su.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_22">
+        <title>Дунай</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/220_hungary_budapest_libre_dunaj.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_23">
+        <title>Цитадель на реконструкции. Окрестности выглядят как
+        заброшка</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/240_hungary_budapest_libre_zabroshka.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_24">
+        <title>Чтобы в крепость не лазили, она окружена защитными
+        стенами</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/250_hungary_budapest_walls.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_25">
+        <title>Мост Эржебет - после войны восстановлен последним, имеет
+        наиболее современный вид</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/260_hungary_budapest_libre_bridge_new.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_26">
+        <title>Мост Эржебет</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/270_hungary_budapest_libre_bridge_me.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_27">
+        <title>Тотемная птица нации - Турул</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/280_hungary_budapest_libre_bird.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_gellert_28">
+        <title>Почти как в Харькове "Зеркальная струя"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/gellert/290_hungary_budapest_libre_mirror.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+    </section>
+
+    <section>
+      <title>По Дунаю в Будапеште</title>
+
+      <para>Будапешт стоит на берегах Дуная. Дунай - большая судоходная река,
+      по ней ходят многодневные круизные корабли - плавучие отели, плавучие
+      рестораны, грузовые суда, прогулочные катера.</para>
+
+      <para>Одно из самых популярных развлечений для туристов в Будапеште -
+      прогулка на катере по Дунаю. Туров огромное множество, можно бронировать
+      онлайн, можно просто пройтись по набережной и выбрать тот катер, который
+      тебе нравится. Большинство прогулок отправляются от причалов между
+      мостом Эржбет и мостом Сечени с берега Пешта. Наиболее популярное время
+      прогулок - закат, когда уже включилась подсветка, но ещё не совсем
+      темно; на такие поездки стоит очередь, и билет имеет смысл бронировать
+      заранее. На дневные экскурсии купить билет проблемы не
+      составляет.</para>
+
+      <figure xml:id="pic_hungary_budapest_ship_1">
+        <title>Плавучий отель для многодневных круизов по Дунаю</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/010_hungary_budapest_ship_hotel.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_2">
+        <title>Плавучий ресторан</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/020_hungary_budapest_ship_restoran.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_3">
+        <title>Для коротких (около часа) прогулок плавсредства попроще</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/030_hungary_budapest_ship_short_term.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_4">
+        <title>Можно совместить ресторан и прогулку - получается
+        ретробухлоход</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/040_hungary_budapest_ship_buhlohod.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_5">
+        <title>Маршрут круиза, около 50 минут</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/050_hungary_budapest_ship_track.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>В ожидании отправления можно погулять по набережной, посидеть на
+      лавочках на берегу реки. В будние дни относительно свободно, в
+      воскресенье людей много. Возле лавочек стоят "барбекюшницы", отдыхающие
+      на них могут приготовить еду.</para>
+
+      <figure xml:id="pic_hungary_budapest_ship_6">
+        <title>Барбекю на набережной</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/060_hungary_budapest_ship_barbequ.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_7">
+        <title>Вписывается новое здание в архитектурный ордер берегов
+        Дуная?</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/070_hungary_budapest_ship_old_new.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_8">
+        <title>Подходим к мосту Сечени</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/080_hungary_budapest_ship_secheny_1.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_9">
+        <title>Из-под моста Сечени уже виден парламент</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/090_hungary_budapest_ship_secheny_2.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_10">
+        <title>Набережная Пешта в районе парламента</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/100_hungary_budapest_ship_view_parlament.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_11">
+        <title>Памятник князю Ференцу II Ракоци</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/110_hungary_budapest_ship_rakozi.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Подробнее о князе Ракоци, парламенте и других венгерских героях
+      здесь: <xref linkend="sec_hungary_budapest_madiar"/>.</para>
+
+      <figure xml:id="pic_hungary_budapest_ship_12">
+        <title>Парламент</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/120_hungary_budapest_ship_par_1.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_13">
+        <title>Памятник премьер-министру Венгрии Иштвану Тисе. Неоднозначная
+        личность</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/140_hungary_budapest_ship_ishtvan_tica.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_14">
+        <title>Мост Маргид, изначально спроектирован Эйфелем, после войны
+        восстановлен. "Разворачиваемся и алга" (С) КВН "Четыре
+        татарина"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/150_hungary_budapest_ship_eiffel.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_15">
+        <title>Теперь идем вдоль берега Буды</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/160_hungary_budapest_ship_buda.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_16">
+        <title>Церковь святого Матьяша, башенки Рыбацкого бастиона</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/170_hungary_budapest_ship_bastion.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_17">
+        <title>На горе над "Европой" - резиденции президента (дворец Шандора)
+        и премьера (монастырь Кармелиток)</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/180_hungary_budapest_ship_prez_premier.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_18">
+        <title>Турул над фуникулёром</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/190_hungary_budapest_ship_turul.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>После разворота "поезд едет на Кавказ, солнце светит прямо в глаз"
+      (С) Нескладушки. Фотографировать не получалось.</para>
+
+      <figure xml:id="pic_hungary_budapest_ship_19">
+        <title>Гармонично-эклектично</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/200_hungary_budapest_ship_eklectics.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_20">
+        <title>И снова разворот. "Путь домой" (С) "Земляне"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/210_hungary_budapest_ship_turn.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_21">
+        <title>Фото с венгерским флагом</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/220_hungary_budapest_ship_flag.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_22">
+        <title>На верхней палубе холодно и ветрено, зато нет синих
+        стёкол</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/230_hungary_budapest_ship_top_deck.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_23">
+        <title>Выставочный комплекс Bálna, с музеем современного
+        искусства</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/240_hungary_budapest_ship_showroom.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_24">
+        <title>Политех на будайском берегу</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/250_hungary_budapest_ship_politeh.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_25">
+        <title>Бани Геллерт и гора Геллерт</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/260_hungary_budapest_ship_gellert.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_26">
+        <title>Статуя Свободы над мостом Свободы</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/270_hungary_budapest_ship_liberty.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_27">
+        <title>Церковь паолинов, теперь на фото с корабликом</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/280_hungary_budapest_ship_paoline_ship.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_28">
+        <title>Мост Свободы, купальни Геллерт, кораблик "Цитадель", монастырь
+        паолинов, статуя Свободы на горе Геллерт и флаг над цитаделью. И
+        Дунай. Для полного "бинго" не хватает колоннады с монахом
+        Геллертом</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/290_hungary_budapest_ship_bingo.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_29">
+        <title>Мост Эржебет - самый новый в Будапеште через Дунай
+        (восстановлен после войны последним, немцы взорвали все мосты)</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/300_hungary_budapest_ship_ersebet.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_30">
+        <title>Католическая церковь напротив моста Эржебет. Заложена в 1046
+        году, но фасад в барочном стиле</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/310_hungary_budapest_ship_katolic.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_31">
+        <title>Православная церковь Богородицы, между мостами Эржебет и
+        Сечени. Службы ведутся на венгерском и на русском языке</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/320_hungary_budapest_ship_ortodox.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_32">
+        <title>Вид на королевский дворец из-под моста Эржебет</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/330_hungary_budapest_ship_under_ersebet.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_ship_33">
+        <title>У судна есть зеркала заднего вида</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/ship/340_hungary_budapest_ship_mirror.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
     </section>
   </chapter>
 
