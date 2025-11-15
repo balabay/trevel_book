@@ -803,20 +803,22 @@
       <para>Здесь нужно обратить внимание на простую коробку здания слева от
       собора, которая вернёт к событиям Второй мировой войны.</para>
 
-      <para>Советские войска начали штурм Будапешта на Рождество
-      (католическое) 1944 года. К этому моменту уже было известно, что
-      Будапешт после победы над державами Оси перейдет в зону контроля СССР, и
-      было принято решение вести штурм в щадящем режиме, стараясь сохранить
-      город, без бомбардировок и артиллерии. Это означало дополнительные
-      потери. При штурме Будапешта погибло около 220 тысяч советских солдат, и
-      80 тысяч немцев. Немцы держали оборону на высотах Буды, и ожесточённо
-      сопротивлялись в городских кварталах Пешта. Штурм занял около трёх
-      недель. Город старались не бомбить, но авиация союзников усиленно
-      обрабатывала производственные мощности в окрестностях Будапешта; если
-      бомбардировщик получал повреждения, то он сбрасывал бомбы куда придётся,
-      и старался дотянуть до своего аэродрома. Некоторые бомбы падали на Пешт.
-      На местах их падений в послевоенное время появились здания, гораздо
-      более простые по архитектуре, чем строения вокруг.</para>
+      <para xlink:title="Штурм Будапешта"
+      xml:id="para-hungary-budapest-war">Советские войска начали штурм
+      Будапешта на Рождество (католическое) 1944 года. К этому моменту уже
+      было известно, что Будапешт после победы над державами Оси перейдет в
+      зону контроля СССР, и было принято решение вести штурм в щадящем режиме,
+      стараясь сохранить город, без бомбардировок и артиллерии. Это означало
+      дополнительные потери. При штурме Будапешта погибло около 220 тысяч
+      советских солдат, и 80 тысяч немцев. Немцы держали оборону на высотах
+      Буды, и ожесточённо сопротивлялись в городских кварталах Пешта. Штурм
+      занял около трёх недель. Город старались не бомбить, но авиация
+      союзников усиленно обрабатывала производственные мощности в окрестностях
+      Будапешта; если бомбардировщик получал повреждения, то он сбрасывал
+      бомбы куда придётся, и старался дотянуть до своего аэродрома. Некоторые
+      бомбы падали на Пешт. На местах их падений в послевоенное время
+      появились здания, гораздо более простые по архитектуре, чем строения
+      вокруг.</para>
 
       <para>Буду бомбили сильно. Это была крепость, фестунг, охраняемая
       сильными боеспособными подразделениями численностью около 40 тысяч, и
@@ -1208,7 +1210,7 @@
       <para>На правом берегу Дуная, чуть ниже по течению, чем королевский
       дворец, расположена гора Геллерт. Древняя легенда о происхождении
       названия описана здесь: <xref
-      linkend="pic_hungary_budapest_tour_gellert"/>. </para>
+      linkend="pic_hungary_budapest_tour_gellert"/>.</para>
 
       <figure xml:id="pic_hungary_budapest_gellert_0">
         <title>На горе колоннада и памятник монаху Геллерту</title>
@@ -2021,6 +2023,567 @@
         <mediaobject>
           <imageobject>
             <imagedata fileref="vengriya/budapest/ship/340_hungary_budapest_ship_mirror.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+    </section>
+
+    <section>
+      <title>Атомный бункер</title>
+
+      <para>В горе Буды, на которой стоит Рыбацкий бастион и дворцы, есть
+      целая сеть подземных ходов и помещений. Одна её часть, открытая для
+      посетителей, это Лабиринт; вторая - подземный госпиталь и атомный
+      бункер.</para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_1">
+        <title>Лабиринт и Атомный бункер</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/010_hungary_budapest_nuclear_map.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Вход в Лабиринт (Labyrinth of Buda Castle) находится на улице Uri,
+      легко локализуется на карте.</para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_2">
+        <title>Лабиринт честно предупреждает: фотографировать нельзя</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/020_hungary_budapest_labirint.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_3">
+        <title>Буклет лабиринта</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/015_hungary_budapest_labirint_buklet.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>В туристическом мире известно, что если "нельзя", но очень
+      хочется, то это значит "можно", поэтому запрет на фотографирование не
+      воспрепятствовал выкладыванию в интернет фотографий из этого подземелья.
+      Кому будет интересно, тот найдёт. Одна из достопримечательностей - здесь
+      сидел прототип вампиров Дракула, известный в народе как "Влад
+      Колосажатель". Я в лабиринт не пошёл, я посетил подземный госпиталь и
+      атомный бункер.</para>
+
+      <para>Добираться до подземного госпиталя лучше тоже через подземелье -
+      метро по красной линии (M2) до конечной станции Déli pályaudvar.</para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_4">
+        <title>Новые линии метро Будапешта выглядят современно, чисто и
+        ухожено. Поезда длинные</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/030_hungary_budapest_metro_m2.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>От метро через парк и в горку, госпиталь находится примерно на
+      середине горы.</para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_5">
+        <title>Подъём на Будайскую гору с обратной её стороны</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/040_hungary_budapest_nuclear_back_side.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Вход в бункер перегораживает одну из сторон улочки, идущей вдоль
+      склона горы. Расписание экскурсий есть на сайте
+      https://www.sziklakorhaz.eu/en (в общем каждый час, начиная с 10:00),
+      есть англоязычные группы, есть аудиогиды. Самостоятельно ходить не
+      дадут, только с группой, а то потеряться можно, но, если не понимаешь
+      гида, то сможешь слушать аудио на родном языке. Про русский не
+      спрашивал, но, думаю, есть. При покупке билетов (это вполне можно
+      сделать онлайн, а можно и прямо в киоске в музее, без кассира), если не
+      заинтересован в налоговой отчётности, нужно выбрать "пожертвование"
+      (donation), это дешевле.</para>
+
+      <para>О том, что фотографировать нельзя, узнаёшь только после оплаты
+      билета. Тем не менее, в интернете полно фотографий из этого музея. Я
+      правил не нарушал, наверное, не очень хотелось. Приобрёл в конце
+      несколько открыток. У меня стираются впечатления из памяти, и хочется
+      иметь фотки, чтобы их освежить. Редиски они (С) "Джентельмены
+      удачи".</para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_6">
+        <title>Фильм про госпиталь, начало</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/050_hungary_budapest_nuclear_no_photo.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Перед началом экскурсии показывают фильм про госпиталь и бункер на
+      венгерском языке с английскими субтитрами. Про немцев плохого ни слова,
+      а коммунисты - диктаторы. Но вентилировать помещения диктаторским
+      оборудованием, и рубить бабло (уходя от налогов через систему
+      пожертвований) на показе того, что диктаторами построено - не
+      зазорно.</para>
+
+      <para>Далее - перевод английских субтитров с иллюстрациями.</para>
+
+      <para>Офисы большинства государственных учреждений Венгрии располагались
+      в районе Будайского замка, поэтому строительство убежища было
+      приоритетной задачей.</para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_7">
+        <title>Первоначально планировалось создать защищённый от бомб пункт
+        первой помощи к 1939 году</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f000091.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_8">
+        <title>После начала Второй мировой войны мэрия Будапешта
+        откорректировала планы</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f000496.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Вместо простого убежища началось строительство большого
+      безопасного госпиталя. "Госпиталь в скале" открыл свои двери для
+      пострадавших от воздушных налётов в феврале 1944 года, официально было
+      заявлено: "Защищённый госпиталь в столице готов. Современные
+      операционные, инструменты и оборудование доступно для людей,
+      пострадавших от воздушных налётов". </para>
+
+      <para>Изначально госпиталь был спроектирован на 60 пациентов, но их
+      число быстро возрасло до 200. </para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_9">
+        <title>Оснащение было по последнему слову техники как с медицинской,
+        так и со строительной стороны</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f002154.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_10">
+        <title>Госпиталь имел операционные комнаты, рентген-кабинет,
+        реанимационные и два дизель-генератора</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f002245.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_11">
+        <title>Расположенный неподалёку госпиталь св. Иоанна отвечал за
+        персонал и управление</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f002493.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Доктор Иштван Ковац был назначен директором, ему помогали ещё две
+      дюжины докторов - некоторые из них были призваны по приказу. Волонтёры и
+      медсёстры Красного Креста - многие из них были выходцами из высшего
+      общества - присоединились к персоналу. Первоначальным назначением этого
+      места была исключительно помощь пострадавшим от авиаударов. </para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_12">
+        <title>На практике госпиталь принимал всех, особенно во время штурма
+        Будапешта</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f002971.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Во время штурма госпиталь был переполнен, в нём находилось около
+      650 пациентов. Взрывами была повреждена систем подачи воды в районе
+      Будайского замка, что привело к катастрофе в госпитале: смертность
+      неимоверно возрасла из-за распространения инфекций. </para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_13">
+        <title>Несмотря на героизм докторов и медсестёр, недостаток
+        медикаментов ещё больше усугублял ситуацию</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f004161.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Внезапной атакой советские войска захватили госпиталь св. Иоанна.
+      </para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_14">
+        <title>Снабжение питанием и медикаментами упало до критического
+        минимума</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f004843.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_15">
+        <title>Штурм Будапешта оказался третьим по длительности штурмом за всю
+        войну.</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f005054.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>(о причинах долгого штурма рассказывал здесь: <xref
+      linkend="para-hungary-budapest-war"/>; если кратко - советские войска
+      берегли город и не бомбили его, неся огромные потери; но венгры об этом
+      предпочли не вспоминать).</para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_16">
+        <title>Госпиталь обслуживал население до июня 1945</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f005274.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_17">
+        <title>Многие доктора и медсёстры затем покинули страну</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f005428.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Медицинская лаборатория арендовала бункер и производила вакцину
+      против тифа до перехода в социалистическую собственность в 1949 году.
+      Коммунистические диктаторы решили провести реконструкцию объекта и
+      перевели его в разряд "совершенно секретно" в 1950 году. </para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_18">
+        <title>Работы по модернизации были проведены в 1950-1954 годах</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f006287.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_19">
+        <title>Был добавлен безопасный подъезд для машин скорой помощи, сейчас
+        он используется как вход в музей</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f006349.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Советский Союз присоединил Венгрию к группе своих союзных
+      государств. </para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_20">
+        <title>Венгры восстали против коммунистического диктата 23 октября
+        1956 года</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f007367.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_21">
+        <title>Госпиталь возобновлял свою работу в период с 14 октября по 22
+        декабря 1956 года</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f007497.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_22">
+        <title>Много молодых повстанцев получили в госпитале медицинскую
+        помощь</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f006872.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_23">
+        <title>Будайский замок был одним из оплотов революционеров</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f006768.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Объект получил дальнейшее развитие в связи с возникновением
+      ядерной угрозы. Он достиг своего максимального размера, 2400 квадратных
+      метров, в 1962 г. Госпиталь и атомный бункер были открыты в момент
+      Карибского кризиса в октябре 1962 г. </para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_24">
+        <title>Безопасный подъезд, герметичные двери, аварийные выходы,
+        фильтрация воздуха от нервно-паралитических газов - всё это было
+        построено и введено в эксплуатацию</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f008586.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_25">
+        <title>Холодная война потребовала очень дорогих решений для защиты от
+        атомных ударов и химических атак</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251019_110106-30fps-f008711.png"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Начиная с 1967 года, одна семья отвечала за содержание госпиталя.
+      Муж поддерживал работоспособность оборудования вентиляции и очистки
+      воздуха, жена стерилизовала постельные принадлежности каждые две недели.
+      Их дети росли в помещениях госпиталя, играя детской железной дорогой и
+      катаясь на велосипеде по огромному комплексу. </para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_26">
+        <title>Госпиталь в скале и атомный бункер были превращены в музей и
+        полностью обновлены в 2006-2008 году</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251109_114758.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_27">
+        <title>Экспозиция была открыта для посетителей в марте 2008 года, и
+        включала более 70 восковых фигур</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251109_114811.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_28">
+        <title>На сегодняшний день посетителям представлено более 1500
+        экспонатов и более 200 восковых фигур</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251109_114824.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_29">
+        <title>Открытка "Госпиталь в скале. Атомный бункер" </title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251109_114900.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_30">
+        <title>Ещё одна открытка "Госпиталь в скале. Атомный бункер"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251109_114923.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_30_1">
+        <title>Ещё одна открытка "Госпиталь в скале. Атомный бункер"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/20251109_114914.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Из запомнившегося от экскурсовода:</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>во время восстания 1956 года в госпитале лежали также и
+          беременные, родилось несколько детей. Одна из рожденных в госпитале
+          приходила в него после открытия музея, показывают её
+          фотографию</para>
+        </listitem>
+
+        <listitem>
+          <para>важность связи с внешним миром понимали прекрасно - даже в
+          самые тяжкие времена, когда госпиталь был переполнен, в комнату
+          связи пациентов не клали</para>
+        </listitem>
+
+        <listitem>
+          <para>для дезинфекции в автоклавах использовалась вода. Когда воды
+          не стало, дезинфицировать оказалось невозможно. Когда закончились
+          перевязочные материалы, начали их использовать с умерших. Всё это
+          привело к заражениям и очень высокой смертности</para>
+        </listitem>
+
+        <listitem>
+          <para>пропуск работника красного креста давал право на передвижение
+          по стране. Много таких пропусков было выписано евреям</para>
+        </listitem>
+
+        <listitem>
+          <para>были отдельные палаты для женщин, мужчин и военных</para>
+        </listitem>
+
+        <listitem>
+          <para>изначально энергоснабжение проектировалось полностью
+          электрическое, как самый безопасный способ для подземелья</para>
+        </listitem>
+
+        <listitem>
+          <para>в период восстания 1956 года в Будапеште оказался Элвис
+          Пресли, и он содействовал присылке гуманитарной и медицинской помощи
+          повстанцам, показывают сохранившиеся индивидуальные медицинские
+          пакеты от американцев</para>
+        </listitem>
+
+        <listitem>
+          <para>экспозиция посвящена также военной медицине. В одном из
+          подземелий стоит медицинский вертолёт. На вопрос "как затащили"
+          отвечают "по частям"</para>
+        </listitem>
+
+        <listitem>
+          <para>системы вентиляции атомного бункера работают до сих пор, их
+          включают ночью, потому что очень шумные</para>
+        </listitem>
+
+        <listitem>
+          <para>для атомного бункера сделали большие запасы воды. Воду
+          периодически меняли в запасах. Поливальные машины приезжали поливать
+          клумбы в Будайском замке, вода заливалась в специальные отверстия.
+          Одно из отверстий вело к дренажной системе клумбы, а второе - в
+          подземное хранилище воды</para>
+        </listitem>
+
+        <listitem>
+          <para>в случае применения атомного оружия был строгий регламент, что
+          нужно делать. После специального сигнала давалось 20 минут, чтобы
+          персонал прибыл в бункер. После этого двери закрывались на два дня -
+          "кто не успел, тот опоздал". Спустя два дня вход в бункер
+          открывался, но всем пришедшим проводилась дезактивация: мыли и
+          обривали все волосы на теле</para>
+        </listitem>
+
+        <listitem>
+          <para>про девочку из японской легенды о бумажных журавликах. В моё
+          пионерское детство рассказывали, что она умерла, успев сделать
+          только девятьсот с чем-то. Здесь назвали имя девочки, в момент
+          атомной бомбардировки ей было около 7, она сделала чуть больше
+          тысячи журавликов, умерла в возрасте около 12 лет</para>
+        </listitem>
+      </itemizedlist>
+
+      <para>После посещения музея можно подняться в Будайскую крепость: лифт и
+      лестница сразу на выходе из музея.</para>
+
+      <figure xml:id="pic_hungary_budapest_nuclear_31">
+        <title>Лифт в Будайскую крепость от музея</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="vengriya/budapest/nuclear/060_hungary_budapest_elevator.jpg"
                        format="PNG" width="750"/>
           </imageobject>
         </mediaobject>
