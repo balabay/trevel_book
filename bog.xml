@@ -1205,7 +1205,7 @@
     </section>
 
     <section xml:id="sec_hungary_budapest_gelet">
-      <title>Гора Геллерт</title>
+      <title>Будапешт. Гора Геллерт</title>
 
       <para>На правом берегу Дуная, чуть ниже по течению, чем королевский
       дворец, расположена гора Геллерт. Древняя легенда о происхождении
@@ -2030,7 +2030,7 @@
     </section>
 
     <section>
-      <title>Атомный бункер</title>
+      <title>Будапешт. Атомный бункер</title>
 
       <para>В горе Буды, на которой стоит Рыбацкий бастион и дворцы, есть
       целая сеть подземных ходов и помещений. Одна её часть, открытая для
@@ -2673,6 +2673,12 @@
             </row>
 
             <row>
+              <entry>Парки и улицы</entry>
+
+              <entry>28.09.2024, 19.10.2024</entry>
+            </row>
+
+            <row>
               <entry>Роскилле (Roskilde)</entry>
 
               <entry>06.05.2025</entry>
@@ -2699,7 +2705,7 @@
             <row>
               <entry>Копенгаген. Кастеллет и окрестности</entry>
 
-              <entry>14.12.2024</entry>
+              <entry>29.09.2024, 14.12.2024</entry>
             </row>
 
             <row>
@@ -3675,6 +3681,721 @@
         </figure>
 
         <para>Очень красивый город, приятные люди.</para>
+      </section>
+
+      <section>
+        <title>Парки и улицы</title>
+
+        <section>
+          <title>Замок Росенборг </title>
+
+          <para>Замок Росенборг находится с центре Копенгагена, в пешей
+          доступности от метро Kongens Nytorv (Новая королевская площадь).
+          Замок окружён ухоженным и подстриженным ("французским", в
+          противоположность "английскому") парком - на карте он обозначен как
+          "Королевский сад". В замке музей о делах королевских, и, как и в
+          Швеции (<xref linkend="sec_sweden_stokholm_crowns"/>), сокровищница
+          с королевскими коронами.</para>
+
+          <figure xml:id="pic_cph_streets_1">
+            <title>Королевский сад</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/010_cph_rosenborg_park.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_2">
+            <title>Кого-то зовёт женщина, "всю жизнь проходившая в одном и том
+            же" (С) "Орёл-решка, Огненная земля"</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/020_cph_rosenborg_park_girl.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Желаний не исполняет, а то было бы заметно - <xref
+          linkend="pic_hungary_budapest_tour_35"/>.</para>
+
+          <figure xml:id="pic_cph_streets_3">
+            <title>Во рву плавают рыбы солидных размеров</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/030_cph_rosenborg_park_fish.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_4">
+            <title>Замок Росенборг </title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/040_cph_rosenborg_park_me.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_5">
+            <title>Дикие гуси</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/050_cph_rosenborg_park_goos.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+        </section>
+
+        <section>
+          <title>Ботанический сад</title>
+
+          <para>Рядом с замком Росенборг находится ботанический сад и
+          краеведческий музей. Возле музея лежит железный метеорит.</para>
+
+          <figure xml:id="pic_cph_streets_6">
+            <title>Вот такое вот над нами летает</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/053_cph_orangereja_meteorit.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_7">
+            <title>Ботанический сад</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/055_cph_orangereja_park.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_8">
+            <title>Оранжерея</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/060_cph_orangereja_building.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_9">
+            <title>Золотая рыбка. Тоже желания не исполнила, но я её и не
+            ловил</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/070_cph_orangereja_fish.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_10">
+            <title>Растут в открытом грунте, время - скандинавский конец
+            сентября</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/080_cph_orangereja_open_air.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_11">
+            <title>Листья Виктории</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/090_cph_orangereja_victoria.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_12">
+            <title>Так "цветёт" папоротник - спорами</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/100_cph_orangereja_flower.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_13">
+            <title>А бамбук пока не цветёт (бамбук цветёт один раз, потом вся
+            роща погибает)</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/110_cph_orangereja_bambo_no_flowers.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_14">
+            <title>Да что ж оно такое мне всё видится...</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/120_cph_orangereja_xxx.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_15">
+            <title>Всё так закручено</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/130_cph_orangereja_twisted.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_16">
+            <title>Жарко в джунглях</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/140_cph_orangereja_hot.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_17">
+            <title>Дикая орхидея</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/150_cph_orangereja_orhid.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Кажется, "Дикая орхидея" - последний фильм, на который мои
+          родители сходили вдвоём в кинотеатр.</para>
+
+          <figure xml:id="pic_cph_streets_18">
+            <title>А у нас похожие серёжки тополя сбрасывают</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/160_cph_orangereja_serga.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_19">
+            <title>Цветок кактуса "питахайя" в оранжерее и на рынке (фото с
+            рынка - Википедия)</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/170_cph_orangereja_pita.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_20">
+            <title>Кактусовая роща в небогатой солнцем Дании</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/180_cph_orangereja_cactus.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+        </section>
+
+        <section>
+          <title>Бабочки</title>
+
+          <para>Часть экспозиции оранжереи - выставка бабочек.</para>
+
+          <figure xml:id="pic_cph_streets_21">
+            <title>Бабочка села на телефон</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/190_cph_orangereja_but.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_22">
+            <title>Куколки</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/200_cph_orangereja_doll.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_23">
+            <title>Её кормят просто за то, что она бабочка</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/210_cph_orangereja_food.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_24">
+            <title>"Сержант Дж..., я не видел вас на занятиях по маскировке!"
+            - "Спасибо, сэр!" (С) Американский анекдот</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/220_cph_orangereja_hidden.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_25">
+            <title>Вот такие здесь живут</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/230_cph_orangereja_types.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_26">
+            <title>Гусеница самой большой бабочки в коллекции</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/240_cph_orangereja_biggest.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_video">
+            <title>Видео с бабочками</title>
+
+            <mediaobject>
+              <videoobject>
+                <videodata fileref="denmark/Copenhagen/streets/245_cph_orangereja_video.mp4"
+                           width="1024"/>
+              </videoobject>
+            </mediaobject>
+          </figure>
+        </section>
+
+        <section>
+          <title>Улицы</title>
+
+          <para>После тропического леса - прогулка по улицам красивого
+          северного города.</para>
+
+          <figure xml:id="pic_cph_streets_27">
+            <title>Жилой дом (внутренний двор - карты Гугла)</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/250_cph_streets_living_house.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Поглядеть во внутренние дворики можно, полетав над
+          Копенгагеном на гидроплане - <xref
+          linkend="sec_denmark_cph_15"/>.</para>
+
+          <figure xml:id="pic_cph_streets_28">
+            <title>Очередь за бургером на заправке</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/260_cph_streets_burger.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Эта бургерная - очень популярное место. Меня туда водил
+          знакомый датчанин. Традиция пивопития в Копенгагене весьма
+          своеобразная. Пиво пьют после работы. Обед у датчан на работе
+          ранний, поэтому в пивную приходишь хорошо проголодавшимся. Пьётся
+          2-3 бокала пива без никакой закуски под разговоры, которые
+          становятся всё веселее и веселее. Потом компания перемещается в
+          заведение, где уже есть еда, и праздник продолжается, включая пиво,
+          насколько позволяет здоровье. В день моего отъезда из Дании, в
+          предрождественскую пятницу вечером, меня пригласил местный попить
+          пива. Мы пошли в центр города, не нашли ни одного места, где можно
+          зайти посидеть, и приткнулись в кафе "Электрический угол"
+          ("Elektriske Hjørne") на улице на металлических стульях, чтобы
+          выполнить первоначальную заправку пивом. Мы были далеко не одни
+          такие, сидящие на улице с пивом. Замёрзли конкретно, и двинулись за
+          закуской. Не найдя столиков в нескольких кафе по дороге, подошли вот
+          к этой бургерной. Было холодно, ветрено и безлюдно. Съели бургеры
+          (вкусные) и, дрожа от холода, разошлись. Время за разговором провели
+          хорошо, но я замёрз.</para>
+
+          <figure xml:id="pic_cph_streets_29">
+            <title>Начало главной туристической улицы города Строгет</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/270_cph_streets_stroget_1.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_30">
+            <title>Строгет, начало</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/280_cph_streets_stroget_2.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_31">
+            <title>Строгет, перпендикулярная ей улица</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/290_cph_streets_stroget_3.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_32">
+            <title>Строгет, продолжение</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/300_cph_streets_stroget_4.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_33">
+            <title>Фонтан аистов на улице Строгет</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/shpili/350_cph_shpili_aisti.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_34">
+            <title>Бутики ("butik" на датском - это просто магазин) на
+            Строгет</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/310_cph_streets_stroget_5.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_35">
+            <title>Улица Строгет заканчивается на Ратушной площади</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/320_cph_streets_stroget_6.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_36">
+            <title>Рядом - старый (по времени основания, не по оснащению) парк
+            аттракционов Тиволи </title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/330_cph_streets_tivoli.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_37">
+            <title>Глиптотека Нового Карлсберга</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/340_cph_streets_glypto.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>В глиптотеке - скульптуры и картины очень и очень известных
+          мастеров. Основал её Карл Якобсен, сын основателя пивоварни
+          Карлсберг (<xref linkend="sec_denmark_cph_karlsberg"/>). </para>
+
+          <figure xml:id="pic_cph_streets_38">
+            <title>Напротив глиптотеки - памятник моему любимому поэту,
+            Данте.</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/350_cph_streets_dante.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_39">
+            <title>Композиция в сквере напротив Данте; как-то даже немного
+            обидно</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/360_cph_streets_dante_fck.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_40">
+            <title>По дороге от глиптотеки к библиотеке - городские каналы.
+            Вдали - церковь Богоматери</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/370_cph_streets_chennel_architect_house.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_41">
+            <title>Датский архитектурный центр</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/380_cph_streets_water.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Сильно заботит датских архитекторов повышение уровня мирового
+          океана - Дания плоская и низкая, и может стать Нидерданией.</para>
+
+          <figure xml:id="pic_cph_streets_42">
+            <title>Чтобы фонтан начал фонтанировать, надо нажать красную
+            кнопку слева. "Если у тебя есть фонтан, заткни его; дай отдохнуть
+            и фонтану" (С) Козьма Прутков</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/390_cph_streets_button_fontan.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_43">
+            <title>Старая пивоварня, главный поставщик пива во дворец (башня
+            дворца на заднем плане)</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/400_cph_streets_beer.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_44">
+            <title>Старое и новое</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/410_cph_streets_old_new.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_45">
+            <title>Библиотека</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/420_cph_streets_library.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_46">
+            <title>Тур по каналам. Разворот у пятимачтового моста напротив
+            библиотеки</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/425_cph_streets_before_library_tour_.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_47">
+            <title>Русалка напротив библиотеки</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/430_cph_streets_before_library.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Подробнее о русалках - <xref
+          linkend="sec_denmark_cph_mermains"/>.</para>
+
+          <figure xml:id="pic_cph_streets_48">
+            <title>Зал библиотеки</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/440_cph_streets_library_1.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_49">
+            <title>Библиотека. Классно и красиво, но как пользоваться - я не
+            понял</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/450_cph_streets_library_2.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_50">
+            <title>Подъём на второй этаж библиотеки с панорамным видом</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/460_cph_streets_library_3.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_51">
+            <title>Вид с балкона библиотеки на главный канал</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/470_cph_streets_library_view_front.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Шпиль слева - церковь Спасителя на острове Христиания,
+          подробнее - <xref linkend="sec_denmark_cph_spids"/>.</para>
+
+          <figure xml:id="pic_cph_streets_52">
+            <title>Вид с балкона библиотеки в противоположную от главного
+            канала сторону: библиотечный сквер и Кристиансборг</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/480_cph_streets_library_view_back.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_53">
+            <title>Библиотечный сквер с фонтаном. В фонтане рыбки и
+            уточки</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/490_cph_streets_library_park.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_54">
+            <title>Никакой политики, просто домик для уточки</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/500_cph_streets_duck_house.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_cph_streets_55">
+            <title>Примерный маршрут прогулки на карте Гугл</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="denmark/Copenhagen/streets/005_cph_streets_map.png"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>В реальности прогулка заняла два выходных дня, с интервалом в
+          полмесяца.</para>
+        </section>
       </section>
 
       <section xml:id="sec_denmark_cph_museum_night">
@@ -6448,7 +7169,7 @@
         </section>
       </section>
 
-      <section>
+      <section xml:id="sec_denmark_cph_karlsberg">
         <title>Карлсберг</title>
 
         <section>
@@ -23815,7 +24536,7 @@
         </figure>
       </section>
 
-      <section>
+      <section xml:id="sec_sweden_stokholm_crowns">
         <title>Государственная сокровищница</title>
 
         <para>Через отдельный вход во дворце - доступ к государственной
