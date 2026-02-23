@@ -10312,7 +10312,7 @@
       </table>
     </section>
 
-    <section>
+    <section xml:id="sec_nordic_longyear">
       <title>Лонгйир (Longyearbyen)</title>
 
       <section>
@@ -16955,7 +16955,7 @@
         Малибу и Анахайм.</para>
       </section>
 
-      <section>
+      <section xml:id="sec_usa_1_santa_barbara">
         <title>Санта-Барбара</title>
 
         <para>Если бы не сериал, то просто проехали бы мимо этот довольно
@@ -17423,7 +17423,7 @@
           </figure>
 
           <para>Есть в парке и более серьёзные аттракционы, в основном по типу
-          "весёлые горки": </para>
+          "весёлые горки":</para>
 
           <itemizedlist>
             <listitem>
@@ -17550,7 +17550,7 @@
           </figure>
 
           <para>Autopia (Автоутопия) - езда на машинках, не впечатлил совсем,
-          машинки едут медленно, управляются тяжело. </para>
+          машинки едут медленно, управляются тяжело.</para>
 
           <para>3D-симулятор полётов по мотивам "Звёздных войн" Star Tours -
           весёлая леталка-стрелялка, для меня действие было слишком
@@ -17616,7 +17616,7 @@
 
           <para>Второй парк гораздо современнее первого, и аттракционы там со
           значительно большим размахом. Здесь и знаменитые "весёлые горки", и
-          прыгалки с огромной высоты в "Звёздных войнах". </para>
+          прыгалки с огромной высоты в "Звёздных войнах".</para>
 
           <figure xml:id="pic_usa_1_d_31">
             <title>Панорама второго парка</title>
@@ -17631,7 +17631,7 @@
 
           <para>Вокруг озера - детские аттракционы: красиво, плавно и
           спокойно. Колесо обозрения - кабинки сильно раскачиваются; если кто
-          страдает укачиванием - не рекомендую. </para>
+          страдает укачиванием - не рекомендую.</para>
 
           <figure xml:id="pic_usa_1_d_32">
             <title>Детские аттракционы вокруг озера</title>
@@ -17664,7 +17664,7 @@
           Area". Это сплав по бурному водному потоку. При подъёме на гору
           проезжаешь под трубопроводами, они намеренно с дырками, и тебя
           слегка обливает водой из них. Потом начинается собственно сплав,
-          иногда удаётся остаться сухим, иногда нет. </para>
+          иногда удаётся остаться сухим, иногда нет.</para>
 
           <figure xml:id="pic_usa_1_d_34">
             <title>На входе в павильон для сплава - медведь с балалайкой
@@ -23782,6 +23782,885 @@
             </imageobject>
           </mediaobject>
         </figure>
+      </section>
+    </section>
+
+    <section>
+      <title>Флорида</title>
+
+      <section>
+        <title>Маршрут</title>
+
+        <para>Поездка была 29.01 - 06.02.2026. Прилетали семьёй, втроём, в
+        аэропорт Майами, оттуда же и улетали. В аэропорту брали в аренду
+        машину, и на машине совершили "круг почёта" по Флориде:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>Дорога 1A1 вдоль побережья:</para>
+
+            <itemizedlist>
+              <listitem>
+                <para>Форт Лодердейл</para>
+              </listitem>
+
+              <listitem>
+                <para>Палм-Бич</para>
+              </listitem>
+            </itemizedlist>
+          </listitem>
+
+          <listitem>
+            <para>Мыс Канаверал</para>
+          </listitem>
+
+          <listitem>
+            <para>Сент-Огастин</para>
+
+            <itemizedlist>
+              <listitem>
+                <para>Старый город</para>
+              </listitem>
+
+              <listitem>
+                <para>Ферма крокодилов</para>
+              </listitem>
+            </itemizedlist>
+          </listitem>
+
+          <listitem>
+            <para>Сарасота</para>
+
+            <itemizedlist>
+              <listitem>
+                <para>остров Бока-Гранде</para>
+              </listitem>
+
+              <listitem>
+                <para>парк Бейфронт</para>
+              </listitem>
+
+              <listitem>
+                <para>пляж на Лидо Ки</para>
+              </listitem>
+            </itemizedlist>
+          </listitem>
+
+          <listitem>
+            <para>Ки-Уэст (Key West)</para>
+          </listitem>
+
+          <listitem>
+            <para>Майами</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_usa_florida_1_rout">
+          <title>Маршрут путешествия на карте Гугл</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/010_usa_florida_1_route.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В аэропорту здание, в котором расположены фирмы по аренде
+        автомобилей, находится далеко, к нему надо ехать "трамваем" MIA-Mover
+        - он ходит от терминалов до паркинга. Фирм по аренде множество,
+        выбирали ту, где неограниченный пробег и любой из членов семьи может
+        вести машину. После получения машины проезжаешь КПП, где проверяют
+        права, и потом - развязки по навигатору, с предложениями перестроиться
+        на 4-5 полос за 100 метров. Трафик значительный, скорость превышать
+        любят. Меня предупреждали, что водят агрессивно, но я этого не
+        заметил, наоборот, пропускали и давали встроиться. Флорида плоская с
+        очень развитой сетью дорог, поэтому, если не успел в какой-то поворот,
+        навигатор перестроит маршрут и скажет, где теперь повернуть, это
+        практически не приведёт к потере времени. При возвращении автомобиля
+        на трассе хорошие указатели, куда ехать для возврата арендованных
+        машин. В зимнее время на трассах насекомых нет, лобовое стекло было
+        чистым; но москитные сетки в некоторых регионах очень
+        серьёзные.</para>
+      </section>
+
+      <section>
+        <title>Форт Лодердейл</title>
+
+        <para>Из аэропорта поехали по дороге 75, оставив Майами справа, а
+        потом выехали на набережную форта Лодердейл.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_1">
+          <title>Парк Форта Лодердейл</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/020_usa_florida_1_fort_sign.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_2">
+          <title>Реклама "зелёного" образа жизни, и зелёный биткоин</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/030_usa_florida_1_fort_bitcoin.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Вдоль берега идёт дорога - трасса 1A1, её рекламируют
+        путеводители как красивейшую обзорную дорогу. С одной стороны дороги -
+        песчаный пляж и пешеходная набережная, с другой стороны - огромные
+        здания отелей, явно современной постройки и вычурных форм.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_3">
+          <title>Дизайнерские формы зданий вдоль набережной</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/040_usa_florida_1_fort_light.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_4">
+          <title>Современные отели на набережной</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/050_usa_florida_1_fort_hotel.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Вдоль всей набережной, на несколько километров, идёт невысокий,
+        но широкий белый каменный забор; в нём промежутки на входах на пляж.
+        Парковки вдоль набережной платные. Туалетов нет - заходили в кафе на
+        набережной, пустили без вопросов. О том, что рядом океан, напоминает
+        указатель направления эвакуации при урагане. Волна была не
+        сильная.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_5">
+          <title>Указатель направления эвакуации при урагане</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/060_usa_florida_1_fort_evacuation.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>На пляже через равные промежутки расположены спасательные будки.
+        Возле будок висят флаги, отражающие состояние океана:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>два красных - вход в воду запрещён</para>
+          </listitem>
+
+          <listitem>
+            <para>красный - высокий уровень опасности, сильные волны или
+            течения</para>
+          </listitem>
+
+          <listitem>
+            <para>жёлтый - средний уровень опасности</para>
+          </listitem>
+
+          <listitem>
+            <para>зелёный - штиль</para>
+          </listitem>
+
+          <listitem>
+            <para>синий - в воде наблюдаются опасные (жалящие) животные</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Обсуждали, какая прекрасная работа у спасателя - на свежем
+        воздухе, смотришь на океан и ничего не делаешь.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_6">
+          <title>Флаги на пляже</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/070_usa_florida_1_fort_flags.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Через некоторое расстояние отели заканчиваются, и, после
+        небольшого парка, начинаются частные домики. От трассы,
+        перпендикулярно берегу, отходят маленькие улочки с номерами вместо
+        названий, и на каждой улочке с десяток домиков. Домики разные, но не
+        дворцы. Парковаться на этих улочках могут только гости и хозяева
+        домов, в машине должен висеть специальный знак. Хозяева домиков обычно
+        меняются очень часто. Семья, которая живёт давно в одном и том же
+        доме, говорила, что место именно для семейной жизни не очень: район
+        миллионеров, общения для детей нет - соседи всё время новые,
+        добираться в школу далеко, детей на улицу самих не отпустишь и гулять
+        по месту негде - набережная не освещена. Не освещена она по причине
+        откладывания яиц черепахами. Вдоль набережной стоят фонари, которые
+        светят тусклым светом вниз, а на период активного нереста даже не
+        включаются.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_7">
+          <title>Вид из жилой улицы на набережную. "Черепаший" фонарь</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/080_usa_florida_1_fort_street.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Игуаны - частые и не очень желанные гости. Когда они маленькие,
+        то прикольные, побольше - неприятны. Про опасность не знаю, но, вроде,
+        "кусь" может сделать, и когти не маленькие. Когда зимой холодно, то
+        могут замёрзнуть и свалиться с дерева.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_8">
+          <title>Маленькая игуана на пальме на приусадебном участке</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/090_usa_florida_1_fort_iguana.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Вечером мы пошли гулять с местными по ночному городу.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_9">
+          <title>Типичный американский даунтаун</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/100_usa_florida_1_fort_night.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Есть площади, есть зелёные скверы. Чисто, многолюдно. Очень
+        много проливов, заливов, каналов и мостов. Квартиры в небоскрёбах
+        стоят миллионы, а их содержание (квартплата) - ещё тысячи в месяц, мне
+        называли цифру в 3 тысячи за двуспальные апартаменты (не аренда, а
+        только оплата коммунальных услуг).</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_10">
+          <title>Зелёный газон в сквере между небоскрёбами</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/100_usa_florida_1_fort_night_gazon.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>По заливу ходит стилизованная под старину "Королева
+        Джунглей".</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_11">
+          <title>"Королева Джунглей". Кажется, наклонное чёрное строение за
+          кормой - одна из самых высоких вышек для прыжков в воду</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/110_usa_florida_1_fort_night_queen.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_12">
+          <title>Историю хранят. История началась в 1905 году</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/120_usa_florida_1_fort_night_history.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Главная улица - историческая часть города, без высоких зданий.
+        На определённых участках это бульвар с деревьями (я пальмы деревьями
+        называю), и уже несколько лет идёт борьба между активистами: одни
+        активисты хотят расширить улицу за счёт бульвара, чтобы улучшить
+        транспортную доступность центра; другие хотят сохранить деревья. Вся
+        главная улица - тусовочное место; некоторые кафе более популярны,
+        некоторые менее, и эта популярность динамически меняется, тусующаяся
+        толпа мигрирует со временем, где полгода назад было густо - сейчас
+        может быть пусто.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_13">
+          <title>Главная улица - скопище злачных мест</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/125_usa_florida_1_fort_night_main.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_14">
+          <title>Альтанка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/130_usa_florida_1_fort_night_altanka.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_15">
+          <title>Пальмы бывают очень разных форм</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/140_usa_florida_1_fort_night_palm.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_16">
+          <title>Тропические деревья тоже удивляют своими формами</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/150_usa_florida_1_fort_night_tree.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_17">
+          <title>Пирсы выполнены в виде понтонов, приливы и отливы
+          чувствуются, океан близко</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/160_usa_florida_1_fort_night_ponton.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_18">
+          <title>Очень-очень много яхт и других плавсредств</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/170_usa_florida_1_fort_night_yaht.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_19">
+          <title>Местные называют это место "Американская Венеция"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/180_usa_florida_1_fort_night_venus.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Не забывает народ и о культуре. Среди кафе и ювелирных
+        встречаются художественные галереи, на улицах в неожиданных местах
+        попадаются неожиданные арт-объекты.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_20">
+          <title>Витрина художественной галереи</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/190_usa_florida_1_fort_night_galleri.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_21">
+          <title>Разрезанный кусок лавы в форме бабочки. Интересно, нашли в
+          природе, или искусственно создали?</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/200_usa_florida_1_fort_night_butterfly.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_22">
+          <title>Арт-объект. Новый, недавно созданный</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/210_usa_florida_1_fort_night_art1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_23">
+          <title>Любят большие стулья по всей Флориде. Видел ещё несколько на
+          пляжах. Дочка не пропустила ни одного</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/220_usa_florida_1_fort_night_art2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_24">
+          <title>Пальмы украшены огнями, здания подсвечены - красота</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/230_usa_florida_1_fort_night_art3.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_25">
+          <title>Разбитая ракушка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/240_usa_florida_1_fort_night_art4.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_26">
+          <title>Движимый арт-объект</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/250_usa_florida_1_fort_night_art5.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Мы активно фотографировались вокруг этой машины. Сидевший рядом
+        в кафе мужчина сказал, что это его, мы выразили восхищение. В общем
+        атмосфера благожелательная.</para>
+      </section>
+
+      <section>
+        <title>Палм-Бич</title>
+
+        <para>От Форта Лодердейл решили проехаться по дороге 1A1, идущей вдоль
+        берега, и посмотреть, как живут богатые люди. Побережье представляет
+        собой косу, по которой идёт дорога, с одной стороны дороги - особняки
+        с видом на океан, а через дорогу - залив, защищённый от волн, в
+        котором стоят яхты владельцев этих особняков.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_27">
+          <title>Дорога 1A1 вдоль берега океана</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/300_usa_florida_1_palm_map.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_28">
+          <title>На другой стороне залива - отельные комплексы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_123741.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_29">
+          <title>Домики разной степени дворцовости</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_130529.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_30">
+          <title>Монументально. Нижняя Апша не попадает</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_130647.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_31">
+          <title>Возможности запарковаться нет - ни платной, ни
+          бесплатной</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_132343.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_32">
+          <title>Красиво, зелено, ухожено</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_132511.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Проехать мимо Мар-а-Лаго Трампа не получилось - дорога
+        перегорожена бетонными блоками, стоят полицейские и все машины
+        направляются в объезд.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_33">
+          <title>Въезд в Палм-Бич через мост Ройал Парк</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_133300.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_34">
+          <title>В пальмовом городе есть и международный аэропорт - самолёт
+          идёт на посадку</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_133528.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_35">
+          <title>Улицы тропического города</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_133816.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В Палм-Бич есть огромный отель Брейкерс. Вокруг него - красивая
+        ухоженная территория, можно заехать через КПП на машине и погулять,
+        даже если ты не проживаешь в отеле, но надо будет предъявить
+        удостоверение личности. Мы не гуляли, после отелей Лас-Вегаса (<xref
+        linkend="sec_usa_las_vegas"/>) не хотелось на это тратить время,
+        просто заехали, сделали несколько фоток, развернулись и поехали
+        дальше.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_36">
+          <title>Отель Брейкерс</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_134105.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_37">
+          <title>Дочка осваивает премудрости фотографирования</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_134118.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_38">
+          <title>Колокольня отеля Брейкерс</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_134112.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_39">
+          <title>Та же колокольня, вид с пляжа</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_142841.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Припарковались на платной парковке вдоль улицы, после
+        непродолжительной борьбы с мобильным приложением (нужен американский
+        номер телефона) заплатили за 2 часа, и пошли гулять по городу. Можно
+        было запарковаться и возле супермаркета Publix - всё равно в него
+        заходили ради перекуса и туалетов; супермаркет в здании старинного
+        вида с портиками, чем-то напомнило Санта-Барбару (<xref
+        linkend="sec_usa_1_santa_barbara"/>), а чем-то Болонью (<xref
+        linkend="sec_italy_bologna"/>).</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_40">
+          <title>Портики в тропическом климате оценили даже не вылезающие из
+          машин американцы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_135848.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_41">
+          <title>Пляжи Палм-Бич</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_143014.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Говорят, что на конец января - начало февраля во Флориде
+        приходится разгар сезона. Как-то пустовато для сезона на
+        пляжах.</para>
+      </section>
+
+      <section>
+        <title>Мыс Канаверал</title>
+
+        <para>Из Палм-Бич, уже не по живописной дороге, а по скоростной
+        трассе, выдвинулись на север к мысу Канаверал. После двухчасовой
+        прогулки по городу было уже понятно, что в бесплатный музей Sands
+        Space History Center мы не успеваем, а серьёзный тур по американской
+        военной базе и не планировали. </para>
+
+        <para>Надвигалось похолодание, дул очень сильный ветер. На трассе
+        ограничение 70 миль в час, поток едет около 85-90 миль, и при боковом
+        ветре наша арендованная Toyota Corolla вела себя не очень хорошо, для
+        таких погодных условий и скоростных режимов машинка должна быть
+        потяжелее.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_42">
+          <title>Американские железные дороги</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_145714.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Когда свернули со скоростной трассы на восток, начались реки,
+        озёра, заливы и мосты через них. Мосты горбатые, чтобы обеспечивать
+        судоходство, поэтому при подъезде к нему получалась дорога в
+        небо.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_43">
+          <title>Дорога в небо</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_170727.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Ближе к мысу Канаверал трафик стал уменьшаться, а на развязках
+        около порта в направлении Sands Space History Center ехали уже в
+        гордом одиночестве. На парковке перед центром стояла ещё одна машина,
+        как и ожидалось - было закрыто. Но сфотографироваться на знаковом
+        месте стоило.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_44">
+          <title>Sands Space History Center</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_172138.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Пока я ходил фотографироваться, дочка прыгала возле машины, и
+        показала мне, что на ветру, если подпрыгнуть вертикально лицом к
+        ветру, то приземляешься на 20-30 сантиметров назад.</para>
+
+        <para>Рядом установлен Navaho - управляемый снаряд класса
+        "земля-земля", дальностью около 9000 км, времён 1955 - 1960 года.
+        Около двух десятков таких самолёт-снарядов было запущено с мыса
+        Канаверал, в основном для изучения аэродинамики, и как цели для
+        тестовых перехватов. После 1960 года программа была свёрнута в пользу
+        баллистических ракет. Ураган Matthew в 2016 году сорвал снаряд с
+        постамента и сильно его повредил, но сейчас всё восстановлено.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_45">
+          <title>Navaho</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_172523.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_46">
+          <title>"Посторонним В..." (С) Пятачок</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_172506.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Посмотрев на закрытый музей, двинулись на пирс Джетти-парка. Как
+        оказалось, въезд в Джетти-парк платный, даже если въезжаешь вечером на
+        часик. Женщина на КПП долго боролась с моей молдавской банковской
+        карточкой, наконец сдалась и сказала заезжать бесплатно.</para>
+
+        <para>Воспользовались парковыми туалетами. Встретили русскую
+        женщину-фотографа, которая ждала свою клиентку на фотосессию; она
+        рассказала, что иногда можно увидеть, как в порт заводят многоразовые
+        первые ступени после посадки на баржи, но в этот раз нам не повезло,
+        их не было. </para>
+
+        <para>Вышли вначале на побережье. Песок белый и очень-очень мелкий,
+        сильный ветер с берега его мёл, как будто бы метель.</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_47">
+          <title>Береговой ветер уносит брызги с гребней волн обратно в
+          океан</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_174549.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_48">
+          <title>Вдалеке группа отважных американцев отмечает свадьбу</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_174511.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_49">
+          <title>С этого пирса смотрят на запуски ракет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_175352.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Ветер очень сильный, как на Шпицбергене (<xref
+        linkend="sec_nordic_longyear"/>).</para>
+
+        <figure xml:id="pic_usa_florida_1_rout_50">
+          <title>Холодный береговой ветер</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_175717.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_1_rout_51">
+          <title>Где-то там - пусковые установки ракет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_175708.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>На Гавайских островах (<xref linkend="sec_usa_hawaii"/>) большие
+        глубины начинаются недалеко от берега, и это создаёт условия для
+        гигантских волн, таких любимых сёрфингистами. Атлантическому побережью
+        в этом смысле повезло значительно меньше. Единственное место в этом
+        регионе, способное похвастаться хорошими волнами - это пляжи
+        Кокоа-Бич, к югу от космодрома. Но в день нашего посещения ветер дул с
+        берега, и значительных волн не было. </para>
+
+        <figure xml:id="pic_usa_florida_1_rout_52">
+          <title>Вид на пляжи Кокоа-Бич</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/1/20260131_175747.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Подводя итоги: в музей не успели, ракет не увидели, продрогли -
+        всем понравилось.</para>
       </section>
     </section>
   </chapter>
