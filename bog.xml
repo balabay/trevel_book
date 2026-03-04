@@ -18395,7 +18395,7 @@
         </figure>
       </section>
 
-      <section>
+      <section xml:id="sec_usa_hawaii_animals">
         <title>Животный мир</title>
 
         <para>До Гавайских островов рядовому туристу добираться нужно
@@ -26227,7 +26227,7 @@
           хотелось.</para>
         </section>
 
-        <section>
+        <section xml:id="sec_usa_florida_sarasota">
           <title>Сарасота</title>
 
           <para>На Сарасоту был только один вечер, поэтому посетили парк
@@ -26391,8 +26391,803 @@
           случилось чудо и официант освободился. Примерно через час, когда
           уходили, ресторан был уже пуст. В общем, приятно было, что
           пригласили; хорошо посидели и вкусно поели; но что-то там с уровнем
-          сервиса, и они этого сами не видят. </para>
+          сервиса, и они этого сами не видят.</para>
         </section>
+      </section>
+
+      <section>
+        <title>Ки-Уэст (Key-West)</title>
+
+        <para>Из Норт-Порт (North-Port) в Ки-Уэст (Key-West) ехать можно двумя
+        дорогами - по скоростной трассе №75 или по значительно более медленной
+        №41. На скоростной были пробки, поэтому, вопреки советам местных,
+        свернули на медленную и поехали через заповедники, глядя по сторонам.
+        Вдоль трассы реально тропический лес и тропические болота. Зоны отдыха
+        (rest area) поначалу - просто скамеечки, без домиков и без туалетов, а
+        под кустик страшно - вдруг крокодил выпрыгнет. Потом появляются
+        хорошие туристические центры, в одном из них видели ламантина (<xref
+        linkend="sec_usa_florida_sarasota"/>). Очень много мёртвого (сухого)
+        леса - это несколько лет назад ураган нагнал в болота солёную
+        океанскую воду, и деревья не выдержали. Встречаются кемпинги, основное
+        развлечение - прогулка по болотам на судне с воздушной подушкой.
+        Большая стройка мостов и каналов.</para>
+
+        <para>Выезд на дорогу №1 навигатор решил сделать по дорогам в жилой
+        зоне - не вся Америка состоит из особняков, трущоб тоже хватает, и они
+        могут быть ближе, чем думаешь.</para>
+
+        <para>Потом начинаются мосты и острова. Ки-Уэст славится своими
+        закатами, мы спешили на закат, и решили, что мосты будем смотреть на
+        обратном пути. Ограничение скорости на дороге №1 45 миль в час, едут
+        немного быстрее. Много полицейских. Иногда просто стоит пустая
+        полицейская машина, но все притормаживают.</para>
+
+        <figure xml:id="pic_usa_florida_key_west_1">
+          <title>Ки-Уэст на карте Гугл</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/010_usa_florida_key_west_map.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Отель, в котором остановились, оказался группой одноэтажных
+        маленьких домиков, раскиданных по центральной части города. И внутри,
+        и снаружи - ощущение сельского домика. Отель обязательно выбирать с
+        парковкой.</para>
+
+        <figure xml:id="pic_usa_florida_key_west_2">
+          <title>Ки-Уэст. Сельский домик отеля</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/020_usa_florida_key_west_hotel.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>От отеля до площади Малори, на которой смотрят закаты, минут 20
+        пешком. Заселились, поспешили, но не успели; не очень-то и жалко, в
+        облака садилось.</para>
+
+        <figure xml:id="pic_usa_florida_key_west_3">
+          <title>Закат на площади Малори</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/030_usa_florida_key_west_sunset_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_4">
+          <title>Не маленькая птичка сидит на ограждении пирса и тоже
+          провожает Солнце</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/040_usa_florida_key_west_sunset_bird.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_5">
+          <title>Закат на площади Малори. Огни причалов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/050_usa_florida_key_west_sunset_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_6">
+          <title>Закат на площади Малори. Бухлоход</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/060_usa_florida_key_west_sunset_3.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>На площади народные гулянья. Странная личность с большим ножом,
+        не говорящая по английски, вскрывала кокосы. Он дал кокос дочке, а
+        дочка и взяла. Начали договариваться о цене. Дали $5 - говорит "мало";
+        дали ещё $5, после этого он нам врулил ещё один кокос, поэтому
+        напились молочка и носились с ними, как с реквизитом для
+        фотографирования.</para>
+
+        <figure xml:id="pic_usa_florida_key_west_7">
+          <title>Из кокоса пьётся молочко. Мякоть очень тонкая и
+          нежная</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/070_usa_florida_key_west_cocos.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_8">
+          <title>На площади Малори, с реквизитом</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/080_usa_florida_key_west_requisit.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_9">
+          <title>Музей современного искусства в бывшем здании таможни -
+          "Таможня дала добро" (С) "Белое солнце пустыни"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/090_usa_florida_key_west_art_and_histry_custom_house.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_10">
+          <title>Площадь Малори</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/100_usa_florida_key_west_mallory.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_11">
+          <title>До Кубы - 90 миль, а до Майами - 157 миль</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/110_usa_florida_key_west_havana.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_12">
+          <title>Экскурсионные "поезда" отправляются по расписанию</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/120_usa_florida_key_west_train.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_13">
+          <title>Экскурсионный транспорт, маяк возле дома Хемингуэя</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/130_usa_florida_key_west_train_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_14">
+          <title>Торговый центр на площади Малори, за ним - музей
+          кораблекрушений с обзорной колокольней</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/140_usa_florida_key_west_mallory_shop.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Как и на Гавайях (<xref linkend="sec_usa_hawaii_animals"/>), по
+        улицам ходят куры.</para>
+
+        <figure xml:id="pic_usa_florida_key_west_15">
+          <title>Живой петух на арке торгового центра</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/150_usa_florida_key_west_kock.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_16">
+          <title>Иди сюда, я сделаю тебя счастливым, чего бы тебе это ни
+          стоило!</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/160_usa_florida_key_west_kocks.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_17">
+          <title>Фиолетовые пальмы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/170_usa_florida_key_west_violet.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_18">
+          <title>Багамская деревня. Ходили, ничего интересного</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/180_usa_florida_key_west_bahama.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_19">
+          <title>Ночной вид на музей Хемингуэя</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/190_usa_florida_key_west_hh.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Домик Хемингуэя очень удачно расположен возле маяка. Когда
+        великий писатель выходил из бара, нагруженный до самой ватерлинии, и
+        его штормило, он брал курс на маяк и оказывался дома.</para>
+
+        <figure xml:id="pic_usa_florida_key_west_20">
+          <title>Маяк возле музея Хемингуэя</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/200_usa_florida_key_west_hh_lighthouse.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_21">
+          <title>Игрушечные домики с ночной подсветкой</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/205_usa_florida_key_west_street.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_22">
+          <title>Самая южная континентальная точка США. Гавайи южнее</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/210_usa_florida_key_west_south.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_23">
+          <title>Та же точка днём - уже надо стоять в очереди</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/220_usa_florida_key_west_south_day.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_24">
+          <title>Я южнее самой южной точки США</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/230_usa_florida_key_west_souther.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_25">
+          <title>Тень Хемингуэя повсюду</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/240_usa_florida_key_west_h_shadow.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_26">
+          <title>Рыбаки ловят свежую рыбку для ресторанов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/250_usa_florida_key_west_fresh_fish.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_27">
+          <title>Эти тоже ловят рыбку - стая пеликанов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/260_usa_florida_key_west_pelican.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_28">
+          <title>Игрушечные домики днём</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/270_usa_florida_key_west_street_day.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_29">
+          <title>Игрушечный замок</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/280_usa_florida_key_west_toy_castle.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_31">
+          <title>Улицы южного города</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/300_usa_florida_key_west_house.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_32">
+          <title>Самый старый дом в городе</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/310_usa_florida_key_west_old_house.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_33">
+          <title>"Господь любит всех без исключения" - надпись на радуге.
+          Почему-то вспоминается Содом и Гоморра </title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/320_usa_florida_key_west_sodom.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_30">
+          <title>Все дома светленькие, весёлые и позитивные</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/290_usa_florida_key_west_strand.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_35">
+          <title>Источник позитива. Позитив отпускается без рецепта</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/340_usa_florida_key_west_ganch.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_36">
+          <title>Стационарный источник позитива</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/350_usa_florida_key_west_maryjane.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_34">
+          <title>Сувениры в уличных киосках</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/330_usa_florida_key_west_gay.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_37">
+          <title>Сувенирные знаки</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/360_usa_florida_key_west_signs.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Пошёл тропический дождь, подул тропический ветер. Портики есть,
+        но не везде. Промок серьёзно, грипп и воспаление лёгких.</para>
+
+        <figure xml:id="pic_usa_florida_key_west_38">
+          <title>Портики Ки-Уэста</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/370_usa_florida_key_west_portic.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_39">
+          <title>Не зря дочке вёз дождевик</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/380_usa_florida_key_west_kabanica.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_40">
+          <title>Музей Хеммингуэя днём. Очереди нет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/390_usa_florida_key_west_hh_day.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_41">
+          <title>"Ладно, кожаный, проходи, но не пей из моей посуды"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/400_usa_florida_key_west_hh_machak.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_42">
+          <title>Кошачья посуда в доме Хемингуэя</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/410_usa_florida_key_west_hh_sholya.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_43">
+          <title>Великий писатель</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/420_usa_florida_key_west_hh_portret.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_44">
+          <title>А прежде - водитель скорой помощи на фронте Первой
+          Мировой</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/430_usa_florida_key_west_hh_driver.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_45">
+          <title>Кухня</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/440_usa_florida_key_west_hh_kitchen.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_46">
+          <title>Ванна</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/450_usa_florida_key_west_bath.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_47">
+          <title>Рыбак и рыбка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/460_usa_florida_key_west_hh_fisher.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_48">
+          <title>Спальня</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/470_usa_florida_key_west_hh_bed.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_49">
+          <title>Как в ботаническом саду</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/470_usa_florida_key_west_hh_botanic.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_50">
+          <title>Флигель, кабинет, в котором писатель творил</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/480_usa_florida_key_west_hh_fligel.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_51">
+          <title>Домики для котиков</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/490_usa_florida_key_west_hh_cats.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_52">
+          <title>У котов Хемингуэя лишний коготок на лапке</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/500_usa_florida_key_west_hh_6.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_53">
+          <title>Сувениры в музее</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/510_usa_florida_key_west_hh_suvenirs.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_54">
+          <title>Кошачье кладбище</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/515_usa_florida_key_west_hh_cemetery.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_55">
+          <title>Домик в райском месте</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/520_usa_florida_key_west_hh_paradize_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_56">
+          <title>Красивое место</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/530_usa_florida_key_west_hh_paradize_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_57">
+          <title>На профессиональном фото - ещё лучше</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/540_usa_florida_key_west_hh_post.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Обратный путь - через мосты.</para>
+
+        <figure xml:id="pic_usa_florida_key_west_58">
+          <title>Мосты Ки-Веста, с хорошего ракурса</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/550_usa_florida_key_west_bridge_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_59">
+          <title>Старый мост, дырка сделана специально, чтоб не лазили</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/560_usa_florida_key_west_bridge_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_60">
+          <title>"Как правильно - статосрат или сратостат?" - "Правильно -
+          дерижопель!"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/580_usa_florida_key_west_statosral.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_61">
+          <title>Семимильный мост</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/590_usa_florida_key_west_7_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_62">
+          <title>На мосту ограничение минимальной скорости</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/600_usa_florida_key_west_min_speed.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Справа - старый железнодорожный мост, переделанный ныне в
+        пешеходный и велодорожку.</para>
+
+        <figure xml:id="pic_usa_florida_key_west_63">
+          <title>Пешеходный мост</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/610_usa_florida_key_west_bridge_velo.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_64">
+          <title>Пешеходный мост тоже с дыркой, только до Голубиного (Pigeon)
+          островка </title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/570_usa_florida_key_west_bridge_3.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_65">
+          <title>Если кокос упадёт, то мало не покажется. Но даже на таком
+          ветру - не падают</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/630_usa_florida_key_west_vind_cocos.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_florida_key_west_66">
+          <title>Между Мексиканским заливом и Атлантическим океаном</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/florida/keywest/620_usa_florida_key_west_vind.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
       </section>
     </section>
   </chapter>
