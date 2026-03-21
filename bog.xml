@@ -1578,8 +1578,8 @@
       </figure>
 
       <figure xml:id="pic_hungary_budapest_gellert_25">
-        <title>Мост Эржебет - после войны восстановлен последним, имеет
-        наиболее современный вид</title>
+        <title>Мост Эржебет. Слева вверху - как тестировали надёжность моста
+        при вводе в эксплуатацию</title>
 
         <mediaobject>
           <imageobject>
@@ -16567,7 +16567,7 @@
         устали и находились. А путь ещё предстоял длинный.</para>
       </section>
 
-      <section>
+      <section xml:id="sec_usa_1_elefant">
         <title>Морские слоны</title>
 
         <para>Следующим местом, которое хотелось посмотреть, было лежбище
@@ -18278,7 +18278,7 @@
         </figure>
 
         <figure xml:id="pic_usa_1_o_4">
-          <title>Налево пойдёшь - на обзорную площадку попадёшь </title>
+          <title>Налево пойдёшь - на обзорную площадку попадёшь</title>
 
           <mediaobject>
             <imageobject>
@@ -24519,6 +24519,467 @@
             </imageobject>
           </mediaobject>
         </figure>
+      </section>
+
+      <section>
+        <title>Гора Рейнир (Mount Rainier)</title>
+
+        <para>Вулкан Рейнир - самая высокая гора в штате Вашингтон, 4392 метра
+        над уровнем моря. Это спящий вулкан, последнее извержение наблюдалось
+        в 1894 году. Новых извержений опасаются. На склонах вулкана имеется
+        много ледников; в случае внезапного (а вулканы такого типа имеют
+        свойство извергаться внезапно) извержения селе-подобная смесь из лавы,
+        пепла и таящих ледников грозит снести всё на своём пути - это влияет
+        на цены на недвижимость в регионе.</para>
+
+        <para>Гора хорошо видна из Сиэтла, и делает город узнаваемым.</para>
+
+        <figure xml:id="pic_usa_renir_1">
+          <title>Символ города Сиэтл, гора Рейнир, вид с другого городского
+          символа - Спейс-Нидл, 2009 год</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/01052009231.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Ездили компанией из 4 человек 4 августа 2024 года. Подъехать к
+        вулкану можно с двух сторон:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>с северо-восточной, называемой Санрайз ("восход")</para>
+          </listitem>
+
+          <listitem>
+            <para>с юго-западной, называемой Парадайз ("рай")</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Существует дорога, позволяющая перебраться между Санрайз и
+        Парадайз. Она горная, красивая, зимой её закрывают. Парадайз более
+        обжитой, на эту сторону мы и поехали.</para>
+
+        <figure xml:id="pic_usa_renir_2">
+          <title>Дорога на гору Рейнир</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/001_usa_renir_map.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Территория вокруг горы заселена мало, кафе и ресторанов тоже
+        мало, в них дорого, может быть многолюдно, и предложение очень
+        ограничено. Поэтому рекомендуется примерно за час до въезда в
+        национальный парк остановиться на какой-нибудь плазе и пообедать, что
+        мы и сделали.</para>
+
+        <figure xml:id="pic_usa_renir_3">
+          <title>Дозаправка в корейском ресторане по пути на Рейнир</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/005_usa_renir_eat.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Перед парком Рейнир есть старая железная дорога, в этом регионе
+        велась добыча полезных ископаемых. По этой железной дороге катает
+        туристов поезд, везёт его паровоз. Поезд отправляется где-то раз в
+        час, и продолжительность маршрута около 45 минут. Билеты есть с
+        сидячими местами и в вагоны без сидений - стоячие. Мы подъехали за
+        считанные минуты до отправления поезда, и решили покататься; сидячих
+        мест уже не было, поэтому купили то, что было, и, в общем-то, остались
+        довольны.</para>
+
+        <figure xml:id="pic_usa_renir_4">
+          <title>Железнодорожная станция</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/030_usa_renir_railway_station.JPG"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_5">
+          <title>Паровоз дудит, дымит и шипит - всё для удовольствия
+          туристов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/010_usa_renir_railway.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_6">
+          <title>Виды по пути. Нам туда ещё ехать, а уже середина дня</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/040_usa_renir_railway_view.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_7">
+          <title>Величественно</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/050_usa_renir_railway_view_zoom.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_8">
+          <title>Гудит громко</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/060_usa_renir_railway_loud.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>После поездки на поезде вернулись в машину, и почти сразу
+        прибыли в сад скульптур "Spirits of Iron" ("Духи железа").</para>
+
+        <figure xml:id="pic_usa_renir_9">
+          <title>Spirits of Iron</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/070_usa_renir_sculptor_.JPG"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Это частная экспозиция, хозяин живёт в том же доме. Иногда можно
+        зайти в дом и посмотреть скульптуры в комнатах, иногда вход закрыт.
+        Есть сувенирный магазин, но, во-первых, там всё достаточно большое; а
+        во-вторых - это искусство, и цены там искусствоведческие. Коллекция
+        скульптур пополняется.</para>
+
+        <figure xml:id="pic_usa_renir_10">
+          <title>Внутри хозяйского дома</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/080_usa_renir_sculptor_indoor.JPG"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_11">
+          <title>Уличные скульптуры</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/090_usa_renir_sculptor_outdor.JPG"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_12">
+          <title>Гидрометцентр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/100_usa_renir_sculptor_weather.JPG"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Погодная верёвка реднека ("красношеего" - фермера с загоревшей
+        шеей). Если верёвка: </para>
+
+        <itemizedlist>
+          <listitem>
+            <para>мокрая - дождь</para>
+          </listitem>
+
+          <listitem>
+            <para>качается - ветер</para>
+          </listitem>
+
+          <listitem>
+            <para>горячая - солнечно</para>
+          </listitem>
+
+          <listitem>
+            <para>холодная - облачно</para>
+          </listitem>
+
+          <listitem>
+            <para>белая - снег</para>
+          </listitem>
+
+          <listitem>
+            <para>оборвана - идите в укрытие</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_usa_renir_13">
+          <title>Поезд</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/110_usa_renir_sculptor_train.JPG"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_14">
+          <title>Байк</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/120_usa_renir_sculptor_motor.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Вход на территорию бесплатный, но пожертвования
+        приветствуются.</para>
+
+        <figure xml:id="pic_usa_renir_15">
+          <title>Пожертвования: от демократов, от республиканцев,
+          независимые</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/130_usa_renir_sculptor_donation.JPG"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>На заднем дворе в подобном стиле - крест с Распятым, пара
+        могилок и надпись: "Иисус, почему ты забираешь лучших?"</para>
+
+        <para>По мере приближения к национальному парку Рейнир вдоль дороги
+        всё чаще попадаются надписи, что въезд в парк только по
+        предварительной регистрации. Мы ехали без регистрации; попытались
+        зарегистрироваться по интернету - Гугл выдал, что в отелях все места
+        заняты, связь была очень плохая. Пытались позвонить по телефонам
+        отелей, кемпингов и парка, но даже телефонная связь не работала.
+        Решили всё равно ехать, на КПП никто никакой регистрации не спрашивал
+        (как я понял, во второй половине дня пропускают без неё, так что
+        поездка на поезде пошла на пользу), и даже денег за посещение парка не
+        взяли (вообще он платный) в связи с каким-то местным
+        праздником.</para>
+
+        <para>По парку дорога длинная, извилистая и красивая. Остановились
+        возле водопада Кристины - хорошее место для фотографий, даже на картах
+        Гугла отмечено.</para>
+
+        <figure xml:id="pic_usa_renir_16">
+          <title>Водопад Кристины</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/140_usa_renir_waterfall.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В интернете фотографии этого водопада обычно сделаны на более
+        долгой выдержке, и вода там струится сглаженным потоком.</para>
+
+        <para>Поднялись до большой парковки "Парадайз", там места были, но
+        пришлось поискать. Рядом туристический центр, гостиница с буфетом. От
+        парковки начинается подъём на гору, крутой, пеший - и "Бобик сдох"
+        достаточно быстро, пришлось идти с привалами.</para>
+
+        <figure xml:id="pic_usa_renir_17">
+          <title>Виды прекрасные</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/150_usa_renir_view_park.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_18">
+          <title>Для фотографий в горах объектива телефона не хватает</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/160_usa_renir_view_zoom.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Тропинки проложены, огорожены. Повсюду надписи, взывающие к
+        сознанию: высокогорная растительность очень нежная, не сходите с
+        тропинок, не топчите растения - они восстанавливаются очень долго. Под
+        ногами шныряют Чипы с Дейлами. Естественно, возникает соблазн их
+        подманить.</para>
+
+        <figure xml:id="pic_usa_renir_19">
+          <title>Ты Чип или Дейл?</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/170_usa_renir_dail.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_20">
+          <title>"Ближе, бандерлог!" (С) удав Каа</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/180_usa_renir_chip.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_21">
+          <title>Получив ничего в ладошке, сделал мягкий "кусь" (придавил
+          пальчик) и убежал</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/190_usa_renir_kus.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>После "куся" за пустую руку дочка адаптировалась и предлагала
+        следующим кусочки яблока, некоторые даже брали и уносили. Вообще детям
+        лучше не кормить, могут цапнуть по-настоящему, а они переносчики
+        всяких инфекций, нас об этом предупреждали в Калифорнии на лежбище
+        морских слонов (<xref linkend="sec_usa_1_elefant"/>).</para>
+
+        <figure xml:id="pic_usa_renir_22">
+          <title>Олени бродят спокойно, но диковатые</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/200_usa_renir_deer.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_23">
+          <title>Горовосходитель</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/210_usa_renir_me.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В разгар лета по обочинам лежал снег. Надписи запрещали на него
+        сходить, но по правилам туристов "если нельзя, но очень хочется - то
+        можно" - и мы были не одиноки.</para>
+
+        <figure xml:id="pic_usa_renir_24">
+          <title>Летний снег</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/215_usa_renir_snow.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_25">
+          <title>Фото с ближайшей точки, до которой дошли</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/220_usa_renir_closer.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Можно было идти и дальше, но уже устали и вечерело, а обратный
+        путь - около 4 часов. Встречали людей в горной экипировке, но они были
+        с ночёвкой.</para>
+
+        <figure xml:id="pic_usa_renir_26">
+          <title>Склоны</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/230_usa_renir_view_hills.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_27">
+          <title>При таянии снегов здесь бушует река</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/240_usa_renir_view_valley.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_28">
+          <title>По дороге обратно гору видно ещё долго из многих мест -
+          дорога идёт почти полукругом около неё</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/250_usa_renir_view_back.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_renir_29">
+          <title>Ухайдокали ребёнка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/renir/260_usa_renir_tired.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Нам повезло, но лучше посещение бронировать, и выезжать
+        пораньше.</para>
       </section>
     </section>
 
