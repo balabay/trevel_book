@@ -9232,7 +9232,7 @@
       </section>
     </section>
 
-    <section>
+    <section xml:id="sec_denmark_nuuk">
       <title>Гренландия. Нуук</title>
 
       <section>
@@ -18273,7 +18273,7 @@
         поехали в объезд по очень сельским узким дорогам, с крутыми склонами,
         с гравийным покрытием или без него. "Всё в порядке, если дорога есть,
         то проедем" (С) Наш гид. Проехали, доехали, были в Бухаресте уже
-        поздно вечером в глубоких сумерках. </para>
+        поздно вечером в глубоких сумерках.</para>
       </section>
 
       <section>
@@ -18363,14 +18363,13 @@
 
         <para>При строительстве замка использовались наиболее современные
         технологии, и он стал первым электрифицированным замком в мире
-        (включая электроотопление). </para>
+        (включая электроотопление).</para>
 
         <note>
           <para>Музей располагает одной из лучших коллекций произведений
           искусства восточной и центральной Европы, которая включает
           скульптуру, живопись, мебель, оружие и доспехи, золотые и серебряные
-          изделия, изделия из слоновой кости, фарфор, ковры и гобелены.
-          </para>
+          изделия, изделия из слоновой кости, фарфор, ковры и гобелены.</para>
 
           <para>(C) Википедия</para>
         </note>
@@ -18567,7 +18566,7 @@
           </listitem>
 
           <listitem>
-            <para>посмотрите Чёрную церковь </para>
+            <para>посмотрите Чёрную церковь</para>
           </listitem>
 
           <listitem>
@@ -18699,7 +18698,7 @@
         перейти оживлённую трассу. Гид сказал: "а сейчас я вам покажу, как
         переходят дорогу по-румынски" и смело пошёл перед машиной на проезжую
         часть; водителю ничего не оставалось делать, как затормозить, и мы
-        всей толпой пересекли шоссе. </para>
+        всей толпой пересекли шоссе.</para>
 
         <para>Территория перед замком ухоженная и красивая - как-никак, но
         когда-то он был королевской резиденцией.</para>
@@ -18871,7 +18870,739 @@
   </chapter>
 
   <chapter>
-    <title>США</title>
+    <title>Сербия</title>
+
+    <section>
+      <title>О стране</title>
+
+      <table>
+        <title>Сербия. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Белград (1 200 000 жителей, 2022 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>6 567 000 (2025)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>88 499 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Сербский динар, RSD. EUR/RSD - 117 (2026.04)</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$26074, 66-й в мире (2023)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Парламентская республика</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Суботица</entry>
+
+              <entry>12.04.2026</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <section>
+      <title>Суботица</title>
+
+      <para>В 2026 году православная Пасха выпала на 12 апреля, так что
+      Христос воскрес, Гагарин полетел, а я оказался в сербской Суботице (в
+      прошлом году был в Нууке <xref linkend="sec_denmark_nuuk"/>).</para>
+
+      <para>Самая светлая ночь в году для верующих - пасхальная ночь
+      воскресения Христа.</para>
+
+      <figure xml:id="pic_srb_s_1">
+        <title>Православная церковь в пасхальную ночь</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/010_sbr_sub_night.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Пасхальным воскресным утром я отправился на прогулку по
+      городу.</para>
+
+      <figure xml:id="pic_srb_s_2">
+        <title>Маршрут прогулки</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/020_srb_sub_map.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_3">
+        <title>Цветы на улицах высажены красиво</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/030_srb_sub_flowers.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Суботица славится зданиями в стиле "сецессион", венгерский модерн.
+      И венгерская мозаика - важный элемент декора.</para>
+
+      <para>Католическая пасха была неделю назад.</para>
+
+      <figure xml:id="pic_srb_s_4">
+        <title>Католическая церковь с украшенным шпилем</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/040_srb_sub_cat.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_5">
+        <title>От католической церкви к центру - по "дороге, вымощенной жёлтым
+        кирпичом" (С) "Волшебник Изумрудного города" </title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/050_srb_sub_yellow.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Есть районы с многоэтажной застройкой, но много улиц и со старыми
+      одноэтажными зданиями, зачастую жилыми. У таких особняков есть высокие
+      ворота с большими деревянными дверьми, которые ведут во внутренний двор;
+      я думаю, раньше в эти двери заезжали кареты.</para>
+
+      <figure xml:id="pic_srb_s_6">
+        <title>Одноэтажная Суботица (С) Ильф и Петров</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/060_srb_sub_gate.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_7">
+        <title>Весна. По цвету - сочетается</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/070_srb_sub_spring.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_8">
+        <title>Государственные учреждения - в простых зданиях социалистических
+        времён, внутри тоже всё просто</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/080_srb_sub_gov.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_9">
+        <title>Охраняемый государством тис во дворе жилых домов</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/090_srb_sub_tica.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_10">
+        <title>Железнодорожный вокзал - "Железничка станица" на
+        сербском</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/100_srb_sub_railway.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_11">
+        <title>В парке напротив вокзала на крышах домов - тоже элементы
+        декора</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/110_srb_sub_roof.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_12">
+        <title>Символ города, жемчужина стиля - Раjхл Палата</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/120_srb_sub_symbol.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_13">
+        <title>А рядом - венгерское посольство, и в него очередь даже в
+        пасхальное воскресенье</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/130_srb_sub_hungary.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_14">
+        <title>Король смотрит на главную пешеходную улицу города</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/140_srb_sub_king.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_15">
+        <title>Главная пешеходная улица города</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/150_srb_sub_main.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_16">
+        <title>Один из домов на пешеходной улице - перпендикулярно ему
+        проходит вторая пешеходная зона</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/160_srb_sub_main_2.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_17">
+        <title>Главная пешеходная улица Корзо с другой стороны, в конце -
+        памятник королю</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/170_srb_sub_main_3.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_18">
+        <title>Пешеходная улица со множеством кафе и ресторанов - Матиjе
+        Корвина</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/180_srb_sub_street.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_19">
+        <title>Одно из кафе на улице Матиjе Корвина</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/190_srb_sub_cafe.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_20">
+        <title>Суровый венгр Матьяш (Матиjе) I Корвин, король Венгрии, на
+        улице своего имени</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/200_srb_sub_magyar.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_21">
+        <title>Вид на символ города Раjхл Палату сзади, со стороны улицы
+        Матиjе Корвина</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/210_srb_sub_backyard.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_22">
+        <title>Пасхальные яйца ("йа-йа" по-сербски, протяжно) растут на
+        деревьях. Улица Матиjе Корвина</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/220_srb_sub_jaja.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_23">
+        <title>Улица Матиjе Корвина, продолжение</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/230_srb_sub_street_2.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_24">
+        <title>Улица Старих Заната, выводящая на улицу Матиjе Корвина. Вывески
+        на сербском и венгерском</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/240_srb_sub_small_street.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_25">
+        <title>Улица Старих Заната, скульптурная группа</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/250_srb_sub_on_small_street.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_26">
+        <title>Католическая церковь Святого Франциска Ассизского. Фронтально -
+        не фотогеничная</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/260_srb_sub_francisk.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_27">
+        <title>Вид на францисканскую церковь с боковой улицы</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/265_srb_sub_francisk_view.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_28">
+        <title>Католическая церковь Святого Франциска Ассизского. Пасхалка от
+        братьев-миноритов</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/270_srb_sub_francisk_jaja.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_29">
+        <title>Улицы подписаны на трёх языках - сербский, хорватский и
+        венгерский</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/280_srb_sub_address.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_30">
+        <title>Биро Кароль - мэр города с 1902 года по 1918 год. При нём были
+        построены все знаковые здания</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/285_srb_sub_biro.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_31">
+        <title>За памятником мэру - 3D-план центра города</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/290_srb_sub_plan.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_32">
+        <title>Трамвай. Когда-то ездили по городу, но были признаны
+        экономически невыгодными, и теперь - мастерская по изготовлению
+        ключей</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/300_srb_sub_tram.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_33">
+        <title>Обычный дом на обычной улице. Атлант держит башню. Много в
+        городе красивых зданий</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/310_srb_sub_atlant.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_34">
+        <title>Синагога</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/320_srb_sub_sinagoga.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Дежё Коштолани (1885–1936) родился в Суботице и был одной из самых
+      ярких фигур в венгерской литературе XX века.</para>
+
+      <figure xml:id="pic_srb_s_35">
+        <title>Памятник Дежё Коштолани</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/330_srb_sub_dezso.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_36">
+        <title>Памятник Дежё Коштолани. Гимназист. На заднем плане -
+        синагога</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/340_srb_sub_dezso_sinagoga.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_38">
+        <title>Фонтан "Три Ћупа"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/350_srb_sub_3_lonac.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_39">
+        <title>"Святая Троица". Мне напоминает чумной столб</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/360_srb_sub_plug.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_40">
+        <title>Ярмарка вокруг "Святой Троицы"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/370_srb_sub_bazar.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_41">
+        <title>"Голубой фонтан" на зиму закрыт ("плав" - "голубой") </title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/380_srb_sub_plav_fontan.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_42">
+        <title>И второй фонтан на центральной площади ещё не работает</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/390_srb_sub_square.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_43">
+        <title>Городская ратуша</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/400_srb_sub_ratusha.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_44">
+        <title>Балкон ратуши</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/410_srb_sub_balcon.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_45">
+        <title>"Позориште" - "театр"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/420_srb_sub_theater.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_46">
+        <title>Библиотека</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/430_srb_sub_biblioteka.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_47">
+        <title>Мурал со знаменитостями. Я их не знаю. Справа - самолёт</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/440_srb_sub_mural.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_48">
+        <title>В Суботице жил лётчик и велосипедист Иван Сарич</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/450_srb_sub_ivan_sarich.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_49">
+        <title>Суботица - ровная, велосипеды здесь уважают</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/460_srb_sub_velo.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_50">
+        <title>И даже в подъездах - велостоянки</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/470_srb_sub_entrance.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Дальше несколько фотографий не с маршрута.</para>
+
+      <figure xml:id="pic_srb_s_51">
+        <title>Римокатоличка црква Светог Рока (сербский)</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/500_srb_sub_catolic_1.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_52">
+        <title>Евангелистичка хришћанска црква (сербский)</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/510_srb_sub_catolic_2.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_53">
+        <title>Собор Святой Терезы Авильской. Треснул посередине, на
+        реставрации, закрыт</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/520_srb_sub_cathedral.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_54">
+        <title>Мемориал</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/530_srb_sub_memorial.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_55">
+        <title>Српска православна црква Светог Вазнесења Господњег</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/540_srb_sub_pravosl.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Очень приятный и интересный город.</para>
+    </section>
+  </chapter>
+
+  <chapter>
+    <title> США</title>
 
     <section>
       <title>О стране</title>
