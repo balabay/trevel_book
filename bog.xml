@@ -250,7 +250,7 @@
       плохонький. Впечатлило зеркало на всю дверь в ванной прямо напротив
       унитаза.</para>
 
-      <para>Понравились кафе. Во-первых, языковой колорит меню. </para>
+      <para>Понравились кафе. Во-первых, языковой колорит меню.</para>
 
       <figure xml:id="pic_bg_4">
         <title>Меню болгарского ресторана</title>
@@ -835,9 +835,9 @@
         <listitem>
           <para>купальни Сечени. Когда проектировалась площадь Героев, были
           произведены геологические изыскания, и обнаружена горячая вода,
-          около 70 градусов, на доступной глубине прямо на площади Героев.
-          Решили построить купальни неподалёку от площади, они работают
-          круглый год, вода горячая и её надо дополнительно остужать</para>
+          около 70°C, на доступной глубине прямо на площади Героев. Решили
+          построить купальни неподалёку от площади, они работают круглый год,
+          вода горячая и её надо дополнительно остужать</para>
         </listitem>
 
         <listitem>
@@ -1069,7 +1069,8 @@
       становится Румыния, и Чехия попадает под крыло немцев. А это именно те
       страны, которым отошли огромные территории Венгрии. Венгрия обращается
       за помощью к Гитлеру, тот давит на союзников, и Венгрии отдают половину
-      территорий.</para>
+      территорий (в том числе часть Трансильвании, <xref
+      linkend="sec_rum_transilvania"/>).</para>
 
       <para>Начинается война с СССР, Гитлер рассчитывает на экономическую
       поддержку со стороны Венгрии, но последняя сама предлагает 200 тысяч
@@ -2480,7 +2481,7 @@
       </figure>
     </section>
 
-    <section>
+    <section xml:id="sec_hungary_atom">
       <title>Будапешт. Атомный бункер</title>
 
       <para>В горе Буды, на которой стоит Рыбацкий бастион и дворцы, есть
@@ -2528,7 +2529,8 @@
       хочется, то это значит "можно", поэтому запрет на фотографирование не
       воспрепятствовал выкладыванию в интернет фотографий из этого подземелья.
       Кому будет интересно, тот найдёт. Одна из достопримечательностей - здесь
-      сидел прототип вампиров Дракула, известный в народе как "Влад
+      сидел прототип вампиров Дракула (<xref
+      linkend="sec_rum_transilvania"/>), известный в народе как "Влад
       Колосажатель". Я в лабиринт не пошёл, я посетил подземный госпиталь и
       атомный бункер.</para>
 
@@ -3039,6 +3041,1004 @@
           </imageobject>
         </mediaobject>
       </figure>
+    </section>
+  </chapter>
+
+  <chapter>
+    <title>Греция</title>
+
+    <section>
+      <title>О стране</title>
+
+      <table>
+        <title>Греция. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Афины (3 060 000 жителей, 2021 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>10 482 000 (2021)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>132 000 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Евро, EUR</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$42 066, 48-й в мире (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Парламентская республика</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Салоники</entry>
+
+              <entry>23.09 - 05.10.2023</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <section>
+      <title>Салоники</title>
+
+      <section>
+        <title>Дорога</title>
+
+        <para>В Салоники добирался автобусом из Болгарии (на болгарском это
+        Солон). После пересечения границы сразу же начинаются оливковые рощи.
+        Автобус в городе делает 2 остановки: на центральном автовокзале и,
+        после него, на железнодорожном вокзале. Оказавшись на Ж\Д, решил
+        выяснить, куда же можно поехать поездом. Основное направление - Афины,
+        но ехать долго. Международных поездов нет. Вокзал по комфорту очень
+        средний, долгое ожидание на нём лучше не планировать. В основном зале
+        туалеты с кодами: нужно что-то купить в местном кафе, и тогда тебе
+        скажут код. Если выйти на платформы, то там туалеты бесплатные; когда
+        я в нём был, в него зашла девушка и спросила, нет ли здесь туалетной
+        бумаги - бумаги не оказалось.</para>
+
+        <para>Гостиница была в пешей доступности от вокзала, поэтому
+        пользоваться общественным транспортом не довелось. В 2023 году метро
+        ещё открыто не было - графики постройки постоянно срывались из-за
+        археологических находок. А археологи в Греции - серьёзная организация,
+        если не даст "добро" - то ничего сделать не смогут. Горожан
+        предупреждали, что город древний, и, как только начнут копать, то
+        сразу будут находить что-то очень ценное, и это будет стопорить
+        строительство метро; но местные жители настояли на метрополитене.
+        Центральный проспект, вдоль которого идёт ветка метро, был весь
+        перекопан и огорожен - археологические раскопки.</para>
+
+        <para>Понравились названия улиц в районе гостиницы: Вакха, Афродиты,
+        Тантала, Прометея, Одиссея; позже узнал от гида, что ранее это был
+        квартал красных фонарей. Окна апартаментов выходили на Монастырскую -
+        очень шумная улица, но и хорошая звукоизоляция окон. Перед входом в
+        апартаменты - колодец внутреннего дворика с креслами. Уборщица в
+        гостинице оказалась русскоязычная, рассказала, что поблизости русский
+        супермаркет "Москва" - отец туда ходил за продуктами, продавцы его
+        понимали.</para>
+
+        <figure xml:id="pic_greece_solon_1">
+          <title>Апартаменты с мини-кухней</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/050_greece_solo_appartment.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_2">
+          <title>Колодец двора перед апартаментами - приятно посидеть вечером
+          с чашечкой кофе</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/060_greece_solo_inner_garden.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_3">
+          <title>Ночью можно на звёздное небо полюбоваться</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/070_greece_solo_inner_garden_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Обратно уезжал тем же автобусом с тем же водителем, билеты
+        покупал у водителя.</para>
+      </section>
+
+      <section>
+        <title>Город</title>
+
+        <para>Салоники - город древний, основан в 315 году до н.э. На горе -
+        остатки крепости и крепостных стен, и отличный вид на город и море.
+        Расположен город глубоко в заливе, но днём, даже в октябре, над морем
+        дымка, и противоположного берега залива не видно, кажется, что это
+        открытое море.</para>
+
+        <figure xml:id="pic_greece_solon_4">
+          <title>Вид на город с крепостной стены</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/010_greece_solo_citadel.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_5">
+          <title>Корабли на рейде. Дымка скрывает горы противоположного
+          берега</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/020_greece_solo_view_day.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_6">
+          <title>Вечером горы проясняются. Маяк и памятник портовому
+          крану</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/030_greece_solo_eve.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_7">
+          <title>Вид в направлении на Олимп. Самого Олимпа не видно</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/040_greece_solo_olimp_dir.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Вечером дымка может уйти, и открывается вид на горы. Салоники -
+        второй по величине город Греции, около 300 000 человек населения
+        (агломерация - 1 миллион человек). В Салониках большой грузовой порт,
+        много кораблей стоят на рейде. Есть и пассажирский порт - заходят
+        круизные лайнеры. Я прогулялся однажды по пассажирскому причалу -
+        после этого Гугл недели две предлагал морские круизы.</para>
+
+        <para>Через площадь Аристотеля выходишь на набережную. Набережная
+        длинная, отлитая в граните (С), хорошо подходит для променада.</para>
+
+        <figure xml:id="pic_greece_solon_8">
+          <title>Набережная</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/080_greece_solo_seaside.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Мест для купания нет - на пляж надо ехать катером или наземным
+        транспортом.</para>
+
+        <figure xml:id="pic_greece_solon_9">
+          <title>Расписание морских трамваев. Отходят из-под памятника крану
+          на пирсе, остановка у Белой башни</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/100_greece_solo_beach_access.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Море вдоль набережной далеко не всегда чистое. Лавочки есть, но
+        маловато и часто заняты. Основной символ города - Белая башня, сейчас
+        в ней интерактивный музей истории (не ходил).</para>
+
+        <figure xml:id="pic_greece_solon_10">
+          <title>Белая башня</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/090_greece_solo_bashnya.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Отели вдоль набережной - красивые и монументальные. Людей в
+        октябре много, уличные кафе заполнены.</para>
+
+        <para>В кафе брал аутентичный греческий салат - точно настоящий,
+        сделан в Греции.</para>
+
+        <figure xml:id="pic_greece_solon_11">
+          <title>Греческий салат в Греции</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/110_greece_solo_salat.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_12">
+          <title>Нимфа</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/120_greece_solo_nimfa.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Из рыбы в основном сибас, говорят, что свежего вылова. Еда
+        вкусная, но похожая в разных заведениях. Очень чёткое разделение труда
+        у официантов:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>один принимает заказы - как правило, знает несколько слов на
+            многих языках</para>
+          </listitem>
+
+          <listitem>
+            <para>второй приносит блюда - чаще всего английского не
+            понимает</para>
+          </listitem>
+
+          <listitem>
+            <para>третий - доверенное лицо, принимает оплату</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Кофе по-гречески - это кофе по-турецки, лучше заказывать двойной
+        - разница в цене минимальна, а жидкости побольше. Поставят на стол
+        бутылку воды, не спрашивая, и включат её в счёт. Счёт приносят сразу,
+        как только поданы блюда.</para>
+
+        <para>Направо от площади Аристотеля перпендикулярно набережной отходит
+        причал с кафе, музеями и выставочными комплексами. В одном из них
+        проходила выставка-дегустация вин: платишь за вход, и можешь
+        дегустировать, сколько в тебя влезет. Нашёл там "резину" - давно хотел
+        попробовать, выдержано в еловых бочках, поэтому пахнет ёлкой.
+        Надегустировался, наутро было ощущение, что меня этой ёлкой побили. Но
+        пошёл и на второй день, не всё в первый удалось попробовать; повторный
+        поход был с ещё более усугублённым результатом.</para>
+
+        <figure xml:id="pic_greece_solon_13">
+          <title>Выставка-дегустация</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/130_greece_solo_vines.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_14">
+          <title>Вино со вкусом и запахом ёлки</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/140_greece_solo_rezina.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_15">
+          <title>Взгляд на мир после дегустации</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/150_greece_solo_ship.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Даже не смотря на октябрь месяц, днём на улице жарко. Приятно
+        гулять вечером - раскопки и здания подсвечены, котики по раскопкам
+        сидят.</para>
+
+        <figure xml:id="pic_greece_solon_16">
+          <title>Фигурное валяние четырёхлапых археологов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/160_greece_solo_old.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Много церквей, зачастую старых и оригинальных. Много часовенок
+        со свечками, неоднократно наблюдал, как люди подходили, ставили свечку
+        и шли дальше по своим делам.</para>
+
+        <figure xml:id="pic_greece_solon_17">
+          <title>Церковь</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/170_greece_solo_church.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_18">
+          <title>Гранаты растут прямо на улицах</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/180_greece_solo_granat.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Мечетей нет. В 1920-е годы, когда Греция проиграла войну Турции,
+        был совершён обмен населением по критерию вероисповедания - мусульман
+        отправили в Турцию, а в обмен Греция получила христианское население
+        Турции. Христиан прибыло значительно больше, чем убыло мусульман, они
+        были в своём большинстве безработными и это вызвало серьёзные
+        социальные проблемы. Вместе с тем, город повторно эллинизировался - до
+        этого основной процент населения составляли евреи (иудеи) и
+        мусульмане. Евреев очень сильно уменьшилось при репрессиях немцев во
+        Вторую Мировую войну; в Салониках не любят об этом вспоминать, градус
+        антисемитизма был высок, и не очень-то стремились их спасать.</para>
+
+        <para>В церковь Ротонды вход платный, но это действующая церковь, и во
+        время службы (service) посещение бесплатно. Внутри красивые мозаики и
+        интересная акустика.</para>
+
+        <figure xml:id="pic_greece_solon_19">
+          <title>Ротонда</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/190_greece_solo_rotonda.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Над городом возвышаются остатки крепости. Путь наверх, особенно
+        по солнцу, тяжёлый, вдоль крепостных стен, мимо кладбища и красивого
+        парка, по многочисленным лесенкам.</para>
+
+        <figure xml:id="pic_greece_solon_20">
+          <title>Кладбище за колючей проволокой - чтоб не шастали по
+          городу</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/200_greece_solo_semetery.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_21">
+          <title>Парк по пути на гору с крепостью</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/210_greece_solo_park.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_solon_22">
+          <title>Панорама</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/solon/220_greece_solo_view.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Рекомендую подъехать, ходят экскурсионные автобусы и рейсовые. В
+        верхнем городе панорамная площадка называется Trigonion Tower. Рядом
+        интересное место - монастырь Vlatadon, где посмотрел на многолюдную
+        греческую свадьбу. Колорит можно посмотреть на обратном пути, если
+        спускаться по улочкам старого города на склонах. Склоны очень крутые,
+        опять же - с лесенками; но есть и автомобильные дороги - я не знаю,
+        как они ездят по таким крутым склонам и узким проездам, я бы царапался
+        регулярно. На проспектах трафик большой, развязки сложные. Пешеходы
+        запросто переходят дорогу на красный, их обсигналивают.</para>
+
+        <para>В кондитерской Terkenlis 1948 рекомендую попробовать цуреки с
+        белым шоколадом тина инкой из каштанового пюре.</para>
+
+        <para>Приятный южный город, с белыми улицами, крупной плиткой, толпами
+        туристов и множеством кафе. Пляжей не хватает, но набережная
+        хорошая.</para>
+      </section>
+    </section>
+
+    <section>
+      <title>Олимп. В гости к Зевсу</title>
+
+      <section>
+        <title>Маршрут</title>
+
+        <para>Поездка была 30 октября 2023 года. Заказывал тур на Трипстере "В
+        гости к Зевсу. Гора Олимп". Ниже - описание экскурсии и
+        впечатления.</para>
+
+        <para>Выезжали из Салоники в 8:30, дороги заполнены не были, поэтому
+        до стартовой точки экскурсии доехали быстро, хоть и не торопились.
+        Греческие водители ведут себя на дорогах хорошо, чего не скажешь о
+        пешеходах - ломятся на красный, как только им кажется, что машин нет.
+        "В гости к Богу не бывает опозданий" (С) В. Высоцкий.</para>
+
+        <figure xml:id="pic_greece_olimp_1">
+          <title>Маршрут экскурсии на карте Гугл</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/010_greece_olimp_map.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Монастырь Святого Ефрема Сирина</title>
+
+        <para>Тур начинается с женского монастыря Святого Ефрема Сирина, что
+        расположен у подножия Олимпа. Прибыли рано, за несколько минут до
+        открытия монастыря туристам, поэтому было время поглядеть на
+        Олимпийскую гряду гор. Вершины Олимпа (Олимп - это плато с несколькими
+        вершинами) были покрыты облаками - значит боги собрались на пир, и
+        прикрылись туманом от взглядов смертных.</para>
+
+        <para>Монастырь современный, построен в XX веке. Из обители
+        открывается живописный вид на величественный Олимп и уходящие к морю
+        плодородные долины Пиерии.</para>
+
+        <figure xml:id="pic_greece_olimp_2">
+          <title>Олимп и долины Пиерии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/020_greece_olimp_monastyr.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Перед монастырём лежат красивые камни-кристаллы, называемые
+        "Розой пустыни". Я знал, что, например, в Тунисе местные её находят
+        прямо в песке под ногами, и начинают сразу продавать туристам; но
+        думал, что это результат попадания молнии в песок. Песок после молнии
+        выглядит иначе, "розу" образуют кристаллы гипса, сформировавшиеся под
+        воздействием дождя и высоких температур нагретого песка. Помню, что
+        "Розу" фотографировал, но потерял.</para>
+
+        <para>Сам монастырь очень чистый, красивый и ухоженный - сёстры следят
+        за ним, и, видимо, им это нравится.</para>
+
+        <figure xml:id="pic_greece_olimp_3">
+          <title>Райское место - дворик монастыря</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/030_greece_olimp_paradise.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В райском месте - райские птицы: петухи и павлины. Петух - чтобы
+        прокукарекать о пришествии Христа; а павлин, "исполненный очей" ((С)
+        "Город Золотой" Анри Волохонского, спетый Б. Гребенщиковым) на хвосте
+        - райская птица.</para>
+
+        <para>Монашки нам приготовили кофе с лукумом местного изготовления.
+        Купили не портящихся сладостей в монастырской лавке. Людей не было, но
+        это потому, что мы - ранние пташки; чуть позже собираются толпы,
+        размеры трапезной на это намекают.</para>
+
+        <figure xml:id="pic_greece_olimp_4">
+          <title>Греческий кофе от монашек - это на троих!</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/040_greece_olimp_cofe.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_5">
+          <title>Монастырская гостевая трапезная</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/050_greece_olimp_trapezarij.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Выехав из монастыря, остановились возле гранатового дерева. В
+        продолжение церковного символизма петухов и павлинов - в
+        раннехристианских традициях считалось, что в гранате ровно 613 зёрен,
+        что соответствует количеству заповедей в Торе.</para>
+
+        <figure xml:id="pic_greece_olimp_6">
+          <title>Гранаты на греческих улицах</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/060_greece_olimp_granatj.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>"В Греции всё есть" (С) А.П. Чехов:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>по дороге в монастырь видели плантации хлопка</para>
+          </listitem>
+
+          <listitem>
+            <para>возле монастыря - гранаты</para>
+          </listitem>
+
+          <listitem>
+            <para>вдоль дорог Пиерии - плантации киви. Остановились, пощупали,
+            я один даже сорвал - деревянный, не съедобный, в октябре ещё не
+            сезон</para>
+          </listitem>
+        </itemizedlist>
+      </section>
+
+      <section>
+        <title>Дион - город Зевса</title>
+
+        <para>Сейчас Дион (Дий - одно из имён Зевса) - деревенька в тысячу
+        жителей; но примерно с V в. до нашей эры в течение тысячи лет это был
+        город, важный культурный, религиозный и торговый центр. Филипп II
+        отмечал здесь свои победы, а его сын Александр Македонский совершил
+        жертвоприношения в местном святилище перед походом в Азию. Здесь
+        проводились спортивные и театральные состязания, посвящённые Зевсу и
+        Музам - "Македонская Олимпиада". Здесь жил и творил ставший в свои
+        последние годы жизни женоненавистником великий трагик Эврипид - в
+        городе Дий он написал трагедию "Вакханки" (где пьяные женщины убивают
+        царя). Раскопки города проведены на большой территории, обнаружены
+        более старые эллинистические постройки, и более новые -
+        римские.</para>
+
+        <para>Вход в археологический парк около 10 евро с человека; гид не
+        платила - у неё диплом археолога, археологам вход в парк
+        бесплатно.</para>
+
+        <figure xml:id="pic_greece_olimp_7">
+          <title>В горах и на больших пространствах бинокль - необходимая
+          вещь</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/070_greece_olimp_dion_me.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_8">
+          <title>В полях перед Олимпом притаился древнегреческий театр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/080_greece_olimp_dion_view.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_9">
+          <title>Театр поближе</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/090_greece_olimp_dion_teatr.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <note>
+          <para>Беременная Асклепием Коронида изменила Аполлону со смертным
+          Исхием, за что была убита. На погребальном костре Аполлон вынул из
+          чрева Корониды Асклепия и передал его на воспитание кентавру Хирону,
+          который и обучил мальчика искусству врачевания, в котором тот достиг
+          небывалых успехов. (С) Википедия</para>
+        </note>
+
+        <figure xml:id="pic_greece_olimp_10">
+          <title>Храм Асклепия, он же Эскулап на латыни - покровитель врачей.
+          Напоминает площадку МАФ после демонтажа</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/100_greece_olimp_dion_asklepij.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_11">
+          <title>Храм Зевса</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/110_greece_olimp_dion_zeus.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Раскопана Агора - по-гречески это "рынок". Много римских
+        строений, сохранившихся лучше. На картинке с картой путешествия -
+        раскопки здания римской бани (термы). Столбики одинаковой высоты - это
+        основание пола.</para>
+
+        <para>Город Дий стоял на берегу реки, в V в. н.э. из-за наводнений,
+        пожаров и других стихийных бедствий был покинут людьми.</para>
+
+        <para>В собственно деревне Дион есть археологический музей в крытом
+        помещении, где представлены находки, обнаруженные в ходе раскопок
+        древнего города. Фотографии из этого музея красивые, но мы в него не
+        заезжали.</para>
+      </section>
+
+      <section>
+        <title>Олимп</title>
+
+        <para>Подъехали на машине на точку Приония, это 1100 метров над
+        уровнем моря на склоне Олимпа, отсюда обычно начинается восхождение.
+        Дорога - горный серпантин, хороший асфальт, в конце немного гравийки,
+        трудностей не вызвала. Восхождения не планировалось. Восходители идут
+        от Прионии до приюта А (2100 метров), там есть возможность заночевать
+        в спальнике в условиях хостела или палатки, покушать (еду довозят на
+        лошадях, авто туда не ездит) и пополнить запасы воды. Выше источников
+        воды нет, надо нести воду с собой. Наибольшая высота 2917 метров, но
+        для её покорения требуется скалолазание на последнем этапе. 2866
+        метров - высота пика Скала на Олимпе, достижима без специальных
+        навыков. Обычно ночуют в приюте А, но тренированные люди могут
+        покорить гору и за один день. В интернете много отчётов о восхождении,
+        наша гид тоже ходила, с ночёвкой в приюте А. После приюта А подъём
+        значительно более крутой, леса заканчиваются и начинаются камни и
+        ледники.</para>
+
+        <para>На Прионии красиво, но хорошего ракурса для фотографий не нашёл.
+        Немного спустились к монастырю Святого Дионисия (это 900 метров над
+        уровнем моря). В этом монастыре тоже иногда ночуют восходители на
+        Олимп.</para>
+
+        <para>Первое задокументированное восхождение на Олимп состоялось в
+        1913 году. До этого не восходили по разным причинам: религиозное табу,
+        неуловимый Джо, разбойничьи места.</para>
+
+        <figure xml:id="pic_greece_olimp_12">
+          <title>Виды от монастыря Дионисия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/120_greece_olimp_dionicij_view.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_13">
+          <title>Дорога до монастыря отличная</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/130_greece_olimp_dionisij_road.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Монастырь был создан около 1542 года преподобным Дионисием
+        Олимпийским. С тех пор многократно служил базой для различных
+        повстанцев, разграблялся и разрушался. Во Вторую Мировую войну был
+        уничтожен почти до основания. Сейчас отреставрирован, на стене чётко
+        видна линия, отделяющая историческую кладку от новодела - специально
+        сделана реставраторами.</para>
+
+        <figure xml:id="pic_greece_olimp_14">
+          <title>Здания монастыря</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/140_greece_olimp_dionisij_building.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Выйдя из монастыря, направились по горной тропе побродить по
+        склонам, где бегали богини и нимфы прятались от любвеобильного Зевса -
+        около часа прогулка вдоль реки Энипеас через деревянные мосты и
+        бирюзовые заводи с водопадами.</para>
+
+        <programlisting>Все наши желанья убоги,
+И скучно от секса рутинного,
+Читая, что делали боги,
+Покуда не слились в Единого.
+
+(С) И. Губерман </programlisting>
+
+        <figure xml:id="pic_greece_olimp_15">
+          <title>Здесь нимфы плескались</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/150_greece_olimp_dionisij_fall.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_16">
+          <title>После дождей эта каменная река превращается в
+          настоящую</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/160_greece_olimp_dionisij_stone.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Спускаясь в посёлок Литохоро, остановились на смотровой
+        площадке. Я думал, что в Греции белые домики под синими крышами.
+        Домики действительно белые, а вот крыши - красные.</para>
+
+        <figure xml:id="pic_greece_olimp_17">
+          <title>Вид на Литохоро с олимпийского склона</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/170_greece_olimp_litohoro.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_18">
+          <title>Вид на Лептокарию с олимпийского склона</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/180_greece_olimp_leptokaria.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_19">
+          <title>Вид на соседние горы с олимпийского склона</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/190_greece_olimp_neabor_mountings.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>После горы богов направились в посёлок Литохоро и там пообедали
+        в одной из таверн. Греки умеют готовить хорошо; обслужили тоже быстро,
+        несмотря на большое количество людей.</para>
+
+        <figure xml:id="pic_greece_olimp_20">
+          <title>А вот так будет FIX на греческом (работающие с финансовыми
+          протоколами поймут)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/200_greece_olimp_fix.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Деревня Палайос Пантелеймонас</title>
+
+        <para>Из Литохоро двинулись дальше на юг в деревню Палайос
+        Пантелеймонас. Греки молодцы - из умирающей деревни, воспользовавшись
+        красотой природных видов, сделали популярный туристический объект.
+        Побродили по улочками, посидели в кафе.</para>
+
+        <figure xml:id="pic_greece_olimp_21">
+          <title>Игрушечные улочки Палайос Пантелеймонас</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/200_greece_olimp_palayos_street.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_22">
+          <title>Не игрушечные туристические тропы. Да за 4:30 часа я точно
+          метаморфирую</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/207_greece_olimp_palayos_trails.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_23">
+          <title>Нимфа в Палайос Пантелеймонас</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/205_greece_olimp_palayos_nimpha.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_24">
+          <title>Кафе в Палайос Пантелеймонас</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/210_greece_olimp_palayos_cafe.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_greece_olimp_25">
+          <title>Вид прямо с веранды кафе</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="greek/olimp/215_greece_olimp_palayos_view.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>И всё. И обратно в Салоники по платной скоростной трассе.</para>
+
+        <para>По ходу экскурсии пообщались с гидом на разные темы:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>зима в Салониках плюсовая, сырая. Во многих домах и
+            квартирах от сырости заводится плесень</para>
+          </listitem>
+
+          <listitem>
+            <para>греки очень дружелюбны и открыты к туристам</para>
+          </listitem>
+
+          <listitem>
+            <para>на желающих стать греками дружелюбие уже не
+            распространяется; уровень бюрократии высокий, процедуры оформления
+            тех же документов для гида сложны и запутаны</para>
+          </listitem>
+
+          <listitem>
+            <para>медицина страдает той же проблемой, что и в Западной Европе:
+            долгое ожидание визита к врачу по предварительной записи, основная
+            рекомендация врача - "ничего не делай, полежи, само
+            пройдёт"</para>
+          </listitem>
+
+          <listitem>
+            <para>греки очень любят свою природу и историю. Чужое интереса не
+            вызывает, поэтому у греков очень развит внутренний туризм, и мало
+            востребованы туры за границу</para>
+          </listitem>
+
+          <listitem>
+            <para>когда дорожает оливковое масло, оно начинает массово
+            выкупаться в магазинах, и от этого дорожает ещё больше. То же
+            самое о других продуктах. Так что не вините наших бабушек - в
+            колыбели демократии всё точно так же</para>
+          </listitem>
+
+          <listitem>
+            <para>греки очень не любят, когда им указывают, как должно быть
+            (наверное, это относится далеко не только к грекам, но нам этот
+            момент подчеркнули)</para>
+          </listitem>
+        </itemizedlist>
+      </section>
     </section>
   </chapter>
 
@@ -8872,8 +9872,8 @@
         том же месте, где и забирали.</para>
 
         <para>Внутри катера - тепло. Когда выходишь наружу, штиль и катер
-        стоит - ощущалось как -5 градусов, да так оно и было. Когда катер идёт
-        - выдувает всё, куртка с ветрозащитой справилась, а вот обычные брюки
+        стоит - ощущалось как -5°C, да так оно и было. Когда катер идёт -
+        выдувает всё, куртка с ветрозащитой справилась, а вот обычные брюки
         (без ветрозащиты), даже с поддетым термобельём - нет; пока руки в
         перчатках - всё хорошо, но даже сфоткать на телефон рукой без перчатки
         было холодно.</para>
@@ -11345,8 +12345,8 @@
         <figure xml:id="pic_longyear_seeds_locked.jpg">
           <title>Перевод: Семяхранилище Свальбарда - крупнейший в мире резерв
           семенного материала растений. Здесь, внутри горы, на глубине 130
-          метров при постоянной температуре -18 градусов Цельсия хранятся
-          семена растений со всего мира. Посторонним в... (С) Пятачок</title>
+          метров при постоянной температуре -18°C хранятся семена растений со
+          всего мира. Посторонним в... (С) Пятачок</title>
 
           <mediaobject>
             <imageobject>
@@ -11780,8 +12780,8 @@
         <title>Музей покорителей Северного полюса</title>
 
         <figure xml:id="pic_longyear_78">
-          <title>Лонгйир расположен на широте 78 градусов, до Северного полюса
-          - 1300 км</title>
+          <title>Лонгйир расположен на широте 78°, до Северного полюса - 1300
+          км</title>
 
           <mediaobject>
             <imageobject>
@@ -16136,6 +17136,1741 @@
   </chapter>
 
   <chapter>
+    <title>Румыния</title>
+
+    <section>
+      <title>О стране</title>
+
+      <table>
+        <title>Румыния. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Бухарест (1 700 000 жителей, 2021 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>19 000 000 (2022)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>238 391 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Румынский лей, RON. EUR/RON - 5.1 (2026.04)</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$36 446, 47-й в мире (2022)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Президентско-парламентская республика</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Бухарест</entry>
+
+              <entry>28.07 - 05.08.2023, 26-27.07.2024, 26-27.10.2024</entry>
+            </row>
+
+            <row>
+              <entry>Трансильвания</entry>
+
+              <entry>30.07.2023</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <section>
+      <title>Бухарест</title>
+
+      <section>
+        <title>Маршрут</title>
+
+        <para>Добирался я в Бухарест по железной дороге, и отели всегда
+        выбирал возле вокзала. Там они есть на любой кошелёк - от "душевая
+        прямо в номере" (но всё равно побольше, чем было в Копенгагене <xref
+        linkend="pic_cph_1st_6"/>) до "ванна размером с однокомнатную
+        квартиру".</para>
+
+        <figure xml:id="pic_rum_buh_1">
+          <title>Отельный минимализм</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/010_rum_buh_room_1.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_2">
+          <title>Отельный максимализм. Ванная комната</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/020_rum_buh_room_2.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Поезда часто опаздывают. До аэропорта из отеля такси стоит около
+        20 евро, если просишь заказывать на рецепции отеля; приезжает точно по
+        времени даже ранним утром. Из аэропорта от такси неприятные
+        впечатления - ломят цену, а глубокой ночью другого транспорта и нет;
+        где там те автобусы останавливаются и ходят ли ночью - не знаю. От
+        вокзала можно доехать в аэропорт и автобусом, но не пробовал.</para>
+
+        <para>Основные достопримечательности расположены в центре, добирался
+        до центра всегда метро; наземным транспортом так ни разу и не
+        воспользовался. Билеты на метро можно купить в автоматах; если по
+        какой-то причине не получается - на вокзальном метро есть касса с
+        живым кассиром. Билеты есть на разное количество поездок. От вокзала
+        до центра получается без пересадок.</para>
+
+        <figure xml:id="pic_rum_buh_3">
+          <title>Метро, конечно, не московское, но в приличном состоянии,
+          станций много, ходит часто</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/025_rum_buh_subway.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Туалеты на вокзале платные, платить просят наличными. Банкомат
+        наличные выдаёт, но берет большую комиссию. Желательно по приезду
+        иметь мелкие деньги с собой. Деньги в Румынии классные - сделаны из
+        какого-то пластика, с прозрачными окошками, воды не боятся, медленно
+        изнашиваются и приятно держать в руках.</para>
+
+        <para>Если приходится долго сидеть на вокзале - можно развлечься,
+        сходив в железнодорожный музей, он в 5 минутах по улице от вокзала. В
+        музее, кроме моделей локомотивов разных эпох и размеров, есть макет
+        железной дороги с движущимися поездами и переключающимися стрелками -
+        мужичок сидел за пультом и игрался вагончиками. Кроме того, есть
+        детальные модели артиллерийских монстров Германии - Дора (813 мм, вес
+        снаряда - 7 тонн, применялась при штурме Севастополя, "настоящее
+        произведение искусства, однако совершенно бесполезное" (С) Начальник
+        Генштаба сухопутных войск нацистской Германии Франц Гальдер) и
+        несколько меньших.</para>
+
+        <figure xml:id="pic_rum_buh_4">
+          <title>Музей железной дороги возле вокзала Бухареста</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/030_rum_buh_railway.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Старый город</title>
+
+        <para>Если поезд приезжает на вокзал утром, а заселение в отель - во
+        второй половине дня, то надо оставлять вещи в отеле и идти (ехать
+        метро) гулять в старый город. От вокзала ехать долго, но без
+        пересадок, до площади (piața) Unirii. Выходя из метро, оказываешься
+        возле огромного фонтана.</para>
+
+        <figure xml:id="pic_rum_buh_5">
+          <title>Главный фонтан Бухареста</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/040_rum_buh_fontan.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_6">
+          <title>От огромного фонтана видно огромное здание парламента</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/050_rum_buh_fontan_parlament.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_7">
+          <title>Жарким летним днём брызги фонтана хорошо освежают</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/060_rum_buh_fontan_fresh.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Через парк от фонтана начинается старый город. Лето в Бухаресте
+        очень жаркое, и трава в парках выгоревшая, пожухшая, много открытой
+        земли. Лавочки в парке с фонтанами есть, но часть под солнцем без
+        тени, часть с бомжами.</para>
+
+        <para>В старом городе большинство кафе и ресторанов работают допоздна,
+        поэтому рано утром они ещё закрыты. Раньше других (около 9:00) в
+        летнее время открывается Caru' cu bere - ресторан румынской кухни, с
+        хорошей открытой площадкой и красивым залом (в зимнее время он
+        работает с 10:00). Он расположен неподалёку от богато украшенного
+        здания банка СЕС (коммерческое учреждение, не музей, поэтому можно
+        любоваться только снаружи).</para>
+
+        <figure xml:id="pic_rum_buh_8">
+          <title>Здание банка СЕС</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/070_rum_buh_bank_ses.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_9">
+          <title>На летней площадке Caru' cu bere</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/080_rum_buh_caru_cu_bere.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_10">
+          <title>Кухня в Caru' cu bere - румынская, с мамалыгой. Вкусно, пока
+          не остыло</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/090_rum_buh_caru_cu_bere_mamaliga.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_11">
+          <title>Очень красиво внутри Caru' cu bere</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/100_rum_buh_caru_cu_bere_inside.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Наблюдается проблема в Европе - чёрный чай без бергамота добыть
+        весьма сложно.</para>
+
+        <para>Утром к открытию в ресторане есть свободные места. Днём и
+        особенно вечером стоит очередь на вход, нужно бронировать заранее.
+        Кухня понравилась. В одну из поездок со мной была мама, даже она
+        оценила, второй раз захотела туда пойти, что для неё вообще редкость.
+        Суп из желудков не заказывайте - национально, но малосъедобно (я не
+        про этот ресторан, а вообще).</para>
+
+        <figure xml:id="pic_rum_buh_12">
+          <title>Потом бродили с мамой по старому городу</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/110_rum_buh_old_street.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Старые улочки, как и положено, узкие, с брусчаткой, кафе и
+        зазывалами. Если выйти из ресторана Caru' cu bere и пойти направо от
+        банка СЕС, то будет затерявшаяся среди монументальных зданий
+        православная церквушка, а в следующем квартале - пассаж Макка
+        Вилакросс, улица со стеклянной крышей из жёлтого стекла; она вся
+        заставлена столиками кафешек, и вечером переполнена, но утром -
+        пустынна, и по ней приятно прогуляться. Выходит она к Национальному
+        банку Румынии, огромное красивое здание.</para>
+
+        <figure xml:id="pic_rum_buh_13">
+          <title>Зазывают на всякие экспозиции</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/120_rum_buh_expo.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Сходил ещё в музей Бухареста. Оплата или наличными, или онлайн с
+        телефона - карточки не принимают. Очень красивые интерьеры. Своё
+        богатство Бухарест создавал соляными промыслами - тогда соль была
+        товаром, чтобы делать капиталы.</para>
+
+        <figure xml:id="pic_rum_buh_14">
+          <title>Университет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/130_rum_buh_universitet.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Университет находится на краю старого города, напротив музея
+        Бухареста, возле метро "Университет". Оба здания выходят на бульвар
+        генерала George Magheru (1802 - 1880) - главную улицу города. Много
+        домов 1930 - 1940 годов в стиле "модернизм", много дорогих магазинов,
+        и очень большой транспортный поток - неуютно на улице. Рассказывают
+        экскурсоводы байку, что Чаушеску впечатлился Елисейскими полями в
+        Париже, и приказал сделать такую же в Бухаресте, но чтоб была шире;
+        архитекторы приказ выполнили - улица на несколько сантиметров шире.
+        Свернул с бульвара, чтобы пройти возле Румынского Атенеума -
+        концертный зал в красивом здании, и дошёл до площади Революции.</para>
+
+        <para>На торжественно открытии памятника князю Юрию Долгорукому в
+        Москве в 1947 году академик Милица Нечкина, автор советского школьного
+        учебника истории, негромко, но отчетливо - чтобы все слышали -
+        процедила сквозь зубы: "Русские... князья... на кобылах... не ездили!"
+        (говорят, коня князю подогнали на следующий же день). Румынские
+        короли, вероятно, тоже - на площади стоит конный памятник королю Карлу
+        I (Карл Эйтель Фридрих Людвиг фон Гогенцо́ллерн-Зигма́ринген,
+        впоследствии король Румынии Ка́роль I. Генерал-фельдмаршал Российской
+        империи с 17 сентября 1912, последний, кому был присвоен этот чин), и
+        конь в нём просматривается отчётливо.</para>
+
+        <figure xml:id="pic_rum_buh_15">
+          <title>Карл I</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/010_rum_buh_m_king_karl_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_16">
+          <title>Хвостом конь повёрнут к университетской библиотеке, носящей
+          имя всадника</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/020_rum_buh_m_lib.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Голова лошади смотрит на королевский дворец - в нём сейчас музеи
+        (<xref linkend="sec_rom_buh_art_museum"/>).</para>
+
+        <para>На обратном пути в старый город встретился Хилтон и вспомнился
+        диалог из фильма:<programlisting>Турист при заселении в отель: "Да, это вам не Хилтон!"
+Управляющий отеля: "Спасибо за комплимент!"
+
+(С) Х\ф "Аванти"</programlisting></para>
+
+        <figure xml:id="pic_rum_buh_17">
+          <title>Хилтон</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/140_rum_buh_hilton.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Первое древнее здание, которое встречаешь, подходя к старому
+        городу от метро - церковь Святого Антония.</para>
+
+        <figure xml:id="pic_rum_buh_18">
+          <title>Церковь Святого Антония</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/150_rum_buh_antoniy.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_19">
+          <title>Напротив церкви - ещё один известный ресторан румынской кухни
+          Hanu' lui Manuc</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/160_rum_buh_hanu_lui_manuk.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В ресторане Hanu' lui Manuc очень красивый внутренний дворик, и
+        туда водят группы туристов. Если прийти к открытию на завтрак, то без
+        проблем найдётся столик, а в середине дня будет уже очередь.</para>
+
+        <figure xml:id="pic_rum_buh_20">
+          <title>Завтрак в Hanu' lui Manuc. Ребята явно за раздельное
+          питание</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/170_rum_buh_breakfest.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Вообще ресторанов в старом городе - великое множество, и каждый
+        пытается чем-то привлечь оригинальным: рецептом, подачей или местными
+        видами.</para>
+
+        <figure xml:id="pic_rum_buh_21">
+          <title>Руссиано (С) ДАМ</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/180_rum_buh_russian.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_22">
+          <title>Ягнёнок</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/190_rum_buh_kare.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_23">
+          <title>В зеркальном здании, что рядом с банком СЕС, отражается
+          Национальный исторический музей Румынии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/200_rum_buh_archeological.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Центральный экспонат Национального исторического музея Румынии -
+        колонна Траяна. Римский император Траян установил триумфальную колонну
+        в честь победы римлян над местными племенами; победа ему далась очень
+        не легко, и после пра-румынские племена давали очень хороших воинов в
+        римскую армию. Колонна большая, хорошего ракурса не нашёл, поэтому
+        фотографий нет.</para>
+
+        <para>Вечер коротал с видом на фонтаны.</para>
+
+        <figure xml:id="pic_rum_buh_24">
+          <title>Итальянская траттория, ирландский Гиннес - это точно
+          Румыния?</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/210_rum_buh_eli.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section xml:id="sec_rom_buh_art_museum">
+        <title>Художественный музей</title>
+
+        <para>Национальный музей искусств Румынии располагается в здании
+        королевского дворца Бухареста:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>в правом крыле дворца - искусство старых мастеров
+            Румынии</para>
+          </listitem>
+
+          <listitem>
+            <para>в центральной части - дворцовые залы, включая тронный</para>
+          </listitem>
+
+          <listitem>
+            <para>в левом крыле - европейское искусство</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Я купил билет в кассе правого крыла, но оказалось, что он даёт
+        право на посещение всех трёх экспозиций. В залах румынского искусства
+        была выставка картин, и я, глядя на них, не мог отделаться от мысли,
+        что что-то здесь не так. Потом даже сформулировал мысль - кажется, что
+        картины рисовал слепой человек. Прочитал про художника (кажется, это
+        был Игнат Беднарик) на выставочных стендах - таки да, я оказался
+        прав.</para>
+
+        <figure xml:id="pic_rum_buh_25">
+          <title>Красивые залы, красивые экспонаты - далеко не только
+          картины</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/IMG_20230729_124407.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_26">
+          <title>Гусь лапчатый</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/IMG_20230729_125846.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_27">
+          <title>Великолепие залов королевского дворца</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/IMG_20230729_131521.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_28">
+          <title>Потолок над мраморной лестницей</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/IMG_20230729_131726.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_29">
+          <title>Мраморная лестница к тронному залу</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/IMG_20230729_131810.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_30">
+          <title>Тронный зал</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/IMG_20230729_132048.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_31">
+          <title>Тронный зал. Как сильно меняется цветопередача камеры на
+          телефоне</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/IMG_20230729_132104.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_32">
+          <title>Корона</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/IMG_20230729_132618.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_33">
+          <title>Крыло европейского искусства</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/IMG_20230729_140313.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_34">
+          <title>Иду - думаю, что за знакомое лицо. Императрица Екатерина
+          II</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/musej/IMG_20230729_134705.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Парламент</title>
+
+        <para>Дворец парламента - идея Чаушеску собрать основные
+        государственные институты Румынии под одной крышей.</para>
+
+        <note>
+          <para>Дворец считается крупнейшим в Европе гражданским
+          административным зданием, крупнейшим зданием парламента (площадью
+          350 000 м²), а также самым тяжёлым административным зданием в мире.
+          Размеры дворца составляют 270 м на 240 м. Высота — 86 м. Подземная
+          часть дворца уходит в глубину на 92 м. Во дворце 1100 комнат, 12
+          этажей. 4 подземных уровня достроены и уже используются и ещё 4
+          уровня находятся на разных стадиях завершения.</para>
+
+          <para>(С) Википедия</para>
+        </note>
+
+        <para>Дворец строился из отечественных материалов румынскими рабочими.
+        Экономическая ситуация в стране была не очень в связи с необходимостью
+        выплат по внешним долгам. Сейчас Чаушеску критикуют за тяжкое
+        экономическое бремя столь масштабной стройки, но это же было
+        государственное стимулирование экономики, в 30-е годы США так дороги
+        себе строили под влиянием кейнсианства.</para>
+
+        <para>По части дворца проводятся экскурсии, другая часть используется
+        по назначению государственными службами. Некоторые залы, в которые
+        заводят туристов, используются для проведения приёмов и совещаний
+        дипломатами.</para>
+
+        <para>Решил пройтись от центрального фонтана по бульвару Unirii до
+        парламента: тенистая аллея, фонтаны на центральной части бульвара
+        освежают воздух, кафе и свадебные по улице. Подошёл к громадине
+        поближе, к частично срытому холму, на котором она стоит.</para>
+
+        <figure xml:id="pic_rum_buh_49">
+          <title>Дворец парламента</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/parlament/IMG_20230728_145813.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Но вход в него с другой стороны, от парка Извор. Была середина
+        выходного дня, и середина лета, стояла солнечная погода, на улице было
+        чуть выше 40°C. А тень закончилась. В общем, пока я эти полкилометра
+        по солнышку прошёл, то и сварился. Экскурсии проводятся на английском
+        языке, достаточно часто, но у меня было примерно полчаса отдохнуть в
+        мраморной прохладе дворца. Чаушеску боялся использования отравляющих
+        веществ через систему принудительной вентиляции в таком огромном
+        здании, и настоял на естественной вентиляции в проекте. Архитекторы с
+        задачей справились, внутри дворца очень комфортная температура,
+        несмотря на жару снаружи.</para>
+
+        <para>Экскурсионная группа проходит проверку как в аэропорту - через
+        рамку металлодетектора, просвечивают сумки. Здание впечатляет
+        масштабами и убранством. Огромные полотна картин в коридорах. На одной
+        из них - пляшущая девушка в цветах; по словам экскурсовода - это
+        аллегория Румынии, которая расцвела и радуется при правлении
+        Чаушеску.</para>
+
+        <figure xml:id="pic_rum_buh_50">
+          <title>Главный зал - как в большом театре</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/parlament/IMG_20230728_162338.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_51">
+          <title>Этот зал используется дипломатами и сейчас для проведения
+          совещаний</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/parlament/IMG_20230728_165249_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_52">
+          <title>На этой лестнице Чаушеску встречал гостей</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/parlament/IMG_20230728_171655.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Дворцовые помещения облицованы мрамором, звук разносится далеко.
+        Для встречи делегаций несколько "хлопальщиков" хлопали в ладоши, а эхо
+        превращало это в бурные аплодисменты, переходящие в овации. Наша
+        группа тоже попробовала - акустический эффект замечательный.</para>
+      </section>
+
+      <section>
+        <title>Дом Чаушеску</title>
+
+        <para>Если на метро проехать до станции Aviatorilor, то окажешься у
+        входа в огромный парк имени короля Михая I. Парк красивый, зелёный;
+        есть как тенистые аллеи, так и открытые пространства. Большой водоём,
+        много больших ресторанов вдоль водоёма, и все они заполнены в выходной
+        день. Есть фонтанчики с питьевой водой, я попробовал хлебнуть, а
+        оттуда струя как жахнет, как из пожарного брандспойта, - было больно,
+        потом долго-долго кашлял и настроение испортилось. Полез получше
+        сфотографировать водоём - и одной ногой провалился в болото, хорошо
+        так - выше колена; ехал домой мокрый и грязный, но окружающим всё
+        равно.</para>
+
+        <para>Жена с дочкой были в Бухаресте без меня, пятилетняя дочка 2
+        августа, в день ВДВ, булькнулась в глубокий фонтан, жена кинулась её
+        доставать, утопила телефон, потом женщина их мокрых подвозила на своей
+        машине к гостинице - когда важно, то не всё равно.</para>
+
+        <figure xml:id="pic_rum_buh_53">
+          <title>Водоём в парке Михая I</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/240_rum_buh_mihaj.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>На границе парка есть триумфальная арка в память о солдатах
+        Первой мировой войны. Говорят, внутри есть лестница и можно подняться
+        наверх.</para>
+
+        <figure xml:id="pic_rum_buh_54">
+          <title>Триумфальная арка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/230_rum_buh_triumf.jpg" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Вдоль парка идёт бульвар Aviatorilor, с тремя дорогами -
+        центральная и две боковых. Экскурсовод рассказывал, что по центральной
+        дороге ездил только Чаушеску, и до сих пор водители ездят по боковым,
+        хотя никаких запретов на движение по средней дороге нет.</para>
+
+        <para>А в другую сторону от парка, если пойти по бульвару Примаверии,
+        то примерно через полкилометра будет дом Чаушеску. Он открыт для
+        посещения в составе экскурсий, нужна предварительная запись онлайн.
+        Экскурсии на английском языке.</para>
+
+        <para>Дом неприметный, на окраине города, утопает в зелени. Но дом
+        большой, около 40 комнат, примерно половина входит в экскурсионный
+        маршрут. В доме жила вся семья. Некоторые детали резанули глаз
+        (золотая ванная комната, например), но в целом - очень выдержанный,
+        продуманный и гармоничный интерьер.</para>
+
+        <para>Если я правильно понял гида, то:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>очень редкие гости удостаивались чести быть принятыми в
+            доме</para>
+          </listitem>
+
+          <listitem>
+            <para>окрестные дома были снесены, правитель боялся
+            снайперов</para>
+          </listitem>
+
+          <listitem>
+            <para>когда он выезжал из резиденции, то в районе на полчаса
+            выключали свет - наверное, тоже какие-то соображения
+            безопасности</para>
+          </listitem>
+
+          <listitem>
+            <para>когда был свергнут и казнён вместе с женой (1989 год), то
+            имущество в доме удалось сохранить, но драгоценности жены
+            пропали</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_rum_buh_55">
+          <title>Шахматы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_151949.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_56">
+          <title>Кабинет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_152343.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_57">
+          <title>Спальня кого-то из детей</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_152611.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_58">
+          <title>Движение экскурсионной группы - людей много, места
+          мало</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_153045.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_35">
+          <title>Что-то столовое</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_153237.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_36">
+          <title>Что-то гостиное</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_153403.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_37">
+          <title>Креденс и ваза</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_153412.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_38">
+          <title>А телевизоры ещё с выпуклыми кинескопами даже у
+          правителей</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_153416_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_39">
+          <title>Комната отдыха</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_153639.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_40">
+          <title>Камин</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_154445.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_41">
+          <title>Ещё одно место для чаепития. Чем глубже в покои - тем больше
+          золота</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_154452.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_42">
+          <title>Спальня</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_154554.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_43">
+          <title>Ванная комната</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_155109.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_44">
+          <title>Зимний сад</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_155138_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_45">
+          <title>Зона отдыха в зимнем саду</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_155223_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_46">
+          <title>Джакузи родом из 80-х (с сайта А. Смолякова, я не
+          сфотографировал и жалею)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/870_580_fixedwidth.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_47">
+          <title>Бассейн</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_155839.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Во внутреннем дворике - небольшое кафе, скромный сувенирный
+        магазин, павлины.</para>
+
+        <figure xml:id="pic_rum_buh_48">
+          <title>Павлин</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/chaushesku/IMG_20230729_160209_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+    </section>
+
+    <section xml:id="sec_rum_transilvania">
+      <title>Трансильвания</title>
+
+      <section>
+        <title>Маршрут</title>
+
+        <para>Не претендуя на историческую строгость, можно сказать, что
+        Румыния состоит из трёх больших регионов:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>Валахия - юг страны</para>
+          </listitem>
+
+          <listitem>
+            <para>Молдавия (это не та, что страна, а та, что в Румынии) -
+            северо-восток</para>
+          </listitem>
+
+          <listitem>
+            <para>Трансильвания - запад и северо-запад</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_rum_t_1">
+          <title>Трансильвания выделена жёлтым (карта из Википедии)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/Transylvania.png" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>По ходу истории Трансильвания, под разными названиями,
+        переходила от из рук в руки; из последнего - часть Трансильвании
+        переходила между Румынией и Венгрией в первой половине XX века, <xref
+        linkend="sec_hungary_budapest_madiar"/>).</para>
+
+        <para>В 1897 году ирландский писатель Б. Стокер опубликовал роман
+        "Дракула", поселив вампира в замке в безлюдной глуши Карпат, в
+        Трансильвании.</para>
+
+        <para>В Трансильвании туристам показывают:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>Замок Пелеш - замок конца XIX - начала XX века в красивом
+            регионе Карпатских гор, летняя резиденция короля Румынии (памятник
+            ему стоит напротив королевского дворца в Бухаресте, <xref
+            linkend="pic_rum_buh_15"/>)</para>
+          </listitem>
+
+          <listitem>
+            <para>Город Брашов - в нём хорошо сохранился старый городской
+            квартал</para>
+          </listitem>
+
+          <listitem>
+            <para>Замок Бран - традиция приписывает его Дракуле, но прототип
+            вампира Влад III Цепеш (1431 - 1476) в этом замке не жил.</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Поездка однодневная, 30.07.2023 года, на микроавтобусе из
+        Бухареста. Экскурсию проводит водитель, экскурсия на английском языке.
+        Наш водитель был исполнен позитива, регулярно превышал скорость и в
+        меру нарушал другие ПДД, рассказывал интересно и со всеми возникающими
+        проблемами справился.</para>
+
+        <figure xml:id="pic_rum_t_2">
+          <title>Маршрут экскурсии на карте Гугла</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/trans_map.png" format="PNG"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В обратный путь поехали через Тырговиште - дорога более длинная
+        и горная, но, как пояснил гид, менее загруженная, потому что "на
+        выходные дни весь Бухарест едет за город на барбекю. Они знают, что
+        будут стоять в пробке назад несколько часов, но всё равно прутся на
+        это &lt;f-слово&gt; барбекю" (С) Наш гид. Когда ехали по горам, машина
+        навстречу помигала дальним и остановилась, мы тоже встали. Водители
+        пообщались, и наш объяснил: на дорогу впереди упал большой камень,
+        движение перекрыто, ждут вертолёт, чтобы убрал препятствие. Поэтому мы
+        поехали в объезд по очень сельским узким дорогам, с крутыми склонами,
+        с гравийным покрытием или без него. "Всё в порядке, если дорога есть,
+        то проедем" (С) Наш гид. Проехали, доехали, были в Бухаресте уже
+        поздно вечером в глубоких сумерках. </para>
+      </section>
+
+      <section>
+        <title>Замок Пелеш</title>
+
+        <para>Выехали рано утром из Бухареста, все участники экскурсии
+        собрались за 10 минут до назначенного времени, за что получили
+        благодарность от водителя - чем раньше выедем, тем меньше будут
+        очереди в замке Пелеш. Первая часть дороги, до нефтепромыслов Плоешти
+        - не интересная равнина, потом начались горы. Ещё не сильно
+        проснувшийся, глядел в окно и думал: "как-то очень похоже на Карпаты";
+        потом понял - так это же Карпаты и есть, их румынская часть.</para>
+
+        <para>Несмотря на ранний выезд и нарушения скоростного режима на
+        трассе, когда добрались до замка, то увидели, что уже стоит большая
+        очередь. В описании экскурсии было сказано, что проход в оба замка
+        минуя общую очередь. Наша группа во главе с гидом-водителем подошла к
+        самому входу и остановилась, отделённая барьером от основной очереди.
+        Водитель начал разговаривать с персоналом на входе, постепенно
+        разговор становился всё более эмоциональным: "дальше следует
+        непереводимая игра слов с использованием местных идиоматических
+        выражений" (С) "Бриллиантовая рука". Периодически он оборачивался к
+        нам и говорил: "всё в порядке, ведутся переговоры". Спустя минут 5-7
+        охранник отодвинул барьер и впустил нас в замок.</para>
+
+        <figure xml:id="pic_rum_t_3">
+          <title>Замок буквально утопает в зелени</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_101748.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_4">
+          <title>Из окон замка открывается вид на ухоженные террасы и покрытые
+          лесами горы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_094956.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Пространство перед замком небольшое, а само строение весьма
+        высокое - 66 метров, поэтому обычному туристу подобрать хороший ракурс
+        для фотографии сложно. И замок производит обманчивое впечатление - он
+        кажется небольшим, когда его посещаешь; потом я прочитал, что в нём
+        168 комнат (для туристов открыты 35).</para>
+
+        <figure xml:id="pic_rum_t_5">
+          <title>Попытка всунуть башню замка Пелеш в объектив</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_095305_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_6">
+          <title>Попытка сфотографировать себя на фоне замка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_095026.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_7">
+          <title>Замок Пелеш</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_095309_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>При строительстве замка использовались наиболее современные
+        технологии, и он стал первым электрифицированным замком в мире
+        (включая электроотопление). </para>
+
+        <note>
+          <para>Музей располагает одной из лучших коллекций произведений
+          искусства восточной и центральной Европы, которая включает
+          скульптуру, живопись, мебель, оружие и доспехи, золотые и серебряные
+          изделия, изделия из слоновой кости, фарфор, ковры и гобелены.
+          </para>
+
+          <para>(C) Википедия</para>
+        </note>
+
+        <figure xml:id="pic_rum_t_8">
+          <title>Замок Пелеш. Богатое и строгое внутреннее убранство</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_092206.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_9">
+          <title>Замок Пелеш. Декор на окнах</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_093235_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_10">
+          <title>Замок Пелеш. Потолок смонтировали после того, как через его
+          проём опустили внутрь замка всю крупную мебель</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_092212.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_11">
+          <title>Замок Пелеш. Коллекция оружия и доспехов насчитывает более
+          4000 предметов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_092721.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_12">
+          <title>Замок Пелеш. Мне нравится такое оформление интерьера</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_093208.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_13">
+          <title>Замок Пелеш. Комнаты большие, потолки высокие. А снаружи
+          кажется маленьким</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_093626.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_14">
+          <title>Замок Пелеш. Тщательная проработка деталей</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_094124.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В замке украшены не только стены, но и потолок. А, учитывая, что
+        гости этого замка были не те люди, которые станут высоко запрокидывать
+        голову, чтобы рассмотреть потолок, на стене вверху под углом
+        закреплено зеркало, в котором потолок отражается.</para>
+
+        <figure xml:id="pic_rum_t_15">
+          <title>Замок Пелеш. Потолок зала</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_094133.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_16">
+          <title>Замок Пелеш. Зал для заседаний</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_094303.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_17">
+          <title>Замок Пелеш. Зал для неформального общения</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_094429.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>У короля это было любимое место. Королева жила здесь же. Их дочь
+        умерла в раннем возрасте от скарлатины. В то время, начало XX века,
+        скарлатины боялись, в основном из-за осложнений (Э. Багрицкий свою
+        поэму "Смерть пионерки" ("Нас водила молодость...") писал в 1932
+        году), и даже в королевской семье врачи ничего не смогли сделать.
+        Поэтому грустная королева в замке занималась традиционным делом
+        румынских женщин - вышивала.</para>
+
+        <figure xml:id="pic_rum_t_18">
+          <title>После выхода из замка - встреча с природой</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_095628_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Туристов в замке много, поэтому есть кафе, где можно перекусить
+        и попить кофе. На лесной дорожке одиноко стоит банкомат. Гид
+        предупредил, чтобы не пользовались - очень высокая комиссия. Есть
+        торговля "с земли", торговцев гоняют представители власти.</para>
+
+        <figure xml:id="pic_rum_t_19">
+          <title>Торговцы готовы убегать в любой момент - ничего из корзин не
+          выкладывается, схватила и побежала.</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/king/IMG_20230730_102537.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В общем - очень интересное место, красиво и снаружи, и внутри.
+        Понравилось. Разглядывая фотографии, есть чувство, что тогда
+        недооценил увиденное.</para>
+      </section>
+
+      <section>
+        <title>Город Брашов</title>
+
+        <para>Город Брашов (какое-то время назывался Кронштадт, ещё 10 лет
+        носил название Орашул-Сталин) - большой город с современными зданиями,
+        широкими дорогами, оживлённым движением. Ехали через него довольно
+        долго, водитель демонстрировал мастерство перестроения, чтобы встать
+        на одну машину ближе к светофору; наконец добрались до старого
+        города.</para>
+
+        <para>В старом городе парковаться негде. Подъехали к парковке, на ней
+        закрытый шлагбаум и горит на табло, что "0" свободных мест.
+        Гид-водитель начал сигналить со словами "я что, зря им даю чаевые
+        каждый приезд", и, о чудо, появился работник, открыл шлагбаум, нашлось
+        и место, но очень тесное, даже наш виртуоз встал на него с нескольких
+        попыток, предварительно высадив пассажиров, потому что дверь
+        блокировалась соседним фургоном.</para>
+
+        <para>Времени на осмотр города выдалось около полутора часов, гид
+        привёл нас к центральной площади и дал несколько советов:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>где можно пообедать, чтобы было вкусно и обслужили
+            быстро</para>
+          </listitem>
+
+          <listitem>
+            <para>бесплатный туалет в "Старбаксе" на центральной площади с
+            кодом, код такой-то</para>
+          </listitem>
+
+          <listitem>
+            <para>посмотрите Чёрную церковь </para>
+          </listitem>
+
+          <listitem>
+            <para>можете пройти до самой узкой улочки города (ширина чуть
+            больше метра)</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_rum_t_20">
+          <title>Брашов, центральная площадь</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/brashov/IMG_20230730_125251.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_21">
+          <title>С рестораном не обманули - вкусно и быстро</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/brashov/IMG_20230730_122013.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_22">
+          <title>Чтоб турист не забыл, где он находится</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/brashov/IMG_20230730_125153.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>После обеда я решил подняться на смотровую площадку,
+        обозначенную на карте Гугла, чтобы посмотреть на город с
+        высоты.</para>
+
+        <figure xml:id="pic_rum_t_23">
+          <title>Устал, пока взбирался тёплым августовским днём</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/brashov/IMG_20230730_130417.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_24">
+          <title>Чёрная церковь (1385) - самое большое готическое здание в
+          Румынии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/brashov/IMG_20230730_130230.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_25">
+          <title>С площадки особых видов нет - мешает растительность</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/brashov/IMG_20230730_131923_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Замок Дракулы - Бран</title>
+
+        <para>Замок Бран находится недалеко от города Брашов. При посещении
+        замка надо разделять (а может, и не надо) следующие понятия:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>собственно замок Бран</para>
+          </listitem>
+
+          <listitem>
+            <para>роман Б. Стокера "Дракула"</para>
+          </listitem>
+
+          <listitem>
+            <para>личность Влада III Цепеша, царя Валахии XV века, которого
+            считают прототипом Дракулы из одноимённого романа.</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Замок Бран - оборонительное сооружение необычной архитектуры на
+        вершине горы, неоднократно перестраивался, реально выдерживал осады.
+        Ныне находится в частной собственности (принадлежит Габсбургам),
+        открыт для публики как первый частный музей в стране. В музей
+        допускаются только посетители, гидов не пускают. Поэтому наша группа
+        должна была идти в замок без сопровождающего, и экскурсионный материал
+        водитель нам изложил во время поездки. Прикинуться обычным посетителем
+        он уже не мог - сотрудники замка его знали в лицо. Он рассказывал, что
+        пытался их убедить, будто бы он фанатичный поклонник личности графа
+        Дракулы, а никакой не экскурсовод, но на частных владельцев музея это
+        не возымело действия и в посещении ему было отказано.</para>
+
+        <para>Роман Б. Стокера "Дракула" никто из экскурсантов в нашей группе,
+        включая меня, не читал.</para>
+
+        <para>Влад III Цепеш - дитя своего жестокого времени, причём дитя
+        царского рода. "Цепеш" - "колосажатель"; говорят, эта забава ему
+        нравилась с детства, а позднее он процесс усовершенствовал, используя
+        более тонкий кол, чтобы жертвы умирали не сразу (в его времена этот
+        вид казни был очень распространён в Турции). Несколько раз становился
+        правителем Валахии, его свергали, на него покушались, его сажали то на
+        престол, то в темницу. Воевал со всеми - с городом Брашов, с венграми,
+        с турками... Просидел в венгерской тюрьме 12 лет (<xref
+        linkend="sec_hungary_atom"/>). В замке Бран никогда не жил.</para>
+
+        <para>Припарковались где-то в окрестностях, среди кабаков, окружающих
+        популярное туристическое место, и пошли в замок. По пути надо было
+        перейти оживлённую трассу. Гид сказал: "а сейчас я вам покажу, как
+        переходят дорогу по-румынски" и смело пошёл перед машиной на проезжую
+        часть; водителю ничего не оставалось делать, как затормозить, и мы
+        всей толпой пересекли шоссе. </para>
+
+        <para>Территория перед замком ухоженная и красивая - как-никак, но
+        когда-то он был королевской резиденцией.</para>
+
+        <figure xml:id="pic_rum_t_26">
+          <title>Парк перед замком</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_151258_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_27">
+          <title>Сам средневековой замок, как и положено, на горе</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_150802.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_28">
+          <title>Хорошо видна кладка разных эпох</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_150817_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>При покупке тура обещали, что в замок Бран проход также без
+        очереди. Гид пояснил, как это делается:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>билет покупается в кассах на общих основаниях. Касс много,
+            очереди в них нет. Кроме основного билета, можно купить билет в
+            музей с орудиями средневековых пыток (гид рекомендовал, я купил,
+            но в лабиринтах замка не нашёл в него вход) и в ещё какие-то места
+            (гид не рекомендовал)</para>
+          </listitem>
+
+          <listitem>
+            <para>после этого, если очередь в замок не большая, то спокойно её
+            стоим и ждём своего часа</para>
+          </listitem>
+
+          <listitem>
+            <para>если же очередь большая, то участники группы по-одному, с
+            небольшими временными интервалами, идут мимо очереди и голосят
+            "пропустите пожалуйста, я отстал от своей группы"</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_rum_t_29">
+          <title>Очередь была не большая, поэтому мимо неё не лезли</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_150026.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_30">
+          <title>Внутри замка - лабиринты переходов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_145157.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Людей много - личность Дракулы в народе почитаема.</para>
+
+        <figure xml:id="pic_rum_t_31">
+          <title>По легендам, на дне колодца - ход в тайные подземелья</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_144959.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_33">
+          <title>Вид из окон - прекрасный</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_144144_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_34">
+          <title>Внутри - различные музейные экспонаты</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_144905.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_35">
+          <title>Пожизненный эцих с гвоздями (С) "Кин-дза-дза"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_145136.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_36">
+          <title>Средства ПВО (противо-вампирской обороны)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_144505.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_37">
+          <title>Голограммы вампирш кружатся в танце</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_144239.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_t_38">
+          <title>Фото с хозяином</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/dracula/IMG_20230730_144314.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Замок очень оригинальный и необычный, но по красоте - сильно
+        проигрывает замку Пелеш. Лабиринты, узкие лестницы, маленькие комнаты,
+        низкие потолки. Грубое, жестокое средневековье, каким оно и
+        было.</para>
+      </section>
+    </section>
+  </chapter>
+
+  <chapter>
     <title>США</title>
 
     <section>
@@ -19214,9 +21949,9 @@
         жарко.</para>
 
         <para>По пятницам устраивают фейерверки, начинается он с наступлением
-        темноты. Город находится близко к экватору (21 градус северной
-        широты), поэтому сумерки короткие, и долгота дня не сильно изменяется
-        в течение года. В августе заход солнца около 19:00. Смотреть фейерверк
+        темноты. Город находится близко к экватору (21° северной широты),
+        поэтому сумерки короткие, и долгота дня не сильно изменяется в течение
+        года. В августе заход солнца около 19:00. Смотреть фейерверк
         рекомендуют с Маджик Айленда, но кое-что видно даже с пирса Royal
         Hawaiian. Есть туры на лодках - смотреть с моря. Фейерверк не
         впечатлил, "у нас на районе" ((С) "Потап и Настя") бывало
@@ -23785,7 +26520,7 @@
         </figure>
 
         <figure xml:id="pic_usa_seattle_zoo_11">
-          <title>Пингвины под летним солнцем 47 градуса широты</title>
+          <title>Пингвины под летним солнцем 47° широты</title>
 
           <mediaobject>
             <imageobject>
