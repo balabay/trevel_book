@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<book version="5.1" xml:lang="ru" xmlns="http://docbook.org/ns/docbook"
-      xmlns:xlink="http://www.w3.org/1999/xlink"
-      xmlns:xila="http://www.w3.org/2001/XInclude/local-attributes"
-      xmlns:xi="http://www.w3.org/2001/XInclude"
-      xmlns:trans="http://docbook.org/ns/transclusion"
-      xmlns:svg="http://www.w3.org/2000/svg"
-      xmlns:m="http://www.w3.org/1998/Math/MathML"
-      xmlns:html="http://www.w3.org/1999/xhtml"
-      xmlns:db="http://docbook.org/ns/docbook">
+<book version="5.1" xml:lang="ru" xmlns="http://docbook.org/ns/docbook">
   <info>
     <title xml:lang="ru">Путешествия</title>
 
@@ -1255,8 +1247,8 @@
       <para>Здесь нужно обратить внимание на простую коробку здания слева от
       собора, которая вернёт к событиям Второй мировой войны.</para>
 
-      <para xlink:title="Штурм Будапешта"
-      xml:id="para-hungary-budapest-war">Советские войска начали штурм
+      <para xlink:title="Штурм Будапешта" xml:id="para-hungary-budapest-war"
+      xmlns:xlink="http://www.w3.org/1999/xlink">Советские войска начали штурм
       Будапешта на Рождество (католическое) 1944 года. К этому моменту уже
       было известно, что Будапешт после победы над державами Оси перейдёт в
       зону контроля СССР, и было принято решение вести штурм в щадящем режиме,
@@ -4968,7 +4960,8 @@
           </mediaobject>
         </figure>
 
-        <figure xlink:title="Шпиль церкви Спасителя" xml:id="pic_cph_1st_42">
+        <figure xlink:title="Шпиль церкви Спасителя" xml:id="pic_cph_1st_42"
+                xmlns:xlink="http://www.w3.org/1999/xlink">
           <title>Шпиль церкви Спасителя, сразу после моста. Экскурсовод
           предупреждает, чтобы готовили камеры</title>
 
@@ -6759,7 +6752,8 @@
             </mediaobject>
           </figure>
 
-          <figure xlink:title="Эресуннская линия" xml:id="pic_cph_15_11">
+          <figure xlink:title="Эресуннская линия" xml:id="pic_cph_15_11"
+                  xmlns:xlink="http://www.w3.org/1999/xlink">
             <title>Дорога в Швецию - туннель, переходящий в мост</title>
 
             <mediaobject>
@@ -10089,6 +10083,1928 @@
             </imageobject>
           </mediaobject>
         </figure>
+      </section>
+    </section>
+  </chapter>
+
+  <chapter>
+    <title>Испания</title>
+
+    <section>
+      <title>О стране</title>
+
+      <table>
+        <title>Испания. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Мадрид (3 500 000 жителей, 2025 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>48 600 000 (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>505 990 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Евро, EUR</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$55 000, 36-й в мире (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Конституционная монархия</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Мадрид</entry>
+
+              <entry>21-24.04.2026</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <section>
+      <title>Мадрид</title>
+
+      <section>
+        <title>Маршрут</title>
+
+        <para>Прилетал в аэропорт поздно ночью 21.04.2026, поэтому взял такси
+        до отеля. Отель располагался в районе Лас-Таблас, по ночному городу
+        поездка заняла 15 минут и 30 EUR. Есть метро из аэропорта, но в район
+        Лас-Таблас нужно много пересадок, да и потом идти далековато по ночи,
+        поэтому такси считаю оптимальным выбором.</para>
+
+        <para>Обратно в аэропорт ехал автобусом от остановки возле мэрии на
+        площади Сибелес, на картах Гугла подписана как Autobús express
+        aeropuerto Cibeles. Проезд стоит 5 EUR, занимает около получаса плюс
+        ожидание автобуса. Расписание на остановке и время прибытия в картах
+        Гугл действительности не соответствует. Людей может быть довольно
+        много, приходится стоять в очереди, один автобус я пропустил (потому
+        что поленился стоять в очереди на солнце и спрятался в тень портика
+        мэрии).</para>
+
+        <figure xml:id="pic_spain_madrid_1">
+          <title>Главпочтамт (в народе - "Собор почтовой богоматери"), ныне -
+          мэрия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/005_spain_madrid_post.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_2">
+          <title>Отъезд в аэропорт от здания мэрии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/010_spain_madrid_bus_to_airport.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Передвигался по городу на метро и на такси. Линий много, они
+        пронумерованы (и покрашены в разные цвета на указателях), выходы на
+        поверхность обычно на зелёных табличках. В метро, как и в Португалии,
+        движение левостороннее - понимание этого помогает ориентироваться, но
+        указатели с перечнями станций висят перед входом на платформу. Билеты
+        покупать в автоматах на станциях. Билет - это пластиковая карточка. Я
+        первый раз купил себе карточку на одну поездку, потом думал пополнить,
+        но не разобрался, как это делать в автомате, поэтому купил вторую
+        карточку уже на 10 поездок, и этого хватило. Если ехать в аэропорт на
+        метро, то при выходе придётся дополнительно доплатить 3 EUR.</para>
+
+        <para>Такси в дневное время - медленно из-за пробок; можно ловить
+        машины прямо на улице; Uber будет ощутимо подешевле. В вечернее время
+        улицы становятся пустыми, и получается такси гораздо быстрее, чем
+        метро. Есть большие участки подземных магистралей, едешь километры по
+        тоннелю, но на такси, а не поездом.</para>
+
+        <figure xml:id="pic_spain_madrid_3">
+          <title>Билетные автоматы в метро</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/020_spain_madrid_metro.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Есть в метро загадочная станция Tres Olivos (кажется, я даже
+        знаю, как это перевести с испанского), на ней из поезда все выходят,
+        проходят через турникет (за этот проход оплата не берётся) и
+        пересаживаются в другой поезд, который едет дальше. Возможно, это
+        временное решение, связанное с ремонтными работами.</para>
+
+        <para>По городу было две больших прогулки:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>центр Мадрида</para>
+          </listitem>
+
+          <listitem>
+            <para>улица Алькала</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Также побывал на рынке и на площади Кастилии.</para>
+      </section>
+
+      <section>
+        <title>Отель и окрестности</title>
+
+        <para>В гостинице выглянул в окно и увидел подсвеченный небоскрёб,
+        сразу вспомнился барселонский Агбар ("великий").</para>
+
+        <figure xml:id="pic_spain_madrid_4">
+          <title>Местный Агбар (барселонский - внизу)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/030_spain_madrid_akbar.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Наутро пошёл завтракать, и удивился, сколько много мужиков в
+        костюмах и белых рубашках. Оказалось, это взаимосвязано с Агбаром.
+        Несколько лет назад второй по величине банк Испании BBVA продал все
+        свои офисы в центре города, а на вырученные деньги построил новый
+        офисный центр как раз возле отеля, в котором я остановился (или это
+        отель построили возле банка, я не знаю причинно-следственных связей).
+        Первый по величине банк Испании, Сантандер, сделал то же самое, но
+        офисный комплекс вынес за пределы города.</para>
+
+        <figure xml:id="pic_spain_madrid_5">
+          <title>Агбар днём</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/040_spain_madrid_akbar_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Мадрид расположен на высоте около 500-600 метров над уровнем
+        моря, на горном плато; местность в городе холмистая, солнце светит
+        южное. Парковка перед офисным центром банка BBVA заполнена
+        мотоциклами, а не, как в Копенгагене, велосипедами. Комментарий
+        датского коллеги: "Здесь живут более умные люди".</para>
+
+        <figure xml:id="pic_spain_madrid_6">
+          <title>Банкиры приезжают на работу на мотоциклах</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/050_spain_madrid_akbar_parking.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В отельном номере почувствовал себя довольно диким человеком -
+        зашёл и увидел:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>туалет без двери</para>
+          </listitem>
+
+          <listitem>
+            <para>ни чайника, ни кофеварки</para>
+          </listitem>
+
+          <listitem>
+            <para>никаких бутылочек с водой</para>
+          </listitem>
+
+          <listitem>
+            <para>нет шкафа</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_spain_madrid_7">
+          <title>Открытое пространство в номере отеля</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/060_spain_madrid_hotel_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Потом оказалось, что это просто я несовременен:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>дверь одна общая на шкаф и на ванную комнату</para>
+          </listitem>
+
+          <listitem>
+            <para>воду можно пить из-под крана (бумажные стаканчики
+            предоставлены)</para>
+          </listitem>
+
+          <listitem>
+            <para>но чайника всё равно нет (в остальном отель хороший,
+            завтраки вкусные и персонал внимательный, весёлый и
+            приветливый)</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_spain_madrid_8">
+          <title>Общая дверь на ванну и шкаф</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/070_spain_madrid_hotel_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Население Мадрида с пригородами, куда можно доехать на метро,
+        около 6 миллионов. Небоскрёбов в городе совсем не много, средняя
+        высота зданий около 5-6 этажей. Много новых районов с широкими улицами
+        и современными домами.</para>
+
+        <figure xml:id="pic_spain_madrid_9">
+          <title>Жилые дома в районе Лас Таблас, по дороге от отеля к
+          метро</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/080_spain_madrid_road_to_metro.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section xml:id="sec_spain_madrid_kastilia">
+        <title>Площадь Кастилии</title>
+
+        <para>Я жил в районе, расположенном на севере, поэтому первая
+        достопримечательность на пути - площадь Кастилии.</para>
+
+        <para>Кастилия (от слова "castillo" - "замок") - возникшее в IX веке
+        политическое образование в приграничном с мусульманскими государствами
+        регионе, позже стала частью королевства Испания.</para>
+
+        <para>Не очень туристическое место, хаб для пересадки с автобусов на
+        метро. На площади несколько знаковых монументов:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>политику Хосе Кальво Сотело, убитому за 3 дня до начала
+            гражданской войны. Скульптура изображает Сотело, разрывающего цепь
+            на колене</para>
+          </listitem>
+
+          <listitem>
+            <para>колонна Калатрава. Должна двигаться, и по ней должна как-бы
+            идти вертикальная волна, но не двигается</para>
+          </listitem>
+
+          <listitem>
+            <para>наклонные небоскрёбы</para>
+          </listitem>
+
+          <listitem>
+            <para>памятник Мадридводоканалу - гигантская задвижка. Отлично
+            справляется компания водоснабжения с работой, вода в кранах -
+            питьевая</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_spain_madrid_10">
+          <title>Хосе Кальво Сотело, колонна Калатрава и наклонные небоскрёбы
+          на полщади Кастилии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/100_spain_madrid_castilia.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_11">
+          <title>Городской проспект Кастеллана от площади Кастилии на
+          юг</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/110_spain_madrid_castellana.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_12">
+          <title>Задвижка от Мадридводоканал</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/120_spain_madrid_valve.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Центр</title>
+
+        <para>Прогулку по центру начал с площади Испании, на ней - памятник
+        самому знаменитому испанскому писателю Сервантесу. За памятником -
+        отель в здании, которое долгое время считалось самым высоким в
+        Мадриде; сейчас там есть платная смотровая площадка, но не нашёл
+        времени посетить.</para>
+
+        <figure xml:id="pic_spain_madrid_13">
+          <title>Маршрут прогулки</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/Screenshot_20260423_184220_Geo%20Tracker.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_14">
+          <title>В скульптурной группе Дон Кихот верхом на Росинанте, Санчо
+          Панса на осле Панурге, а с противоположной стороны - дама сердца
+          Дульсинея</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/130_spain_madrid_servantes.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Дальше на площади Испании - фонтан "Источник воды" и роскошный
+        жилой дом начала XX века - Галлардо (заказчики - сёстры Gallardo,
+        буква "G" на доме), исполненный в стиле Art Nouveau, редком для
+        Мадрида.</para>
+
+        <figure xml:id="pic_spain_madrid_15">
+          <title>"Источник воды" и Casa Gallardo</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/140_spain_madrid_servantes_to_debot.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Поднявшись на небольшой холм, оказываешься возле египетского
+        храма Дебод. Это настоящий храм, перенесённый в Мадрид из
+        Египта.</para>
+
+        <para><note>
+            <para>Храм Дебод (исп. Templo de Debod) — самый верхний по течению
+            Нила и самый близкий к высотной асуанской плотине древнеегипетский
+            храм, перенесённый в Западный парк (исп.) Мадрида после того, как
+            он был подарен Испании властями Египта в 1968 году в благодарность
+            за помощь, оказанную при спасении храмов Абу-Симбел от затопления
+            при строительстве водохранилища Насер для Асуанской плотины. Храм
+            был построен в IV веке до н. э. и посвящён богине Исиде. При
+            строительстве второй асуанской плотины храм попадал в полосу
+            затопления.</para>
+
+            <para>(C) Википедия</para>
+          </note>Очень популярное место для фотографирования на фоне закатов,
+        храм красиво отражается в воде. Ни заката, ни отражения увидеть не
+        удалось.</para>
+
+        <figure xml:id="pic_spain_madrid_16">
+          <title>Храм Дебод</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/150_spain_madrid_debot.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Храм на холме, под холмом - лесопарк, ещё всё зелёненькое в
+        середине апреля; под летним солнцем цвета меняются.</para>
+
+        <figure xml:id="pic_spain_madrid_17">
+          <title>Мадридский лесопарк, вид от храма Дебод</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/160_spain_madrid_park.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>С другой стороны храмового холма открывается вид на королевский
+        дворец и собор Альмудена.</para>
+
+        <figure xml:id="pic_spain_madrid_18">
+          <title>Королевский дворец и собор Альмудена, вид от храма
+          Дебод</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/170_spain_madrid_from_debod_to_king_palace.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Путь к королевскому дворцу - мимо фонтана "Источник воды",
+        здания Сената (верхняя палата двухпалатного парламента Испании, можно
+        посетить с экскурсией) и садов Сабатини.</para>
+
+        <figure xml:id="pic_spain_madrid_19">
+          <title>Дворец Сената</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/180_spain_madrid_senato.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>На месте нынешних садов Сабатини раньше, в XVIII веке, были
+        королевские конюшни, построенные архитектором Ф. Сабатини; так что
+        Рафаэль Сабатини и капитан Блад здесь ни при чём.</para>
+
+        <figure xml:id="pic_spain_madrid_20">
+          <title>Сады Сабатини</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/190_spain_madrid_sabatini.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_21">
+          <title>Лошадей в Испании ценили короли, и ценят сейчас - наряд
+          конной полиции</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/200_spain_madrid_horse.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_22">
+          <title>Огромная площадь перед королевским дворцом</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/210_spain_madrid_plasa.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Дворец считается самым большим в Европе. Король здесь не живёт,
+        но дворец используется для дипломатических приёмов. Открыт для
+        туристов, но бронировать билеты надо заранее, и, даже имея билеты,
+        придётся стоять в очереди на вход.</para>
+
+        <para>Площадь между дворцом и собором Альмудена перегорожена забором,
+        а собор настолько большой, что от забора в объектив влазит плохо - вид
+        от храма Дебод получается лучше. Рядом с собором в полу-подземелье -
+        современный музей, галлерея королевских коллекций. Как и в большинство
+        мега-популярных музеев Мадрида - требуется раннее бронирование
+        билетов.</para>
+
+        <figure xml:id="pic_spain_madrid_23">
+          <title>Возле дворца - зелень парка и круглая башня ресторана</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/220_spain_madrid_palace_park.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_24">
+          <title>В садах между дворцом и оперой - аллея прошлых правителей
+          Испании</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/230_spain_madrid_old_kings.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_25">
+          <title>Оперный театр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/240_spain_madrid_opera.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В испанском театральном искусстве была очень популярна
+        разговорная драма, а опера развивалась медленно и своеобразно, в
+        результате получилась сарсуэла - сочетание певучих и разговорных
+        диалогов.</para>
+
+        <para>На площади перед оперой - статуя короля Филиппа IV, созданная в
+        1640 году. Это первая статуя, где конь опирается только на две задние
+        ноги, и рассчитать баланс помогал сам Галилео Галилей; в результате
+        даже не понадобилось змеи, "на которую конь опирается твёрдо" (С) А.
+        Розенбаум.</para>
+
+        <figure xml:id="pic_spain_madrid_26">
+          <title>Вздыбленный конь под Филиппом IV</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/250_spain_madrid_philipp4.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Пройдя мимо здания оперы, пешеходной улицей Ареналь вышел на
+        площадь Солнца (Sol). Это небольшая, но очень знаменитая площадь
+        Мадрида:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>здесь традиционно встречают новый год, съедая 12 виноградин
+            под ритм ударов колокола в полночь</para>
+          </listitem>
+
+          <listitem>
+            <para>это центр центра столицы Испании, "нулевой километр" -
+            отправная точка шести радиальных автомагистралей Испании,
+            начинающихся в Мадриде</para>
+          </listitem>
+
+          <listitem>
+            <para>как и на гербе Мадрида, здесь медведь опирается передними
+            лапами на земляничное дерево. А туристы стоят к нему в очереди на
+            фотографирование</para>
+          </listitem>
+
+          <listitem>
+            <para>под площадью большой железнодорожный вокзал и несколько
+            станций метро</para>
+          </listitem>
+
+          <listitem>
+            <para>от площади отходят улочки с красивыми домами XVIII - XX века
+            в разных стилях</para>
+          </listitem>
+        </itemizedlist>
+
+        <figure xml:id="pic_spain_madrid_27">
+          <title>Резьба по камню на постаменте статуи Карлоса III</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/260_spain_madrid_sol.png"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_28">
+          <title>Марибланка на дельфинах</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/270_spain_madrid_sol_mariblanca.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_29">
+          <title>Нулевой километр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/280_spain_madrid_0.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_30">
+          <title>Герб Мадрида 3D - медведь трясёт земляничное дерево</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/290_spain_madrid_bear.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_31">
+          <title>Улочки вокруг площади Солнца</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/300_spain_madrid_sol_streets.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_32">
+          <title>Ну зачем они перекладывают эту брусчатку? Их другие мэры
+          покусали, и это заразно?</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/310_spain_madrid_sol_repair.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>От площади Солнца по улице Каррера де Сан Херонимо вышел на
+        маленькую площадь Canalejas (наверное, оно читается иначе, но
+        вспомнился Боярский и д'Артаньян). По периметру площади (я бы сказал
+        площадочки) - здания одно краше другого. Galeria Canalejas -
+        пятизвёздочный отель; лет пятнадцать назад мои коллеги в нём
+        останавливались, когда приезжали в командировку, и это было доступно
+        (для командировочного), сейчас всё забронировано заранее несмотря на
+        заоблачные цены.</para>
+
+        <figure xml:id="pic_spain_madrid_33">
+          <title>Над входом в отель, рядом с именами известных брендов, стоят
+          две аллегорические статуи: Расчёт и Экономия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/320_spain_madrid_%20canalejas_1.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_34">
+          <title>Здание Менесеса на площади Canalejas</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/340_spain_madrid_%20canalejas_3.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_35">
+          <title>Ещё один дом-корабль (треугольный) на площади
+          Canalejas</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/330_spain_madrid_%20canalejas_2.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Дальше - мимо здания нижней палаты парламента (одновременно
+        проходят несколько протестных митингов, очень громко от ораторов, но
+        жиденько по участникам) к фонтану Нептуна, вдоль корпусов музея Прадо,
+        королевской академии испанского языка (изучают говор испаноязычного
+        мира и определяют официальные языковые нормы, диалектов очень много) -
+        в сад Партерре.</para>
+
+        <figure xml:id="pic_spain_madrid_36">
+          <title>Парламент</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/350_spain_madrid_%20parlament.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_37">
+          <title>Нептун</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/360_spain_madrid_neptune.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_38">
+          <title>Вид из сада Партерре на входные ворота и один из корпусов
+          музея Прадо</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/370_spain_madrid_park_entrance.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_39">
+          <title>Cад Партерре</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/380_spain_madrid_park.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_spain_madrid_40">
+          <title>Аллеи сада Партерре. Весной хорошо, летним днём - не
+          очень</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/390_spain_madrid_parterre.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В этом саду есть старый пруд, сейчас по нему катаются на
+        лодочках, а раньше проводились потешные морские баталии по примеру
+        гладиаторских игр - навмахии.</para>
+
+        <figure xml:id="pic_spain_madrid_41">
+          <title>Пруд для навмахии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="spain/madrid/400_spain_madrid_navmahija.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Потом вышел к воротам Алькала и пошёл к центру, но об улице
+        Алькала - отдельный рассказ.</para>
+      </section>
+
+      <section>
+        <title>Улица Алькала</title>
+
+        <section>
+          <title>Маршрут</title>
+
+          <para>На Трипстере заказал тур "Четыре Мадрида и одна улица". Одной
+          улицей оказалась Алькала - она тянется от центральной площади Солнца
+          (Пуэрта дель Соль) до аэропорта, и пересекает несколько совершенно
+          разный районов - и по облику, и по атмосфере.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_1">
+            <title>Маршрут прогулки по улице Алькала</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/010_spain_madrid_alkala_map.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Встретились с гидом на Пуэрта дель Соль, нырнули в метро
+          Севилья и через несколько остановок оказались в колоритном рабочем
+          квартале Кинтана. От него пешком пошли обратно к центру, наблюдая,
+          как рабочие дома сменяются домами среднего класса, потом зажиточными
+          и, наконец, помпезным имперским величием.</para>
+        </section>
+
+        <section>
+          <title>Мадрид рабочий</title>
+
+          <para>Вышли из метро возле арены для корриды Лас-Вентас, и пошли
+          через окружную дорогу в квартал Кинтана.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_2">
+            <title>К арене Лас-Вентас мы ещё вернёмся</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/020_spain_madrid_alkala_las_ventas.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Окружная Мадрида вначале имела 6 полос, но была расширена,
+          нынче около 9. С моста можно видеть телевышку, построенную по
+          немецкому проекту к чемпионату мира по футболу.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_3">
+            <title>Окружная Мадрида. Слева - дома рабочего района
+            Кинтана</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/030_spain_madrid_alkala_road_tv_tower.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>В рабочем районе есть продуктовый рынок. Здесь торгуют рыбой и
+          морепродуктами, мясом, сырами, фруктами. Чисто, без неприятных
+          запахов, даже возле рыбных прилавков. Людей в середине рабочего дня
+          немного. Весь товар имеет свежий вид. На этот рабочий рынок не
+          гнущаются заходить с соседних более зажиточных районов. Рыбу везут
+          из Атлантики, из Средиземноморья, примерно 20% выращивается в
+          прибрежной зоне в огромных садках - магистрали, как авто, так и
+          железнодорожные, в Испании хорошие, скоростные и их много.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_4">
+            <title>Ну как же без барабульки! Аж Крым вспомнился</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/040_spain_madrid_alkala_market_fish.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_5">
+            <title>Морепродукты. Удобно, что цены в евро, а вес в килограммах,
+            а не как в США</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/050_spain_madrid_alkala_market_sea.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Мясо - свинина, говядина, баранина. В праздники пользуется
+          популярностью молочный поросёнок и молочный ягнёнок, но это
+          ресторанная еда, дома их не готовят.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_6">
+            <title>Мясные прилавки</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/060_spain_madrid_alkala_market_meat.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Испанцы производят очень много сыра самых разнообразных
+          сортов, и потребляют его тоже много. Конечно же, присутствуют и
+          французский бри, и итальянский пармезан, но своего - тоже
+          преогромное количество.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_7">
+            <title>Сырный рай</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/070_spain_madrid_alkala_market_cheese.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Овощи и фрукты тоже продаются, выглядят очень красиво, но
+          местные часто покупают в марокканских лавках, а не на рынке -
+          дешевле при сравнимом качестве. Марокко очень рядом (кратчайшее
+          расстояние через Гибралтарский пролив - 14.2 км), приплывают
+          легально и нелегально, кому повезёт больше - имеют лавки; кому
+          меньше - торгуют побрякушками на площадях, раскладывая их на
+          простынь, чтобы схватить и побежать при облаве. Говорят, что
+          штрафует полиция покупающих, а не продающих - не проверял.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_8">
+            <title>Овощи-фрукты на рынке</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/080_spain_madrid_alkala_market_fruts.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_9">
+            <title>В нескольких шагах от рынка - марокканская лавка с
+            овощами</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/090_spain_madrid_alkala_marokko_fruts.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_9_1">
+            <title>Артишок - для меня необычный продукт, а тут - просто в
+            овощной лавке</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/100_spain_madrid_alkala_marokko_artishok.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>А сразу за лавкой - дома, построенные примерно в то же время
+          (1950-1960), что и наши хрущёвки, и с той же целью - людей
+          вытаскивали из подвалов и трущоб. Но подходы несколько отличались.
+          Во-первых, в Мадриде теплее, в городе нет центрального отопления.
+          Во-вторых, испанская семья побольше русской - минимальные квартиры в
+          местных "хрущёвках" были около 60 м² и имели 4 комнаты. В этот район
+          переселялись люди из тех мест, где сейчас стоят первые небоскрёбы
+          Мадрида (<xref linkend="sec_spain_madrid_kastilia"/>) - там были
+          самострои барачного типа, на которые правительство закрывало глаза;
+          а когда появились возможности (испанское экономическое чудо конца
+          пятидесятых и начала шестидесятых годов, когда сняли санкции и
+          потекли инвестиции; пусть будет диктатор, лишь бы не коммунисты) -
+          стали и переселять людей. Дома выше 10 этажей, стоят рядом друг с
+          другом, имеют много подъездов - плотность населения очень высокая.
+          Испания по-прежнему остаётся страной малого бизнеса, жившие здесь
+          люди открывали на первых этажах кафе, лавки, мастерские.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_10">
+            <title>Человейник</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/110_spain_madrid_alkala_hrusch_1.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Чтобы показать тяжёлую участь рабочего класса, режиссер Педро
+          Альмодовар в 1984 году снял фильм "За что мне это?" (исп. ¿Qué he
+          hecho yo para merecer esto!!), действие происходит как-раз в этом
+          районе города - среди "домов-ульев".</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_11">
+            <title>Кадр из фильма "За что мне это?"</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/VID-20260424-WA0002-24fps-f000529.png"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_12">
+            <title>На заднем плане - самый длинный дом в Мадриде</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/120_spain_madrid_alkala_hrusch_long.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_13">
+            <title>А несущие конструкции самого длинного дома в Мадриде - уже
+            железобетонные опоры, по-современному</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/130_spain_madrid_alkala_hrusch_beton.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+        </section>
+
+        <section>
+          <title>Мадрид среднего класса</title>
+
+          <para>А стоит перейти окружную дорогу - и оказываешься в другом
+          мире. В 1920-1930 годах почтальоны получили от города участок земли,
+          к которому была подведена городская инфраструктура (за счёт
+          муниципального бюджета), и им было обещано освобождение от рентной
+          платы на 10 лет. И они построили кооперативные дома - сейчас здесь
+          перестраивать ничего нельзя, этот квартал почтальонов - памятник
+          архитектуры местного значения.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_14">
+            <title>Тихая улочка кооператива почтальонов</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/140_spain_madrid_alkala_post.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_15">
+            <title>"Mi chabola" - "моя лачуга" в переводе с испанского</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/150_spain_madrid_alkala_mi_chabola.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_16">
+            <title>В середине XX века даже в домах среднего класса лифты не
+            строили. Теперь пристраивают</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/160_spain_madrid_alkala_lift.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_17">
+            <title>Вернулись к арене для боя быков - сооружение в
+            неомавританском стиле</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/170_spain_madrid_alkala_las_ventas_2.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Я думал, что коррида в Испании запрещена. Оказалось, что это
+          совсем не так. Она запрещена на Тенерифе, на Балеарских островах и в
+          Каталонии. Причём в Каталонии она запрещена не потому, что негуманно
+          - у каталонцев есть "старинный красивый обычай" ((С) "Кавказская
+          пленница"), когда быку привязывают к рогам горящие факелы, гонят по
+          улицам на пирс и заставляют прыгнуть в воду; у каталонцев она
+          запрещена, потому что это испанская традиция.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_18">
+            <title>Памятник выжившему старому тореадору ("бойтесь старых
+            мужчин в профессии, где обычно умирают молодыми")</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/180_spain_madrid_alkala_old_toreador.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_19">
+            <title>Памятник погибшему молодому тореадору</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/190_spain_madrid_alkala_yang_toreador.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>После гибели изображённого на памятнике молодого тореадора на
+          корриде стали обязательны врачи и реанимационная машина. Но
+          тореадоры - люди опасной профессии, и они очень суеверны, поэтому
+          такое новшество, несмотря на благие намерения, не нашло их
+          поддержки: считается, что если реаниматоры приехали, значит
+          обязательно что-то случится. Что тореадоры с восторгом приняли в
+          середине XX века - это антибиотики; многие из них умирали от
+          полученного при ранениях заражения крови. В подтверждение сказанного
+          на площади перед ареной установлен памятник, где тореадор посвящает
+          убитого быка Александру Флемингу, который впервые выделил пенициллин
+          из плесневых грибов. По поводу антибиотиков - гид рекомендовал к
+          прочтению роман "Открытая книга" Каверина.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_20">
+            <title>Памятник Флемингу закрыт в связи с проведением
+            реставрационных работ</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/200_spain_madrid_alkala_flemming.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Немного за ареной в направлении центра - район зажиточного
+          среднего класса, "маленькая Англия" начала XX века, Madrid Moderno,
+          который в то время представлял собой попытку превратить Вентас (так
+          называется район, где построена арена) в самый современный и
+          европейский район столицы.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_21">
+            <title>Дом с шарами на входе в улочку Кастелар</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/202_spain_madrid_alkala_tower_balls.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Когда-то вся улица Кастелар была застроена двухэтажными
+          домиками с деревянными остеклёнными балкончиками. Но потом стоимость
+          земли в этом районе начала расти, и маленькие дома сносились, а на
+          их месте возводили более высокие. Некоторые дома сейчас - офисы,
+          некоторые - до сих пор жилые.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_22">
+            <title>Улица Кастелар</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/204_spain_madrid_alkala_old_city.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_23">
+            <title>Всё оригинальное, начало XX века - балкон, подпорки и
+            плитка</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/206_spain_madrid_alkala_old_original.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Зашёл я в супермаркет в зажиточном буржуазном районе - обычный
+          сетевой "Mercadona". Выбор богатый.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_24">
+            <title>Шафран под прозрачной крышечкой, тонкими ниточками</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/210_spain_madrid_alkala_super_shafran.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_25">
+            <title>На сырах рисуют, чьё молоко использовано, и отмечают
+            интенсивность вкуса - испанский знать не обязательно</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/220_spain_madrid_alkala_super_sheese.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_26">
+            <title>Хамон</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/230_spain_madrid_alkala_super_hamon.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Хамон висит в виде ног, а на прилавке перед ногами - уже
+          запаянная нарезка. На упаковках написано, например, что хамон из
+          чёрной свиньи, которую перед забоем кормили фисташками, чтобы
+          придать мясу вкусовой оттенок. Или желудями - в Испании выращивают
+          специально рощи каменного дуба, плоды которого - многочисленные
+          крупные и сладкие жёлуди. Желуди каменного дуба содержат большое
+          количество углеводов и растительных масел, которые влияют на вкус
+          мяса свиней и качество хамона. На соседнем прилавке - серийные
+          хамоны с надписью Serrano, т.е. из обычной розовой свиньи.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_27">
+            <title>Кооперативный дом, построенный в 1920-е годы для военных.
+            Красивое обрамление входа, пересаженная старая олива</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/240_spain_madrid_alkala_military_house.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Старые оливы - гордость Испании, был период, когда ими
+          украшали придворовые територии. Олива - дерево без возраста, старое
+          отмирает - новое отрастает. Но происходит это очень медленно.
+          Испания производит огромное количество оливок, часть из них покупает
+          Италия и продаёт дороже - испанцы это знают, но признают, что
+          итальянцы с их брендами - более искусные маркетологи.</para>
+
+          <para>Рядом - парк имени Эвы Перон (1919 - 1952), жены президента
+          Аргентины Перона; весьма интересная первая леди страны.</para>
+        </section>
+
+        <section>
+          <title>Мадрид буржуазно-демократический</title>
+
+          <para>Прошли мимо парка и вышли на шумную многолюдную площадь с
+          уличными кафе - Мануэль Бесерра, в народе - Римская (так она
+          называлась до недавнего переименования). От неё начинается
+          престижный центральный район Мадрида - Саламанки.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_28">
+            <title>Римская площадь им. Мануэль Бесерра</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/250_spain_madrid_alkala_rome_square.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_29">
+            <title>Район поменялся - и домики стали более буржуазными</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/260_spain_madrid_alkala_burgua.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_30">
+            <title>Привет из лихих девяностых - здание в испанском сериале
+            того времени "Дежурная аптека"</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/270_spain_madrid_alkala_apteka.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>В этом районе улицы Алькала - господство архитектурного стиля
+          1920-1930 годов Ар-Деко (эклектика неоклассицизма и модерна). Улицы
+          Мадрида часто пересекаются не под прямым углом, и поэтому есть много
+          красивых домов-кораблей (треугольный дом на стыке улиц).</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_31">
+            <title>Дом-корабль в стиле Ар-Деко</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/280_spain_madrid_alkala_art_deko.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_32">
+            <title>Эклектика струящихся линий Ар-Деко и башенки
+            Габсбургов</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/290_spain_madrid_alkala_gabsburg_tower.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>На стыке Алькалы и улицы Гойи вышел на площадь Сальвадора
+          Дали. Дали родился в 1904 году. Главная женщина его жизни, Гала,
+          умерла в 1982 году. Больной Паркинсоном старик впал в глубокую
+          депрессию. Жил он в Каталонии. Однажды по телевизору он увидел, как
+          в Мадриде, на площади Солнца, тогдашний мэр города (известный в
+          народе как "профессор", не путать с "проффесором") открывал
+          торжественную выставку в честь почившей супруги Галы.
+          Сентиментальный старик растрогался, позвонил мэру и поблагодарил его
+          за мероприятие, пообещал прислать подарок. Через своих людей Дали
+          узнал, что профессор коллекционирует трости, и подарил ему трость
+          Гюго. Мэр позвонил в ответ художнику с ответной благодарностью, и
+          Дали предложил создать в Мадриде какой-нибудь памятник, т.к. он уже
+          стар, скоро умрёт, а замыслы есть. Так появилась площадь Дали, и
+          дольмен на ней. На трёх колоннах лежит камень, добытый в
+          окрестностях Мадрида. Высота - 13 метров, 13 сантиметров и 13
+          миллиметров. Открыт монумент был в 13 часов, 13 минут и 13 секунд.
+          Перед колоннами - фигура на постаменте с надписью Гала.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_33">
+            <title>Площадь Сальвадора Дали</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/300_spain_madrid_alkala_dali.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Человек на постаменте - Ньютон. Он открыл закон всемирного
+          тяготения (шар на нитке в руке), но человеческий гений смог закон
+          преодолеть (камень на колоннах за спиной у монумента). Раньше вокруг
+          памятника была плитка в форме креста, но плитку сняли при
+          строительстве подземного паркинга под площадью. Плитка не исчезла,
+          она в хранилище, и, возможно, будет восстановлена.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_34">
+            <title>Памятник Исааку Ньютону</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/310_spain_madrid_alkala_dali_square.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>В центре площади Дали стоит бронзовая олива. Здась должен был
+          быть фонтан, но что-то не сложилось. Очень похоже по фактуре на кору
+          настоящего дерева, возможно как-то сделали слепок.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_35">
+            <title>Олива на площади Дали</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/320_spain_madrid_alkala_olive.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>За дольменом - старая арена для корриды. Новая арена отделана
+          в мавританском стиле, мавританские мотивы есть и на площади -
+          оченедной дом-корабль с шарами, похожий поменьше уже видел в старом
+          районе.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_36">
+            <title>Дом с шарами на площади Дали</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/330_spain_madrid_alkala_tower_balls.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Вернувшись на Алькалу, прошли мимо театра. В этом театре
+          осенью 1975 года состоялась премьера на испанском языке рок-оперы
+          "Иисус Христос - суперзвезда". В католической стране это
+          произведение воспринималось неоднозначно, а режим Франко не отделил
+          церковь от своих фалангистов, и спектакль ставить боялись. Тем не
+          менее, нашлись энтузиасты, продавили постановку, несмотря на риски,
+          и совсем незадолго до смерти Франко (его агония длилась около двух
+          месяцев, врачи поддерживали жизнь несмотря на два инфаркта, удаление
+          большей части желудка, перитонит) состоялась премьера, прошедшая с
+          аншлагом. Потом был перерыв в связи с трауром по Франко; испанская
+          монархия наконец обрела короля, и спектакли продолжились.</para>
+
+          <para>Также в этом театре, не знаю какими путями, но, при отсутствии
+          дипломатических отношений между странами, выступал с аншлагом театр
+          кукол Образцова.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_37">
+            <title>Театр, место постановки рок-оперы "Иисус Христос -
+            суперзвезда"</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/340_spain_madrid_alkala_theater.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Зашли посидели в маленькой кофейне с названием Norah (что в
+          переводе означает "нора"), вкусный кофе, есть туалет. И продолжили
+          двигаться к наиболее помпезному участку улицы Алькала.</para>
+
+          <para>Бело-голубую керамику, ставшую символом Португалии (<xref
+          linkend="sec_alfama"/>), привезли из Китая голландцы. Голубой цвет
+          даёт кобальт. Испанцы тоже используют голубую плитку для
+          декора.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_38">
+            <title>Голубая керамика в убранстве домов</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/350_spain_madrid_alkala_plitka.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_39">
+            <title>Местная Эйфелева башня, Basílica de la Concepción de
+            Nuestra Señora (базилика зачатия Богоматери)</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/360_spain_madrid_alkala_local_eifel.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Кроме плитки, в декоре используется и дерево; преобладают
+          деревянные конструкции во влажных северных регионах, где дерева
+          растёт много. На юге Испании дерево как строительный материал почти
+          отсутствует "в связи с отсутствием наличия" (С) Врунгель.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_40">
+            <title>Дерево в декоре балконов</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/370_spain_madrid_alkala_tree_decor.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>В какой-то момент в конце XIX - начале XX века в моду вошёл
+          кирпич как материал отделки домов. В начале XX века писком моды и
+          показателем крутости был застеклённый балкон. Узоры на стенах
+          напоминают об арабских временах. Фасады у всех домов разные, но
+          элементы типизации присутствуют - например, форма решёток в
+          различных кварталах повторяется.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_41">
+            <title>Балконы были застеклены ещё в начале XX века</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/380_spain_madrid_alkala_balcons_glass.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_42">
+            <title>Мне сказали, что вон тот в цилиндре - один из двух братьев,
+            очень известных стендаперов</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/390_spain_madrid_alkala_stenduper.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Двигаясь по улице Алькала и по смежным улочкам, дошли до
+          городских ворот Алькала (всего сохранились двое городских ворот).
+          Понятно, что оборонительной функции ворота и городские стены давно
+          уже не несли, но они служили КПП на въезде в город (очень долго
+          существовала внутренняя таможня на территории города, и взымалась
+          пошлина); на выезде из города могли проверить подозрительных лиц.
+          Мадрид - столица в центре государства, и дороги отсюда расходятся ко
+          всем провинциям.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_43">
+            <title>Городские ворота Алькала</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/400_spain_madrid_alkala_gate.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Во времена гражданской войны, когда единственным сильным
+          союзником республиканцев остался Советский Союз, в 1938 году на
+          воротах поясились портреты Ленина, Сталина, Молотова и Троцкого (да,
+          Троцкий бывал в Испании, но насколько же надо было быть
+          "политическим младенцем", чтобы в 1938 вешать портрет
+          Троцкого).</para>
+
+          <para>Вообще гражданская война остаётся открытой раной на теле
+          испанского общества. В некоторых семьях установлено табу на
+          разговоры о ней. "Герника" Пикассо (испанский город, разбомбленный
+          немцами) и экономическое чудо Испании в 1960-е годы при диктаторстве
+          Франко вынуждены как-то уживаться.</para>
+
+          <para>Дальше по улице - здание с названием "Дом Америки". У меня в
+          голове достаточно прочно сидит, что, если говорят просто "Америка",
+          то подразумевают США. А в Испании Америка - это многие страны,
+          имеющие тесные связи с метрополией и говорящие на испанском языке.
+          Выходцы из тех стран могут получить гражданство через 2 года
+          проживания в Испании, и многие этим пользуются, потом перебираясь во
+          Францию и Германию, где зарплаты повыше и пособия пожирнее. Так же
+          было и раньше - когда в Америке становилось плохо, оттуда ехали люди
+          в Испанию, и некоторые из них были богаты; много роскошных доходных
+          домов в районе Саламанка вдоль Алькалы построены как вложение
+          средств, привезённых с собой. Совсем недавно, когда Каталония решила
+          побороться за самостоятельность, вложения в богатые северные регионы
+          часть инвесторов признали рискованными, и дополнительный поток
+          средств пошёл на строительные и реставрационные работы в Мадриде.
+          Очень быстро развивается промышленный потенциал у басков (сохранили
+          свою национальную идентичность, даже свой язык без
+          письменности).</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_44">
+            <title>Дом Америки</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/405_spain_madrid_alkala_america_house.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Испанскому языку имеют право обучать только учителя,
+          получившие сертификацию. Сертификационная комиссия работает в здании
+          на фото ниже, и на документах ставится значок, как на здании над
+          входом.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_45">
+            <title>Сертификация учителей испанского языка</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/407_spain_madrid_alkala_spanish_tutors.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+        </section>
+
+        <section>
+          <title>Мадрид имперский</title>
+
+          <para>Площадь Сибелес, на которой стоит памятник богине Кибеле
+          (как-то созвучно с названием площади), окружена наиболее помпезными
+          зданиями. Здания строились с имперским величием, когда Испанская
+          империя уже перестала существовать. Культ Кибелы пришёл из Азии,
+          богиня плодородия и "матерь всех богов", у греков отождествлялась с
+          Реей. Атрибуты богини - колесница, запряженная львами, и корона в
+          виде зубчатой башни.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_46">
+            <title>Площадь Сибелес</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/410_spain_madrid_alkala_kibela.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Здание Почтамта на площади Сибелес местные называют "свадебным
+          тортом Мадрида", ещё они его называют "Собор почтовой богоматери"
+          (вольный перевод, в оригинале что-то про телеграф).</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_47">
+            <title>Почтамт, ныне мэрия</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/420_spain_madrid_alkala_postamt.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>В почтамт можно зайти. Смотровая площадка на реставрации, но
+          здание изнутри стОит того, чтобы его посмотреть.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_48">
+            <title>Почтамт внутри. Пол из стеклоблоков начала XX века на
+            переходах второго этажа</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/430_spain_madrid_alkala_postamt_inside.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Двуглавый орёл - символ Габсбургов. Сейчас правящая династия в
+          Испании - из Бурбонов, но в королевских домах Европы у всех очень
+          близкое родство. В королевство объединились множество провинций
+          Испании.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_49">
+            <title>Под куполом - гербы всех провинций, из которых образована
+            Испания</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/440_spain_madrid_alkala_spain_provinces.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_50">
+            <title>Почтамт построен на несущем металлическом каркасе, с
+            горячей клёпкой</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/450_spain_madrid_alkala_hot_plumbing.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_51">
+            <title>Площадь Сибелес, вид из Почтамта</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/460_spain_madrid_alkala_post_view.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_52">
+            <title>Площадь Сибелес, здание Центрального банка. Испания в зоне
+            евро, функции центробанка сильно урезаны</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/470_spain_madrid_alkala_center_bank.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Ближе к центру по Алькале от площади Сибелес - здание общества
+          изящных искусств, место тусовки богемы. В здании есть своя смотровая
+          площадка, можно зайти, заплатить и подняться.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_53">
+            <title>Общество изящных искусств</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/480_spain_madrid_alkala_bohema.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_54">
+            <title>Наиболее популярный символ Мадрида - Метрополис, 1911
+            год</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/490_spain_madrid_alkala_metropolis.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>В роскошных домах центра Мадрида раньше располагались банки,
+          страховые компании; сейчас в основном - государственные учреждения,
+          музеи, бутики, кафе и рестораны. В одном из ресторанов на соседней
+          улице Gran Via я пообедал (кажется, "Mercado de la Reina") - очень
+          вкусный осьминог, наверное, самый вкусный, какой я ел, за счет
+          соуса. Шеф-повар подошёл, что-то мне рассказал на испанском, я
+          ничего не понял, потом мне принесли комплиментом суп.</para>
+
+          <para>Очень старых зданий в Мадриде нет. Старейшее - XVII век, Real
+          Casa de la Aduana, Королевский таможенный дом. Если в элементах
+          декора красный кирпич и белые вставки - это влияние архитектурных
+          стилей при Габсбургах.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_55">
+            <title>Старейшее здание Мадрида, сейчас - залы художественного
+            музея</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/493_spain_madrid_alkala_art_museum_old_house.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_56">
+            <title>Бывший банк Бильбао - две квадриги на крыше, как в Риме на
+            Алтаре Отечества (Витториано)</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/495_spain_madrid_alkala_bilbao.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Как раз в это время, последние числа апреля, в Севильи
+          проходит фестиваль. Это большой народный движ, в чём-то подобный
+          карнавалу в Рио-де-Жанейро. Люди экономят в течение года, копят,
+          чтобы хорошо оттянуться на фестивале. Это к тому, что станция метро
+          Севилья - на нашем пути по Алькале.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_57">
+            <title>Дворец Справедливости перед входом в метро Севилья</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/497_spain_madrid_alkala_sevilia_spravedlivost.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_58">
+            <title>Заход солнца на площади Солнца - здесь начинается улица
+            Алькала</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/500_spain_madrid_alkala_sunset.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>А заканчивается Алькала в аэропорту.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_59">
+            <title>Налетал миль на доступ в бизнес-зал аэропорта Мадрида.
+            "Здесь нет тех, кто ворует сумки, здесь воруют эшелонами"</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/560_spain_madrid_alkala_airport.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Немного фотографий не с маршрута.</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_60">
+            <title>Главная площадь Мадрида, Пласа-Майор</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/510_spain_madrid_alkala_main.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_61">
+            <title>Рынок Сан-Мигель</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/520_spain_madrid_alkala_market.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_62">
+            <title>Тапасы с рынка Сан-Мигель</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/530_spain_madrid_alkala_tapas.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Покупал тапас, решил расчитаться наличными. Как настоящий
+          буддийский монах, продавец к деньгам не прикасается - под прилавком
+          стоит агрегат для приёма наличных (сейф, купюроприёмник, даже сдачу
+          выдаёт).</para>
+
+          <figure xml:id="pic_spain_madrid_alkala_63">
+            <title>Кухня на рынке Сан-Мигель</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/540_spain_madrid_alkala_kitchen.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_spain_madrid_alkala_64">
+            <title>Вечер вокруг рынка Сан-Мигель</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="spain/madrid_alkala/550_spain_madrid_alkala_evening.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Мадрид - огромный интересный и красивый город; монументальный
+          и аристократический. Даже беглый осмотр одной улицы занял целый
+          день. И это ещё не заходил ни в один музей. В общем, смотреть - не
+          пересмотреть.</para>
+        </section>
       </section>
     </section>
   </chapter>
@@ -17213,7 +19129,8 @@
             <row>
               <entry>Бухарест</entry>
 
-              <entry>28.07 - 05.08.2023, 26-27.07.2024, 26-27.10.2024</entry>
+              <entry>28.07 - 05.08.2023, 26-27.07.2024, 26-27.10.2024,
+              9.05.2026</entry>
             </row>
 
             <row>
@@ -17264,17 +19181,49 @@
         20 евро, если просишь заказывать на рецепции отеля; приезжает точно по
         времени даже ранним утром. Из аэропорта от такси неприятные
         впечатления - ломят цену, а глубокой ночью другого транспорта и нет;
-        где там те автобусы останавливаются и ходят ли ночью - не знаю. От
-        вокзала можно доехать в аэропорт и автобусом, но не пробовал.</para>
+        где там те автобусы останавливаются и ходят ли ночью - не знаю (2026 -
+        сейчас есть поезд). От вокзала можно доехать в аэропорт и автобусом,
+        но не пробовал.</para>
+
+        <para>Но самый удобный способ добраться от железнодорожного вокзала до
+        аэропорта (или обратно) на 2026 год - это поезд. Раньше остановка
+        поезда была далеко от аэропорта, и в аэропорт от остановки возили
+        шаттлы (или больше километра пешком). Сейчас достроили ответвление
+        железной дороги прямо до аэропорта. Ходят каждые 40 минут. Время в
+        пути - около 20 минут. Заявлено, что ходят круглосуточно. Поезда ходят
+        от нескольких компаний, и покупка билетов на поезда отличается в
+        зависимости от компании. CFR - на вокзале стоят много терминалов, и на
+        них есть специальная кнопка с надписью "Aeroport". В поезде от другой
+        компании билеты продавал контролёр за наличные; терминал этой компании
+        есть в аэропорту (см. фотографию ниже), на железнодорожном вокзале я
+        его не нашёл. Поезда в аэропорт отображаются на табло среди всех
+        остальных рейсов. В аэропорту остановка поезда отделена от терминала
+        прилёта (arrivals) подземным паркингом; на зебрах прямо на выходе из
+        терминала есть надпись "train" - по ней и надо идти. Терминалы по
+        продаже билетов в аэропорту - прямо на остановке поезда.</para>
+
+        <figure xml:id="pic_rum_buh_3">
+          <title>Остановка поезда в аэропорту</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/010_romania_buharest_airport.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
 
         <para>Основные достопримечательности расположены в центре, добирался
         до центра всегда метро; наземным транспортом так ни разу и не
         воспользовался. Билеты на метро можно купить в автоматах; если по
         какой-то причине не получается - на вокзальном метро есть касса с
         живым кассиром. Билеты есть на разное количество поездок. От вокзала
-        до центра получается без пересадок.</para>
+        до центра получается без пересадок. В 2026 году свершилось: на входе в
+        метро можно рассчитаться обычной банковской карточкой, но второй раз
+        подряд карточку не примет - у каждого пассажира должна быть своя
+        карточка. </para>
 
-        <figure xml:id="pic_rum_buh_3">
+        <figure xml:id="pic_rum_buh_3_1">
           <title>Метро, конечно, не московское, но в приличном состоянии,
           станций много, ходит часто</title>
 
@@ -17357,10 +19306,70 @@
           </mediaobject>
         </figure>
 
+        <figure xml:id="pic_rum_buh_7_1">
+          <title>2026: фонтан выключен, всё вокруг перерыто</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/020_romania_buharest_fontan.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
         <para>Через парк от фонтана начинается старый город. Лето в Бухаресте
         очень жаркое, и трава в парках выгоревшая, пожухшая, много открытой
         земли. Лавочки в парке с фонтанами есть, но часть под солнцем без
-        тени, часть с бомжами.</para>
+        тени, часть с бомжами. Отделяет старый город от площади речка-вонючка,
+        уходящая под землю.</para>
+
+        <figure xml:id="pic_rum_buh_7_2">
+          <title>2026: речка-вонючка на реконструкции, мост перекрыт, надо
+          идти в обход</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/030_romania_buharest_river.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_7_3">
+          <title>2026: вдоль речки - монументальные здания, но смотрятся
+          несколько серо и страшно</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/040_romania_buharest_river_buildings.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_7_4">
+          <title>2026: здание суда на противоположном берегу выглядит прилично
+          </title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/050_romania_buharest_river_cort.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_7_5">
+          <title>2026: субботним утром город готовится к марафонскому
+          забегу</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/060_romania_buharest_marafon.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
 
         <para>В старом городе большинство кафе и ресторанов работают допоздна,
         поэтому рано утром они ещё закрыты. Раньше других (около 9:00) в
@@ -17376,6 +19385,17 @@
           <mediaobject>
             <imageobject>
               <imagedata fileref="romania/070_rum_buh_bank_ses.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_8_1">
+          <title>2026: Здание Caru' cu bere</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/070_romania_buharest_caru.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
@@ -17405,6 +19425,17 @@
         </figure>
 
         <figure xml:id="pic_rum_buh_11">
+          <title>2026: Очень красиво внутри Caru' cu bere</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/080_romania_buharest_caru_inside.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_11_1">
           <title>Очень красиво внутри Caru' cu bere</title>
 
           <mediaobject>
@@ -17415,12 +19446,25 @@
           </mediaobject>
         </figure>
 
+        <figure xml:id="pic_rum_buh_11_2">
+          <title>Одно и то же блюдо (завтрак) с разницей в два года (2024,
+          2026)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/090_romania_buharest_caru_salat.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
         <para>Наблюдается проблема в Европе - чёрный чай без бергамота добыть
         весьма сложно.</para>
 
         <para>Утром к открытию в ресторане есть свободные места. Днём и
         особенно вечером стоит очередь на вход, нужно бронировать заранее.
-        Кухня понравилась. В одну из поездок со мной была мама, даже она
+        Кухня понравилась. В ресторане утром основное меню не доступно -
+        только завтраки. В одну из поездок со мной была мама, даже она
         оценила, второй раз захотела туда пойти, что для неё вообще редкость.
         Суп из желудков не заказывайте - национально, но малосъедобно (я не
         про этот ресторан, а вообще).</para>
@@ -17436,6 +19480,17 @@
           </mediaobject>
         </figure>
 
+        <figure xml:id="pic_rum_buh_12_1">
+          <title>Ну какая же Румыния без Дракулы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/140_romania_buharest_drakula.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
         <para>Старые улочки, как и положено, узкие, с брусчаткой, кафе и
         зазывалами. Если выйти из ресторана Caru' cu bere и пойти направо от
         банка СЕС, то будет затерявшаяся среди монументальных зданий
@@ -17446,6 +19501,51 @@
         банку Румынии, огромное красивое здание.</para>
 
         <figure xml:id="pic_rum_buh_13">
+          <title>Православная церковь Zlătari's</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/100_romania_buharest_church.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_13_1">
+          <title>Пассаж Макка Вилакросс</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/110_romania_buharest_passage.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_13_2">
+          <title>Вход в пассаж Макка Вилакросс со стороны Банка
+          Румынии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/120_romania_buharest_passage_entrance.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_13_3">
+          <title>Банк Румынии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/130_romania_buharest_bank.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_13_11">
           <title>Зазывают на всякие экспозиции</title>
 
           <mediaobject>
@@ -17456,17 +19556,50 @@
           </mediaobject>
         </figure>
 
-        <para>Сходил ещё в музей Бухареста. Оплата или наличными, или онлайн с
-        телефона - карточки не принимают. Очень красивые интерьеры. Своё
-        богатство Бухарест создавал соляными промыслами - тогда соль была
-        товаром, чтобы делать капиталы.</para>
+        <figure xml:id="pic_rum_buh_13_4">
+          <title>Как органично вписываются кондиционеры</title>
 
-        <figure xml:id="pic_rum_buh_14">
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/150_romania_buharest_conditioner.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Сходил ещё в музей Бухареста. Оплата или наличными, или онлайн с
+        телефона - карточки не принимают (по состоянию на 2023 год). Очень
+        красивые интерьеры. Своё богатство Бухарест создавал соляными
+        промыслами - тогда соль была товаром, чтобы делать капиталы.</para>
+
+        <figure xml:id="pic_rum_buh_14_">
+          <title>Музей города Бухарест</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/160_romania_buharest_municipal_museum.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_14_1">
           <title>Университет</title>
 
           <mediaobject>
             <imageobject>
               <imagedata fileref="romania/130_rum_buh_universitet.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_14_2">
+          <title>2026: Университет два года спустя</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/170_romania_buharest_univer.jpg"
                          format="PNG" width="750"/>
             </imageobject>
           </mediaobject>
@@ -17480,8 +19613,90 @@
         экскурсоводы байку, что Чаушеску впечатлился Елисейскими полями в
         Париже, и приказал сделать такую же в Бухаресте, но чтоб была шире;
         архитекторы приказ выполнили - улица на несколько сантиметров шире.
-        Свернул с бульвара, чтобы пройти возле Румынского Атенеума -
+        </para>
+
+        <figure xml:id="pic_rum_buh_14_3">
+          <title>2026: бульвар генерала George Magheru</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/200_romania_buharest_negheru.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_14_4">
+          <title>2026: бульвар генерала George Magheru, площадь
+          Университет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/180_romania_buharest_univer_sq.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_14_5">
+          <title>2026: бульвар генерала George Magheru, театр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/190_romania_buharest_theatre.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Свернул с бульвара, чтобы пройти возле Румынского Атенеума -
         концертный зал в красивом здании, и дошёл до площади Революции.</para>
+
+        <figure xml:id="pic_rum_buh_14_6">
+          <title>2026: домики все такие разные</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/210_romania_buharest_different.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_14_7">
+          <title>2026: Атенеум</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/220_romania_buharest_atteneum.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_14_8">
+          <title>2026: "Вот здесь пролетарии собрались, чтобы свергнуть
+          коммунистический режим" - гид на английском. Площадь
+          Революции</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/230_romania_buharest_revolution.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_14_9">
+          <title>2026: Православная церковь Крецулеску, XVII век</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/240_romania_buharest_kreculesku.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
 
         <para>На торжественно открытии памятника князю Юрию Долгорукому в
         Москве в 1947 году академик Милица Нечкина, автор советского школьного
@@ -17617,12 +19832,58 @@
           </mediaobject>
         </figure>
 
+        <figure xml:id="pic_rum_buh_14">
+          <title>2026: Уже ничего не отражается</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/260_romania_buharest_renovation.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_14_10">
+          <title>2026: Национальный исторический музей Румынии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/250_romania_buharest_history.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
         <para>Центральный экспонат Национального исторического музея Румынии -
         колонна Траяна. Римский император Траян установил триумфальную колонну
-        в честь победы римлян над местными племенами; победа ему далась очень
-        не легко, и после пра-румынские племена давали очень хороших воинов в
+        в честь победы римлян над местными племенами даков (daci); победа ему
+        далась не легко, и после провинция Дакия давала очень хороших воинов в
         римскую армию. Колонна большая, хорошего ракурса не нашёл, поэтому
         фотографий нет.</para>
+
+        <figure xml:id="pic_rum_buh_14_11">
+          <title>2026: Монастырь Ставрополеос, прямо возле кафе Caru' cu bere
+          и исторического музея</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/280_romania_buharest_stavropoleos.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_rum_buh_14_12">
+          <title>2026: Рядом с монастырём Ставрополеос - православная церковь
+          святого Деметрия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="romania/2026/270_romania_buharest_church_demetrius.jpg"
+                         format="PNG" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
 
         <para>Вечер коротал с видом на фонтаны.</para>
 
@@ -19018,7 +21279,7 @@
 
       <figure xml:id="pic_srb_s_5">
         <title>От католической церкви к центру - по "дороге, вымощенной жёлтым
-        кирпичом" (С) "Волшебник Изумрудного города" </title>
+        кирпичом" (С) "Волшебник Изумрудного города"</title>
 
         <mediaobject>
           <imageobject>
@@ -19430,7 +21691,7 @@
       </figure>
 
       <figure xml:id="pic_srb_s_41">
-        <title>"Голубой фонтан" на зиму закрыт ("плав" - "голубой") </title>
+        <title>"Голубой фонтан" на зиму закрыт ("плав" - "голубой")</title>
 
         <mediaobject>
           <imageobject>
@@ -19602,7 +21863,7 @@
   </chapter>
 
   <chapter>
-    <title> США</title>
+    <title>США</title>
 
     <section>
       <title>О стране</title>
@@ -24328,7 +26589,8 @@
           </itemizedlist>
 
           <para>Билеты покупаются на сайте <link
-          xlink:href="https://www.polynesia.com/packages">https://www.polynesia.com/packages</link>.
+          xlink:href="https://www.polynesia.com/packages"
+          xmlns:xlink="http://www.w3.org/1999/xlink">https://www.polynesia.com/packages</link>.
           Мы взяли Gateway Buffet Package. Времени посмотреть все
           представления не хватило, и есть чувство, что пропустили что-то
           интересное. Еда отличная, на вечернем шоу сидели далеко и высоко, но
@@ -25057,7 +27319,8 @@
           </itemizedlist>
 
           <para>Полный список предложений на сайте <link
-          xlink:href="https://www.kualoa.com/">https://www.kualoa.com/</link>.
+          xlink:href="https://www.kualoa.com/"
+          xmlns:xlink="http://www.w3.org/1999/xlink">https://www.kualoa.com/</link>.
           Была выбрана поездка по местам съёмок фильмов. Тур бронируется и
           оплачивается на сайте. Прибыть на ранчо надо самостоятельно (уже
           была арендованная машина, поэтому вопрос трансфера из Вайкики не
