@@ -4035,6 +4035,108 @@
   </chapter>
 
   <chapter>
+    <title>Грузия</title>
+
+    <section>
+      <title>О стране</title>
+
+      <table>
+        <title>Греция. Коротко о главном</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Имя</entry>
+
+              <entry align="center">Значение</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Столица</entry>
+
+              <entry>Тбилиси (1 172 000 жителей, 2021 год)</entry>
+            </row>
+
+            <row>
+              <entry>Население страны</entry>
+
+              <entry>3 700 000 (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Площадь</entry>
+
+              <entry>70 000 км²</entry>
+            </row>
+
+            <row>
+              <entry>Валюта</entry>
+
+              <entry>Грузинский лари, GEL. EUR/GEL - 3.16 (2026.05)</entry>
+            </row>
+
+            <row>
+              <entry>ВВП ППС на душу населения</entry>
+
+              <entry>$29533, 70-й в мире (2024)</entry>
+            </row>
+
+            <row>
+              <entry>Форма правления</entry>
+
+              <entry>Парламентская республика</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+
+      <table>
+        <title>Даты поездок</title>
+
+        <tgroup cols="2">
+          <colspec align="center"/>
+
+          <thead>
+            <row>
+              <entry align="center">Поездка</entry>
+
+              <entry align="center">Дата</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry>Грузия (Тбилиси, Батуми и др. в автобусном туре)</entry>
+
+              <entry>08.2015</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+
+    <section>
+      <title>Дорога</title>
+
+      <para/>
+
+      <figure xml:id="pic_georgia0">
+        <title>Автобус-трансформер</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="" format="png" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+    </section>
+  </chapter>
+
+  <chapter>
     <title>Дания</title>
 
     <section>
@@ -19221,7 +19323,7 @@
         до центра получается без пересадок. В 2026 году свершилось: на входе в
         метро можно рассчитаться обычной банковской карточкой, но второй раз
         подряд карточку не примет - у каждого пассажира должна быть своя
-        карточка. </para>
+        карточка.</para>
 
         <figure xml:id="pic_rum_buh_3_1">
           <title>Метро, конечно, не московское, но в приличном состоянии,
@@ -19348,8 +19450,8 @@
         </figure>
 
         <figure xml:id="pic_rum_buh_7_4">
-          <title>2026: здание суда на противоположном берегу выглядит прилично
-          </title>
+          <title>2026: здание суда на противоположном берегу выглядит
+          прилично</title>
 
           <mediaobject>
             <imageobject>
@@ -19612,8 +19714,8 @@
         и очень большой транспортный поток - неуютно на улице. Рассказывают
         экскурсоводы байку, что Чаушеску впечатлился Елисейскими полями в
         Париже, и приказал сделать такую же в Бухаресте, но чтоб была шире;
-        архитекторы приказ выполнили - улица на несколько сантиметров шире.
-        </para>
+        архитекторы приказ выполнили - улица на несколько сантиметров
+        шире.</para>
 
         <figure xml:id="pic_rum_buh_14_3">
           <title>2026: бульвар генерала George Magheru</title>
@@ -21701,6 +21803,17 @@
         </mediaobject>
       </figure>
 
+      <figure xml:id="pic_srb_s_41_1">
+        <title>2026-05: в мае "Голубой фонтан" уже открыли</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/385_srb_sub_plav_fontan.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
       <figure xml:id="pic_srb_s_42">
         <title>И второй фонтан на центральной площади ещё не работает</title>
 
@@ -21712,7 +21825,18 @@
         </mediaobject>
       </figure>
 
-      <figure xml:id="pic_srb_s_43">
+      <figure xml:id="pic_srb_s_42_1">
+        <title>2026-05: в мае заработал и второй фонтан на площади</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/395_srb_sub_square_1.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_43_1">
         <title>Городская ратуша</title>
 
         <mediaobject>
@@ -21745,8 +21869,31 @@
         </mediaobject>
       </figure>
 
+      <figure xml:id="pic_srb_s_43">
+        <title>"Народный" царь Jован Ненад, любимый персонаж сербского
+        фольклора, на центральной площади</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/387_srb_sub_square_1.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
       <figure xml:id="pic_srb_s_46">
         <title>Библиотека</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="serbia/subotica/435_srb_sub_biblioteka_1.jpg"
+                       format="PNG" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_srb_s_46_1">
+        <title>Библиотека, атланты с орлом</title>
 
         <mediaobject>
           <imageobject>
