@@ -9,6 +9,7 @@
 #include <cctype>
 #include <filesystem>
 #include <iostream>
+#include <map>
 #include <memory>
 #include <string>
 #include <tclap/CmdLine.h>
@@ -80,10 +81,10 @@ namespace fs_utils
 		std::string result = std::filesystem::path(orig).stem().string();
 		if (result.length() > 4 && (std::isdigit(result[0]) || (result[0] == 'I')))
 		{
-			result = result.substr(4);
+			result = result.substr(3);
 		}
 		unsigned pos = 0;
-		while (pos < result.size() && std::isdigit(result[pos]))
+		while (pos < result.size() && (std::isdigit(result[pos]) || (result[pos] == '-') || (result[pos] == '_') || (result[pos] == ' ')))
 		{
 			pos++;
 		}
@@ -96,7 +97,16 @@ namespace fs_utils
 		return result;
 	}
 
-class node {
+	class file;
+	class directory;
+	class visitor {
+		public:
+		virtual void visit_file(file *f) = 0;
+		virtual void visit_directory(directory *d) = 0;
+		virtual ~visitor() {};
+	};
+	
+	class node {
 	public:
 	enum class ttype {
 		file,
@@ -108,7 +118,9 @@ class node {
 	node (const std::string & basename) :_basename(basename) {}
 	virtual std::string to_string(const std::string& orig_parent_path, const std::string &id_prefix) const = 0;
 	virtual ~node(){}
+	virtual void accept(visitor* v) = 0;
 };
+
 
 class file : public node{
 	public:
@@ -131,6 +143,10 @@ class file : public node{
 		std::string s = "<figure xml:id=\"pic_"+ figure_id + "\"><title>" + title + "</title><mediaobject><imageobject>"
 		"<imagedata fileref=\"" + new_file_ref + "\" format=\"" + p.extension().string().substr(1)+ "\" width=\"750\"/></imageobject></mediaobject></figure>\n";
 		return s;
+	}
+	void accept(visitor* v) override
+	{
+		v->visit_file(this);
 	}
 };
 
@@ -159,7 +175,73 @@ class directory : public file {
 		
 		return s;
 	}
+	void accept(visitor* v) override
+	{
+		v->visit_directory(this);
+	}
 };
+
+class tree_printer: public visitor
+{
+	int level = 0;
+public:
+	void visit_file(file* node) override
+	{
+		std::cout << node->_basename << '\n';
+	}	
+	void visit_directory(directory* node) override
+	{
+		level++;
+		std::cout << node->_basename << ' ' << level << "(d)\n";
+		for(auto & n:node-> _nodes)
+		{
+			n->accept(this);
+		}
+		level--;
+	}
+};
+
+class file_stat_builder: public visitor
+{
+	std::map<unsigned, std::vector<std::string>> _stat;
+	std::string _path;
+public:
+file_stat_builder(const std::string& root):_path(root){}
+	void visit_file(file* node) override
+	{
+		std::string file_name = _path;
+		if (!file_name.empty()) file_name += '/';
+		file_name += node->_basename;
+		unsigned file_size = std::filesystem::file_size(file_name);
+		_stat[file_size].push_back(file_name);
+	}	
+	void visit_directory(directory* node) override
+	{
+		auto orig_path = _path;
+		if (!_path.empty()) _path += '/';
+		_path += node->_basename;
+		for(auto & n:node-> _nodes)
+		{
+			n->accept(this);
+		}
+		_path = orig_path;
+	}
+	void print_stat()
+	{
+		for (const auto& sz: _stat)
+		{
+			if (sz.second.size() > 1)
+			{
+				std::cout << sz.first << '\n';
+				for (const auto & f: sz.second)
+				{
+					std::cout << '\t' << f << '\n';
+				}
+			}
+		}
+	}
+};
+
 
 std::unique_ptr<directory> build_directory(const std::filesystem::path & target_path)
 {
@@ -220,8 +302,14 @@ std::string process_directory(const app_config& c)
 	const fs::path target_path{c.directory_name}; 
 	auto root = fs_utils::build_directory(target_path);
 	fs_utils::sort_directory(root.get());
-	std::string result = root->to_string("", c.id_prefix);
- 	return result;
+//	fs_utils::tree_printer tp;
+//	root->accept(&tp);
+//	fs_utils::file_stat_builder fsb(c.directory_name);
+//	root->_basename = "";
+//	root->accept(&fsb);
+//	fsb.print_stat();	
+	return root->to_string("", c.id_prefix);
+ 	return "";
 }
 
 
