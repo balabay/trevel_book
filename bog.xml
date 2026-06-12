@@ -17258,7 +17258,7 @@
           и, наконец, помпезным имперским величием.</para>
         </section>
 
-        <section>
+        <section xml:id="sec_alcala_work">
           <title>Мадрид рабочий</title>
 
           <para>Вышли из метро возле арены для корриды Лас-Вентас, и пошли
@@ -18440,7 +18440,7 @@
         (исп. La Casa de Contratación, букв. "Торговый дом"), отвечавший за
         всё, связанное с оснащением флота для путешествий в Америку, в том
         числе за научное обеспечение путешествий. Испанские карты, приборы
-        наблюдения и техники судовождения были передовыми в то время. </para>
+        наблюдения и техники судовождения были передовыми в то время.</para>
 
         <para>Широту определяли с помощью квадранта - грубо это транспортир с
         отвесом. В тихую (нет качки) безоблачную ночь в северном полушарии
@@ -18463,7 +18463,7 @@
         </figure>
 
         <para>Другой способ определения широты - с помощью биллестиллы, но
-        идея та же: взять угол между светилом и горизонтом. </para>
+        идея та же: взять угол между светилом и горизонтом.</para>
 
         <figure xml:id="pic_spain_madrid_sea6">
           <title>Биллестилла</title>
@@ -18519,7 +18519,7 @@
         для него. Испанец Элькано, принявший командование экспедицией после
         смерти Магеллана, рисковал скорее пленом, чем смертью, и сумел довести
         единственный из пяти кораблей "Викторию" до Испании, совершив
-        кругосветное путешествие. </para>
+        кругосветное путешествие.</para>
 
         <figure xml:id="pic_spain_madrid_sea9">
           <title>Каракка "Виктория" - первый корабль, совершивший кругосветное
@@ -18567,7 +18567,7 @@
         Австрийского (1545 - 1578) в битве при Лепанто флот Священной Лиги
         разгромил турков 7 октября 1571 года. На Средиземноморье это стало
         последним крупным сражением галерного флота, на Балтике галеры
-        продолжали воевать. </para>
+        продолжали воевать.</para>
 
         <note>
           <para>В битве при Лепанто участвовал 24-летний Мигель Сервантес,
@@ -18646,7 +18646,7 @@
         <para>Начиная с XVI века на испанские торговые корабли стали
         устанавливать кулебрины - они уже стреляли металлическими ядрами,
         более плотными, чем каменные, что позволило уменьшить калибр ствола,
-        удлинить его и повысить дальность стрельбы. </para>
+        удлинить его и повысить дальность стрельбы.</para>
 
         <para>Первое документальное свидетельство применения корабельной
         артиллерии в битве - сражение при Ла-Рошели в 1372 году, тогда
@@ -18754,7 +18754,7 @@
 
         <para>Испанская империя в XVI - XVII веке владела многими европейскими
         территориями за пределами современной Испании, и заморскими колониями.
-        Всё это было лакомыми кусками для других. </para>
+        Всё это было лакомыми кусками для других.</para>
 
         <para>В 1568 Голландия восстала против испанского короля Филиппа II.
         Испания сфокусировалась на наземных операциях против восставших, и
@@ -18790,7 +18790,7 @@
 
         <para>Нападки на поселения в колониях продолжались. Например, "война
         за ухо Дженкинса" (1739 - 1742), в Испании известная как "война за
-        асьенто" - борьба за торговое господство в Новом Свете. </para>
+        асьенто" - борьба за торговое господство в Новом Свете.</para>
 
         <note>
           <para>Капитан торгового судна Роберт Дженкинс в 1738 году предъявил
@@ -18827,7 +18827,7 @@
 
         <para>Другой герой войн, Мартин Алварез, в проигранной испанцами
         против англичан битве у мыса Сент Винсент защищал до последнего
-        испанский флаг. </para>
+        испанский флаг.</para>
 
         <figure xml:id="pic_spain_madrid_sea25">
           <title>Мартин Алварез. Защита флага. Какая гордая поза на
@@ -18927,7 +18927,7 @@
         <para>Если у богини полумесяц на голове, то это греческая Артемида или
         римская Диана, подробнее как узнавать богов описывал в посещении
         археологического музея в Стамбуле (<xref
-        linkend="sec_turkish_stambul_museum"/>). </para>
+        linkend="sec_turkish_stambul_museum"/>).</para>
 
         <figure xml:id="pic_spain_madrid_sea33">
           <title>Диана</title>
@@ -28560,9 +28560,783 @@
 
               <entry>12.04.2026</entry>
             </row>
+
+            <row>
+              <entry>Белград</entry>
+
+              <entry>07.06.2026</entry>
+            </row>
           </tbody>
         </tgroup>
       </table>
+    </section>
+
+    <section>
+      <title>Белград</title>
+
+      <section>
+        <title>Маршрут</title>
+
+        <para>Из аэропорта до центрального железнодорожного вокзала "Београд
+        Центар" можно добраться (бесплатным в 2026 году) автобусом №600. Из
+        Суботицы или Нови-Сада - скоростным поездом. Из Суботицы поезд идёт
+        где-то полтора часа, ходят часто. Билеты можно купить в кассе на
+        вокзале Суботицы, в автоматах вокзала "Београд Центар" (на обратный
+        путь) или в приложении для смартфона Srbijavoz. Цена - 10-15 евро, в
+        приложении чуть дешевле. Если разница в 3 евро несущественна, то
+        рекомендую брать I класс - намного меньше людей. Вокзал достаточно
+        хороший, чистый. Туалеты несколько разгромлены, бумаги нет; видел, как
+        местные заходили и пили из ладошек воду с крана. Вообще вода в кранах
+        Белграда питьевая, её бесплатно подают в кафе, например, к
+        кофе.</para>
+
+        <figure xml:id="pic_serbia_belgrad0">
+          <title>Из окон поезда виден брутализм</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/010_Iz_okon_poezda_viden_brutalizm.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad1">
+          <title>Железнодорожный мост через реку Сава - вид на район "Белград
+          на води"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/020_Geleznodorognij_most_cerez_reku_Sava_-_vid_na_Belgrad_na_vodi.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>От вокзала в центр ехать автобусом №41 (Гугл его обозначает как
+        №41А, но буквы "А" на номере автобуса нет), до остановки надо пройти
+        минут 5 - выйти на трассу. Прямо от вокзала идёт в аэропорт №600, но в
+        центр ничего не едет. Автобус бесплатный (в 2025 году правительство
+        начало эксперимент с бесплатным общественным транспортом, чтобы
+        разгрузить улицы от автомобилей). Обратно возвращаться также №41А или
+        №40 от, например, остановки "Главна пошта" между почтамтом и
+        парламентом.</para>
+
+        <figure xml:id="pic_serbia_belgrad2">
+          <title>Народная скупщина - парламент, за ним - почтамт</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/030_Narodnaa_skupsina_-_parlament__za_nim_-_poctamt.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Центр</title>
+
+        <para>Центральная площадь называется Трг Републике. Звук "р" в
+        сербском языке - слогообразующий. На площади стоит памятник князю
+        Михаило Обреновић (1823 - 1868), на пьедестале изображены города,
+        оставленные турками во время его правления.</para>
+
+        <figure xml:id="pic_serbia_belgrad3">
+          <title>Трг Републике - центральная площадь</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/040_Trg_Republike_-_central_naa_plosad_.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad4">
+          <title>Лозунг правящей партии - "Сербия побеждает"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/050_Lozung_pravasej_partii.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad5">
+          <title>Эклектика стилей на центральной площади</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/055_Eklektika_stilej_na_central_noj_plosadi.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Национальный театр (на сербском "Народно позориште") выходит
+        фасадом на площадь Республики.</para>
+
+        <figure xml:id="pic_serbia_belgrad6">
+          <title>В национальном театре - "Евгений Онегин"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/060_V_teatre_-_Evgenij_Onegin.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad7">
+          <title>Я возле отеля напротив трга</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/070_A_vozle_otela_naprotiv_trga.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Главная пешеходная улица старого города - Кнеза Михаила: бутики,
+        торговые центры, киоски, песни и пляски, раздача цветов детям и
+        требование денег с их родителей.</para>
+
+        <figure xml:id="pic_serbia_belgrad8">
+          <title>Улица старого города Чика-Љубина параллельно улице Кнеза
+          Михаила</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/080_Ulica_starogo_goroda_Cika-L_ubina_parallel_no_ulice_Knaza_Mihaila.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad9">
+          <title>Косой угол в старом городе</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/090_Kosoj_ugol_v_starom_gorode.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Отель "Москва" - один из символов Белграда, яркий представитель
+        венгерского архитектурного стиля сецессион. Отель имеет 4 звезды, т.к.
+        нет бассейна. Кафе при отеле славится десертами, свободных мест не
+        было.</para>
+
+        <figure xml:id="pic_serbia_belgrad38">
+          <title>Отель Москва, венгерский сецессион</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/360_Otel__Moskva__vengerskij_secession.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>По улице Кнеза Михаила можно дойти до крепости
+        Калемегдан.</para>
+
+        <figure xml:id="pic_serbia_belgrad10">
+          <title>От Кнеза Михаила к крепости Калемегдан</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/100_Ot_Kneza_Mihaila_k_kreposti_Kalemegdan.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Крепость</title>
+
+        <para>Крепость большая, бастионного типа, с равелинами. Частью стен
+        выходит на Дунай. С 1521 по 1867 принадлежала туркам.</para>
+
+        <figure xml:id="pic_serbia_belgrad11">
+          <title>Цитадель, ныне военный музей</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/110_Citadel___nine_voennij_muzej.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad12">
+          <title>Бойница, сквозь неё - вид на другой берег реки Сава</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/115_Bojnica.jpg" format="jpg"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad13">
+          <title>Куртина (стена между бастионами) со Стамбульскими
+          воротами</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/117_Kurtina_so_Stambul_skimi_vorotami.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad14">
+          <title>Толщина стен где-то 30 шагов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/120_Tolsina_sten_gde-to_30_sagov.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad15">
+          <title>Во рву - образцы военной техники</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/130_Vo_rvu_-_obrazci_voennoj_tehniki.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad16">
+          <title>"Как правильно писать: '-ться' или '-тся'?" - "Слово какое?"
+          - "Гаубица"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/140_Gaubica.jpg" format="jpg"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad17">
+          <title>Судя по расцветке, внутри было жарко</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/150_Garko.jpg" format="jpg"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad18">
+          <title>Паровозик катает детишек</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/160_Parovozik_kataet_detisek.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad19">
+          <title>Пусковая установка "Нева", она же "Печора" (экспортное
+          название), с неё были сбиты американские F-117 и F-16 в 1999
+          году</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/170_Puskovaa_ustanovka_Neva__ona_ge_Pecora__s_nee_bil_sbit_stels.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad20">
+          <title>Очень древняя артиллерия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/180_Ocen__drevnaa_artilleria.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad21">
+          <title>Артиллерия XIX - начала XX века</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/190_Artilleria_XIX_-_nacala_XX_veka.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad22">
+          <title>Француски пољски шнаjдер, 1912 г.</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/200_Francuzkso_pol_skaa.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad23">
+          <title>Вход в военный музей</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/210_Vhod_v_voennij_muzej.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad24">
+          <title>Боевая кавалерия древности</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/220_Boevaa_kavaleria_drevnosti.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad25">
+          <title>Институт охраны памятников культуры - красивое здание</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/230_Institut_ohrani_pamatnikov_kul_turi.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad26">
+          <title>Памятник сербскому воину - "Победник" (1928 год)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/240_Pobednik.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad27">
+          <title>Победитель с другого ракурса</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/250_Pobeditel_.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad28">
+          <title>Сава впадает в Дунай</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/260_Sava_vpadaet_v_Dunaj.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad29">
+          <title>Река Сава и Телецентр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/270_Reka_Sava_i_Telecentr.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad30">
+          <title>Разные уровни крепости</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/280_Raznie_urovni_kreposti.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad31">
+          <title>ДОТ</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/290_DOT.jpg" format="jpg"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad32">
+          <title>Лавочки для созерцания</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/300_Lavocki_dla_sozercania.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad33">
+          <title>Вид с лавочек</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/310_Vid_s_lavocek.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </section>
+
+      <section>
+        <title>Сербская кухня</title>
+
+        <para>Сербский завтрак - это кофе с сигаретой. Чай сербы не пьют,
+        когда здоровы. Если заболел, то серб может выпить чай. Или травяной
+        сбор - они продаются на базаре не с указанием состава, а с названием
+        болезни, которую лечит; но лучший эффект достигается, если эти травы
+        не заваривать, как чай, а настоять на ракии и принимать перед
+        завтраком.</para>
+
+        <figure xml:id="pic_serbia_belgrad34_1">
+          <title>Маршрут прогулки с дегустацией сербских блюд</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/Screenshot_20260609_192335_Geo%20Tracker.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>После завтрака надо на работу - сербы начинают работать рано,
+        чтобы закончить тоже рано и остаток дня не работать (провести время с
+        семьёй и/или отдыхая). Перед работой серб заходит в пекару (булочная,
+        пекарня) и покупает бурек - слоёное тесто с начинкой. Классическая
+        сербская начинка - сыр, боснийская - мясо. Тесто жирное, начинка
+        жирная, поэтому блюдо запивается йогуртом, ёмкости с которым стоят в
+        пекарах.</para>
+
+        <figure xml:id="pic_serbia_belgrad34">
+          <title>Йогурт в пекаре</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/320_Jogurt_v_pekarne.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Сербская кухня - кухня пересечения культур: турецкая,
+        венгерская, австрийская, собственно сербская.</para>
+
+        <para>Много еды покупается на рынке. Посещал рынок Бајлонијева пијаца.
+        Основные продукты:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>главный сельскохозяйственный экспортный продукт Сербии -
+            малина</para>
+          </listitem>
+
+          <listitem>
+            <para>очень много фасоли, гороха и прочих разновидностей
+            бобовых</para>
+          </listitem>
+
+          <listitem>
+            <para>пряности просты: горький перец (љутый) и сладкий перец
+            (паприка). Из сладкого перца варят айвар, рекомендуется в качестве
+            безалкогольного сувенира</para>
+          </listitem>
+
+          <listitem>
+            <para>среди мяса доминирует свинина - за века турецкого гнёта
+            привыкли, содержание свиней не облагалось налогами. Её жарят,
+            вялят, коптят и прочее. Вяленый аналог итальянского прошутто -
+            пршут. На рынке можно вакуумировать и тоже привезти как
+            сувенир</para>
+          </listitem>
+
+          <listitem>
+            <para>голубцы по-сербски - сарма, оболочка - квашеная капуста.
+            Продаются на рынке</para>
+          </listitem>
+
+          <listitem>
+            <para>яйца обычные и яйца огромных размеров (раза в 2 больше
+            обычных куриных в длину, значит, раз в 8 больше в объёме). Мне
+            сказали, что двухжелтковые, но сомневаюсь, наверное, не
+            куриные</para>
+          </listitem>
+
+          <listitem>
+            <para>сыры брынзоподобные, кашкавал (в Сербии из овечьего молока),
+            каймак (то ли масло, то ли сыр, очень жирный)</para>
+          </listitem>
+
+          <listitem>
+            <para>отвалы барахолок - перепродажа барахла и антиквариата,
+            привезённого цыганами; могут быть весьма ценные сюрпризы, но это
+            надо разбираться, ковыряться и торговаться</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Рынок похож на наши. Людей умеренно, неприятных запахов нет,
+        прилавки простые, с мадридским (<xref linkend="sec_alcala_work"/>) не
+        сравнить. Если покупаешь у одного и того же продавца, то он тебя
+        начинает называть "комши" (сосед) или "сина" (как мужчин, так и
+        женщин). Дружелюбны.</para>
+
+        <figure xml:id="pic_serbia_belgrad35">
+          <title>Мясо на рынке</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/330_Maso_na_rinke.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad35_2">
+          <title>Айвар из паприки и ракия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/335_ajvar_rakia.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Раньше художники и другие люди искусства гнездились и продавали
+        свой товар на Трг Република, но уже давно, когда начали строить здание
+        "Народного музея", их оттуда попросили, и они обосновались на улице
+        Скадарской. Сейчас это улица, заполненная кафанами (кофе и алкогольные
+        напитки плюс еда; зачастую живая музыка) и кафичами (место для
+        потребления напитков; иногда с сидячими местами, иногда киоск на
+        вынос; кафичи могут торговать алкоголем без алкогольной лицензии).
+        Фирменная сербская скатерть - в красную клеточку. Самый
+        распространённый вид кофе - "домача кафа" (кофе по-турецки, но порция
+        большего объёма, иногда чуть водянистый - зависит от кафе; часто
+        подают с цукатом). Кофе "американо" не знают; "эспрессо", "лунго" -
+        знают. Нормальным является заказать по чашке домачей кафы и сидеть
+        общаться сколько душе угодно. Сербская обжарка кофе - ничего
+        особенного, как сувенир не рекомендуется.</para>
+
+        <figure xml:id="pic_serbia_belgrad35_1">
+          <title>Традиционная расцветка сербской скатерти - красная клетка
+          (фото мемасика из открытых источников)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/1773099065.jpg" format="jpg"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_belgrad35_3">
+          <title>Домача кафа - в джезганчике, с цукатом и водичкой</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/20250927_152051.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>После завтрака серб выпивает четыре - шесть чашек кофе, и
+        наступает пора обедать. Когда-то давно Сербия имела выход к морю, и
+        кухня содержала рыбные блюда. Но потом турки сербов от моря оттеснили,
+        и сербы рыбу есть отвыкли. Рыбные рестораны есть, но основа сербского
+        обеда - мясо. Мясо готовят на роштиле - это мангал, барбекю, решётка с
+        шагом ячейки в один сантиметр, прогреваемая древесным углём. Поэтому
+        традиционные чевапчичи (похожи на кебаб) делают толщиной два
+        сантиметра, чтоб не проваливались. Специи, как уже писал выше, простые
+        (паприка и љути перец); оттенки вкуса достигаются углями. Уголь
+        древесный, готовят его из бука. Сербы покупают чевапчичи в киосках,
+        мясо, соусы и салат кладут в лепёшку (пита), туристы иногда просят
+        упаковать отдельно. Не путать сербские киоски с гиросом (шаурмой) -
+        это разные кухни и разные культуры.</para>
+
+        <figure xml:id="pic_serbia_belgrad36">
+          <title>Уличная еда - чевапчичи</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/340_Ulicnaa_eda_-_cevapcici.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Кроме чевапчичей, знаменито ещё одно главное блюдо (блюдо -
+        jело, поэтому меню - jеловник) - плескавница, котлета, которую
+        "расплескали" ладонями; традиционно готовится из смеси видов мяса:
+        свинина, говядина и т. д.</para>
+
+        <para>Сербская кухня тесно переплетается с церковными
+        традициями:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>когда-то вера помогла сербам сохранить национальную
+            идентичность под турецким гнётом, поэтому веру сербы чтят</para>
+          </listitem>
+
+          <listitem>
+            <para>свечи в церквях ставят в два яруса: верхний - за здравие,
+            нижний - за упокой</para>
+          </listitem>
+
+          <listitem>
+            <para>у каждой сербской семьи есть своя Слава. Если вы стали
+            сербами недавно, то есть процедура получения своей Славы, батюшка
+            в церкви с удовольствием поможет. Слава - это праздник дня
+            семейного святого. Слава передаётся по мужской линии, жена берет
+            Славу мужа. В день празднования Славы семья утром идёт в церковь,
+            причащается и освящает славский калач (каравай) и кашу из цельных
+            зёрен пшеницы (коливо, кутя). В каравай вставляется свеча. В обед
+            и на ужин семья принимает гостей. Быть приглашённым на Славу -
+            большая честь, отказываться нельзя. Гости дарят подарки: вино,
+            цветы, шоколад или конфеты; не дарят торты, одежду, парфюмерию,
+            светские книги; подарки не должны быть дорогими</para>
+          </listitem>
+
+          <listitem>
+            <para>на Пасху ("Ускрс" по сербски) хозяин сохраняет одно
+            крашенное красной краской яйцо, и оно хранится до следующей пасхи;
+            потом хозяин закапывает старое яйцо, и новое его сменяет. Куличей
+            (пасок) нет</para>
+          </listitem>
+
+          <listitem>
+            <para>на Рождество пекут пирог чесницу (обычно бездрожжевое тесто,
+            часто добавляют мёд). Чесница - большое по размерам блюдо, в неё
+            запекают маленькую монетку. Тот, кто найдёт в своём куске монетку,
+            будет счастлив, богат и успешен в течение года. Есть традиция
+            сжигать дубовый веничек перед церковью, что-то типа нашего
+            сжигания чучела на Масленицу</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Традиционный сербский алкогольный напиток - ракия. Это продукт
+        дистилляции ферментированных фруктов (самогон), выдержанный в дубовых
+        бочках. Самая традиционная ракия - сливовица, из слив; но гонят из
+        всего, что бродит. Дуњевача к дыне не имеет отношения (дыня на
+        сербском так и будет - дыня), это ракия из айвы. Ракия из мёда -
+        медовача. Крепость может сильно отличаться - от 20° до 60°, "но это не
+        точно" (С). Ракию пьют из чокањчичей (чоканей) - плоскодонная
+        стеклянная колбочка с узким горлышком. От предложения выпить ракию
+        отказываться нельзя. Самый главный тост - "Живели!" ("Будем живы и
+        здоровы!" на русском). </para>
+
+        <note>
+          <para>- Вот что мне нравится в тебе, Михалыч, это то, что ты ёмкие и
+          содержательные тосты выдаёшь. </para>
+
+          <para>- Тост на охоте должен быть краткий, как команда, как выстрел,
+          иначе времени на отдых не останется. </para>
+
+          <para>(С) "Особенности национальной охоты". </para>
+        </note>
+
+        <para>Когда произносят тост, то чокањчичами чокаются, при этом
+        собутыльнику надо обязательно смотреть в глаза, иначе можно обидеть
+        человека.</para>
+
+        <para>В кафе "Пеливан" напротив почтамта, кроме мороженого, продают и
+        напиток боза (буза) - слабоалкогольный и густой, изготавливается из
+        различных видов зерна путём брожения. По вкусу - крепкий квас или
+        слабое пиво. На любителя, мне понравился. Раньше был распространён,
+        сейчас продаётся только в нескольких местах в городе. Заимствован из
+        тюркской, турецкой кухни; возможно, слово "бузить" связано с его
+        чрезмерным употреблением. Кафе старое, популярно у туристов, курить в
+        нём запрещено - очень не характерно для Сербии: здесь курят много, где
+        угодно и что угодно.</para>
+
+        <figure xml:id="pic_serbia_belgrad37">
+          <title>Боза</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/belgrad/350_Boza.jpg" format="jpg"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Возле церкви Святого Марка (внутри красивая и светлая) встретил
+        свадебную процессию. Немного фактов о свадьбах в Сербии:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>свадьбы многочисленные, 200-300 человек - норма, ничего
+            удивительного. Часто гуляют за городом</para>
+          </listitem>
+
+          <listitem>
+            <para>большинство венчается в церкви</para>
+          </listitem>
+
+          <listitem>
+            <para>на свадьбе есть специальный человек, который носит большой и
+            яркий флаг Сербии, и им размахивает - флагоносец</para>
+          </listitem>
+
+          <listitem>
+            <para>мнение семьи при выборе спутника или спутницы жизни очень
+            важно</para>
+          </listitem>
+
+          <listitem>
+            <para>нормальными являются вопросы со стороны девушки об уровне
+            достатка мужчины</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Итого: хорошо прогулялся, хорошо наелся. Но "наесться впрок не
+        стоит зря стараться" (С) М\ф "Остров сокровищ", поэтому хочу
+        ещё.</para>
+      </section>
     </section>
 
     <section>
