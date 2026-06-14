@@ -2067,7 +2067,7 @@
       </figure>
     </section>
 
-    <section>
+    <section xml:id="sec_hung_budapest_dunaj">
       <title>По Дунаю в Будапеште</title>
 
       <para>Будапешт стоит на берегах Дуная. Дунай - большая судоходная река,
@@ -25657,7 +25657,7 @@
         </figure>
       </section>
 
-      <section>
+      <section xml:id="sec_porto_lisbon_kareta">
         <title>Музей карет</title>
 
         <para>Музей карет впечатлил представленной коллекцией, и повеселил с
@@ -28566,6 +28566,12 @@
 
               <entry>07.06.2026</entry>
             </row>
+
+            <row>
+              <entry>Нови-Сад</entry>
+
+              <entry>13.06.2026</entry>
+            </row>
           </tbody>
         </tgroup>
       </table>
@@ -29267,16 +29273,16 @@
         точно" (С). Ракию пьют из чокањчичей (чоканей) - плоскодонная
         стеклянная колбочка с узким горлышком. От предложения выпить ракию
         отказываться нельзя. Самый главный тост - "Живели!" ("Будем живы и
-        здоровы!" на русском). </para>
+        здоровы!" на русском).</para>
 
         <note>
           <para>- Вот что мне нравится в тебе, Михалыч, это то, что ты ёмкие и
-          содержательные тосты выдаёшь. </para>
+          содержательные тосты выдаёшь.</para>
 
           <para>- Тост на охоте должен быть краткий, как команда, как выстрел,
-          иначе времени на отдых не останется. </para>
+          иначе времени на отдых не останется.</para>
 
-          <para>(С) "Особенности национальной охоты". </para>
+          <para>(С) "Особенности национальной охоты".</para>
         </note>
 
         <para>Когда произносят тост, то чокањчичами чокаются, при этом
@@ -29340,11 +29346,863 @@
     </section>
 
     <section>
+      <title>Нови-Сад</title>
+
+      <section>
+        <title>Маршрут</title>
+
+        <para>Добирался скоростным поездом. Билеты покупал в приложении для
+        смартфона Srbijavoz. Поезд довозит до станции Петраварадин. От неё по
+        перпендикулярной вокзалу улице Фрање Штефановића меньше 5 минут до
+        улицы Прерадовићева, и, не переходя дорогу, сесть на автобус №3 или №9
+        до Нового Сада. Проезд в автобусе 100 динар (около 1 евро), оплата
+        наличными водителю, водитель распечатает чек. "Яндекс Карты" знает
+        маршруты движения общественного транспорта значительно лучше, чем
+        Google. Выходить из автобуса через одну остановку после переезда
+        Дуная.</para>
+
+        <para>В городе между достопримечательностями расстояния маленькие,
+        поэтому перемещение пешком.</para>
+
+        <figure xml:id="pic_serbia_novi_sad0">
+          <title>Маршрут Нови-Сад</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/010_Marsnut_Novi_Sad.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Обратно я перешёл мост через Дунай ножками, погулял по
+        Петроварадинской крепости и пешком добрался до вокзала (20.000 шагов
+        за день). Можно подъехать автобусами, те же №3 и №9. В середине дня
+        могут быть большие интервалы между скоростными поездами, надо смотреть
+        заранее и планировать прибытие на вокзал, я не посмотрел и долго
+        просидел в ожидании поезда. На вокзале лучше всего ждать на перроне,
+        под навесом. Внутри вокзала только касса, туалет, табло и несколько
+        лавок для сидения. В кассу очередь, есть автомат по продаже билетов на
+        скоростные поезда в переходе на перрон, но он имеет свойство не
+        работать.</para>
+      </section>
+
+      <section>
+        <title>Центр</title>
+
+        <para>Нови-Сад - город туристический, есть указатели на
+        достопримечательности. По некоторым из них ходить нельзя, ведут в
+        тупик.</para>
+
+        <figure xml:id="pic_serbia_novi_sad1">
+          <title>Пошёл по указателям, но дорога перекрыта - стройка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/015_Posel_po_ukazatelam_no_doroga_perekrita_-_strojka.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Воеводина - это северная часть Сербии. Здесь большое влияние
+        венгерской культуры. Нови-Сад был разрушен в середине XIX века в ходе
+        восстания сербов за получение независимости, поэтому дома - не старше
+        этой даты.</para>
+
+        <figure xml:id="pic_serbia_novi_sad2">
+          <title>Площадь Свободы. Сербы молодцы - всегда много лавочек</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/020_Voevodina_eto_severnaa_cast__Serbii.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad3">
+          <title>Мэрия Нового Сада на площади Свободы, по формам повторяет
+          здание какого-то австрийского города</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/030_Meria_Novogo_Sada.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad4">
+          <title>Мэр Нового Сада и сербский писатель Светозар Милетич
+          крестится в центре площади Свободы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/040_Mer_Novogo_Sada_i_serbskij_poet_Svetozar_Miletic.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad5">
+          <title>Крестится Светозар на эту церковь Марии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/050_Krestitsa_Svetozar_na_etu_cerkov__Marii.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad5_1">
+          <title>Церковь Марии внутри</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/090%20church%20marii%20inside.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad5_2">
+          <title>Крыша церкви Марии - венгерская керамика в стиле
+          сецессион</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/095%20roof.jpg" format="jpg"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad6">
+          <title>Рядом с площадью - театр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/060_Radom_s_plosad_u_teatr.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad7">
+          <title>Красивые здания на площади</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/070_Krasivie_zdania_na_plosadi.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad8">
+          <title>Отель слева от церкви Марии</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/080_Otel__sleva_ot_cerkvi_Marii.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>На площади Свободы дедушка играет на интересном музыкальном
+        инструменте - однострунный смычковый, кажется, он называется "гусле".
+        Очень тоскливая мелодия звучала.</para>
+
+        <figure xml:id="pic_serbia_novi_sad9">
+          <title>Гусле</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/100_Gusle.jpg" format="jpg"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Сербский поэт Йован Йованович одно время издавал сатирический
+        журнал "Змай", и это стало его литературным псевдонимом. Известен
+        также как автор стихов для детей, есть переводы на русский. Именем
+        поэта названа коротенькая пешеходная улица, ведущая от площади Свободы
+        к дворцу епископа - Владычанскому двору.</para>
+
+        <figure xml:id="pic_serbia_novi_sad10">
+          <title>Улица Змаj Jовина</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/110_Ulica_Zmaj_Jovina.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad11">
+          <title>По улице Змаj Jовина к Владычанскому двору</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/120_Po_ulice_Zmaj_Jovina_k_Vladicanskomu_dvoru.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad12">
+          <title>Боковые улочки от Змаj Jовина. На куполе - Меркурий, под
+          куполом - банк</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/130_Bokovie_ulocki_ot_Zmaj_Jovina.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Говорят, что дворец епископа строился по проекту Ференца Райхла
+        (который построил также Раjхл Палату в Суботице, <xref
+        linkend="pic_srb_s_12"/>); а другие говорят, что Райхл просто подписал
+        проект, а собственно проектировал Владимир Николич - в общем,
+        политические игры и ничего не понятно. Дворец вышел красивый,
+        выделяется на фоне остальных, тоже красивых, зданий; славится вечерней
+        подсветкой, но я не видел.</para>
+
+        <figure xml:id="pic_serbia_novi_sad13">
+          <title>Епископский дворец Владычанский двор</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/140_Episkopskij_dvorec_Vladicanskij_dvor.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad14">
+          <title>Собор Святого Георгия и дворец епископа</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/150_Sobor_Svatogo_Georgia_i_dvorec_episkopa.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad15">
+          <title>Собор Святого Георгия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/160_Sobor_Svatogo_Georgia.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В соборе Святого Георгия намного темнее, чем в церкви Марии
+        (фотография ниже осветлена телефоном), сильно пахнет ладаном и
+        свечами. Красивый богатый иконостас.</para>
+
+        <figure xml:id="pic_serbia_novi_sad16">
+          <title>Собор Святого Георгия внутри</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/170_Sobor_Svatogo_Georgia_vnutri.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad17">
+          <title>Красиво жить не запретишь - крыша напротив собора
+          Георгия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/180_Krasivo_git__ne_zapretis_.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad18">
+          <title>Старая песня</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/190_Staraa_pesna.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Вернулся от собора Георгия мимо епископата на улицу Змаj, и
+        двинулся в сторону Дунайского парка, от него - на площадь
+        Республики.</para>
+
+        <para>Есть в городе традиция - учебные заведения вывешивают фотографии
+        своих выпускников. Много фотографий, особенно на площади
+        Свободы.</para>
+
+        <figure xml:id="pic_serbia_novi_sad19">
+          <title>Выпускники медицинского училища</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/200_Vipuskniki.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad20">
+          <title>На площади Республики</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/210_Na_plosadi_respubliki.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad21">
+          <title>Король Пётр I Карагеоргиевич на площади Республики смотрит на
+          церковь Георгия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/220_Korol__Petr_I_Karageorgievic_na_plosadi_Respubliki_smotrit_na_cerkov__Georgia.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad22">
+          <title>Сербское нео-барокко, 1903 год - написано на куполе</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/230_Serbskoe_neo-barokko_1903_god_na_kupole.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad23">
+          <title>Как красиво остеклён верхний балкон</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/240_Kak_krasivo_osteklen_verhnij_balkon.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad24">
+          <title>Очень вкусно пахнет из дома колбасок ("кућа" - это дом) на
+          площади Республики</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/250_Ocen__vkusno_pahnet_iz_doma_kolbasok.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Возле площади Республики - Рыбный рынок. "Здесь рыбы нет" (С)
+        "Ералаш". Когда-то была - рыбаки продавали свой улов из Дуная, но
+        сейчас - нет. Рынок не большой по размерам, продуктовый и
+        вещевой.</para>
+
+        <figure xml:id="pic_serbia_novi_sad25">
+          <title>На рыбном рынке рыбы нет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/260_Na_ribnom_rinke_ribi_net.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>От Рыбного рынка пошёл к музею Воеводины. Это, по большей части,
+        археологический музей. Когда приближался, из музея вышел мужчина,
+        вывел велосипед, сел и поехал. Я повернул ко входу в музей, не спеша
+        дошёл до двери, вдруг меня окликает этот мужчина: "Вы хотите посетить
+        музей?" Оказалось, что это кассир. Завёл обратно велосипед, открыл
+        помещение с кассой, продал мне билет за 300 динаров (меньше чем 3
+        евро), потом сел на велосипед и таки уехал. Не всё равно человеку, не
+        поленился вернуться, приятно. В музее посетителей мало, но сам музей
+        сделан красиво и старательно, посмотрел и даже почитал описания. Очень
+        давно была заселена территория, и много интересных находок, начиная с
+        каменного века.</para>
+
+        <figure xml:id="pic_serbia_novi_sad26">
+          <title>Музей Воеводины. Красивое здание</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/270_Muzej_Voevodini.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad27">
+          <title>Экспозиция музея Воеводины - сделано с любовью</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/280_Ekspozicia_muzea_Voevodini.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Известный экспонат - "Рыжая женщина", ей 7000 лет, но как даже в
+        те времена были хорошо раскрыты темы!</para>
+
+        <figure xml:id="pic_serbia_novi_sad28">
+          <title>Рыжая женщина, 7000 лет</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/290_Rigej_gensine_7000_let__no_kak_raskriti_temi.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad29">
+          <title>Повозка бронзового века</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/300_Povozka_bronzovogo_veka.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Похоже, что в IV веке новой эры римские войска здесь знатно
+        отгребли, что даже не растащили дорогие шлемы, а они так и остались
+        лежать в земле, пока случайно не были найдены местными жителями на
+        огородах. Конечно, не "шлем Александра Македонского" (С) Х\ф
+        "Джентльмены удачи", но тоже очень впечатлило.</para>
+
+        <figure xml:id="pic_serbia_novi_sad30">
+          <title>Римские шлемы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/310_Rimskie_slemi.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad31">
+          <title>Самый богатый шлем с камнями</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/320_Samij_bogatij_slem_s_kamnami.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad32">
+          <title>Второй шлем</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/330_Vtoroj_slem.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad33">
+          <title>Третий шлем</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/340_Tretij_slem.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad34">
+          <title>Рояль, просят не музицировать</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/345_Roal_.jpg" format="jpg"
+                         width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad35">
+          <title>Велосипед</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/350_Velosiped.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Есть и несколько карет, вспомнились кареты Лиссабона (<xref
+        linkend="sec_porto_lisbon_kareta"/>).</para>
+
+        <figure xml:id="pic_serbia_novi_sad36">
+          <title>Карета епископа XVIII век</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/360_Kareta_episkopa_XVIII_vek.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad37">
+          <title>Пожарная карета</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/370_Pogarnaa_kareta.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В музее временная выставка, посвящённая основателям Матицы
+        Сербской. В 1826 году в Пеште (ещё без "Буда") сербами было основано
+        общество, целью которого было сбережение сербского культурного
+        наследия в Габсбургской империи. Они собирали книги и произведения
+        искусства, созданные сербами или на сербской земле. В 1864 году
+        коллекцию перевезли из Пешта в Новый Сад, а позже она была расположена
+        в здании, которое сейчас называют Матица Сербска.</para>
+
+        <figure xml:id="pic_serbia_novi_sad38">
+          <title>Традиция выставлять фотографии выпускников ("матуранти") -
+          ещё со времён перемещения Матицы Сербской в Новый Сад</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/380_Nekotorie_iz_gimnazistov_osnovali_Maticu_Serbsku.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad39">
+          <title>Матица Сербска</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/390_Matica_Serbska.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Есть в Новом Саде и Театр Юного Зрителя (ТЮЗ), он находится в
+        здании с надписью "Королю Объединителю" - это Александр I
+        Карагеоргиевич (1888 - 1934), король Югославии.</para>
+
+        <figure xml:id="pic_serbia_novi_sad40">
+          <title>ТЮЗ Александр Объединитель</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/400_TUZ_Aleksandr_Ob_edinitel_.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Выйдя из музея Воеводины, прошёл через Дунайский парк. Хороший
+        зелёный парк с небольшим прудом, много гуляющих, детки уточек
+        кормят... </para>
+
+        <para>Сделал крюк в 700 метров, чтобы подойти к Матице Сербской, и
+        начал вторую часть путешествия - крепость Петраварадин.</para>
+      </section>
+
+      <section>
+        <title>Крепость</title>
+
+        <para>Крепость Петраварадин ("город Петра" с венгерского) расположена
+        на противоположном от Нового Сада берегу Дуная. Здесь Дунай
+        значительно ниже по течению, чем в Будапеште (<xref
+        linkend="sec_hung_budapest_dunaj"/>), но вот как-то по силе и мощи
+        будапештская река впечатляет больше. Дунай в окрестностях Нового Сада
+        течёт с юга на север - излучина. </para>
+
+        <para>Крепость строилась для обороны, в первую очередь, от турков;
+        пережила одно нападение в период постройки (1694), но затем граница
+        отодвинулась сильно южнее, и своё военное предназначение крепость не
+        исполняла ни разу. Тем не менее, построена она по последнему слову
+        тогдашней крепостной науки. Проектировал её сам Себастьен Ле Претр
+        Вобан (1633 - 1707), построенные им во Франции крепости объявлены
+        всемирным наследием ЮНЕСКО (т. е. на их содержание ЮНЕСКО выделяет
+        деньги со взносов), но эта крепость в список не попала. </para>
+
+        <para>Крепость бастионного типа, бастионы соединены куртинами (стена
+        между бастионами) с воротами, куртины прикрыты равелинами (укрепление
+        треугольной формы перед куртиной, ниже неё по уровню - чтобы хорошо
+        простреливалось, если его займёт неприятель), равелины прикрыты
+        следующим, ещё более низким уровнем укреплений... А под этим всем -
+        катакомбы.</para>
+
+        <para>Православным сербам католики отказали в праве поселиться у стен
+        крепости (и иметь возможность в ней быстро укрыться), и они основали
+        город Нови Сад на противоположном берегу реки.</para>
+
+        <figure xml:id="pic_serbia_novi_sad41">
+          <title>Петраварадин</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/500_Petravaradin.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad42">
+          <title>Через мост к крепости Петраварадин</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/510_Cerez_most_k_kreposti_Petravaradin.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad43">
+          <title>Жилая застройка Нового Сада, вид с моста</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/520_Gilaa_zastrojka_Novogo_Sada.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad44">
+          <title>"VOLEM" - значит "любим" на сербском (надпись на
+          сердечке)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/530_Volim_-_znacit_lubim.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad45">
+          <title>К башне с часами</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/540_K_basne_s_casami.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad46">
+          <title>Крепостные тоннели</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/545_Krepostnie_tonneli.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad47">
+          <title>Железнодорожный мост</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/560_Geleznodorognij_most.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad48">
+          <title>Шпили церквей Марии и Георгия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/580_Spili_cerkvej_Marii_i_Georgia.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad49">
+          <title>Часовая стрелка длиннее минутной - чтоб рыбаки с реки видели
+          время</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/590_Casovaa_strelka_dlinnee_minutnoj.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad50">
+          <title>Примерно правильно</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/600_Primerno_pravil_no.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad51">
+          <title>Город красных крыш</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/610_Gorod_krasnih_kris.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad52">
+          <title>Под башней с часами - смотровая площадка (нижний уровень
+          обороны)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/620_Panorama_Novogo_Sada.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad53">
+          <title>Замки҅ верности</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/630_Zamki_vernosti.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Несколько улиц в крепости идут параллельно берегу, но на разных
+        уровнях - крепость на горе. Для связи между улицами - "переулки" в
+        виде лестниц, иногда проходящих сквозь дома.</para>
+
+        <figure xml:id="pic_serbia_novi_sad54">
+          <title>Переулок на склоне горы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/640_Pereulok_na_sklone_gori.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad55">
+          <title>Тяни-толкай К. И. Чуковского или Pushmi-Pullyu Хью Лофтинга о
+          докторе Дулиттле?</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/650_Tani-tolkaj.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad56">
+          <title>Бастион Марии Терезы. Для понимания масштабов - внизу
+          проезжает машина</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/660_Bastion_Marii_Terezi.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad57">
+          <title>Бастион Леопольда. Позиции перед бастионом ниже, чем
+          бастион</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/670_Bastion_Leopol_da.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_serbia_novi_sad58">
+          <title>Ворота Карла VI</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="serbia/novi-sad/680_Vorota_Karla_VI.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Крепость очень большая по площади. Можно присесть в ресторанах
+        возле башни с часами и пообедать, можно посетить музей крепости
+        (историко-археологический) и катакомбы. Решил, что в следующий раз,
+        сейчас ограничился просто прогулкой. В южную часть, как показано на
+        карте с маршрутом, идти не сто҅ит, ничего примечательного, дошёл до
+        крайней стены с воротами - мини-тоннелем, вернулся обратно и побрёл на
+        вокзал. В катакомбы ещё вернусь.</para>
+      </section>
+    </section>
+
+    <section>
       <title>Суботица</title>
 
       <para>В 2026 году православная Пасха выпала на 12 апреля, так что
-      Христос воскрес, Гагарин полетел, а я оказался в сербской Суботице (в
-      прошлом году был в Нууке <xref linkend="sec_denmark_nuuk"/>).</para>
+      Христос воскрес, Гагарин полетел, мы все "воистину поехали", а я
+      оказался в сербской Суботице (в прошлом году был в Нууке <xref
+      linkend="sec_denmark_nuuk"/>).</para>
 
       <para>Самая светлая ночь в году для верующих - пасхальная ночь
       воскресения Христа.</para>
