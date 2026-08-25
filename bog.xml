@@ -33831,9 +33831,15 @@
             </row>
 
             <row>
-              <entry>Гавайи</entry>
+              <entry>Гавайи. Оаху</entry>
 
               <entry>05-15.08.2025</entry>
+            </row>
+
+            <row>
+              <entry>Гавайи. Мауи</entry>
+
+              <entry>04-14.08.2026</entry>
             </row>
 
             <row>
@@ -33857,7 +33863,8 @@
             <row>
               <entry>Сиэтл, Сиэтльщина</entry>
 
-              <entry>июль и август 2025, январь 2026</entry>
+              <entry>июль и август 2025, январь 2026, июль и август
+              2026</entry>
             </row>
 
             <row>
@@ -36645,7 +36652,7 @@
     </section>
 
     <section xml:id="sec_usa_hawaii">
-      <title>Гавайи</title>
+      <title>Гавайи. Оаху</title>
 
       <section>
         <title>Дата и маршрут</title>
@@ -39972,6 +39979,46 @@
     </section>
 
     <section>
+      <title>Гавайи. Мауи</title>
+
+      <section>
+        <title>Маршрут</title>
+
+        <para/>
+      </section>
+
+      <section>
+        <title>Пляжи и еда</title>
+
+        <para/>
+      </section>
+
+      <section>
+        <title>Ботанический сад</title>
+
+        <para/>
+      </section>
+
+      <section>
+        <title>Ферма</title>
+
+        <para/>
+      </section>
+
+      <section>
+        <title>Долина Иао</title>
+
+        <para/>
+      </section>
+
+      <section>
+        <title>Хана</title>
+
+        <para/>
+      </section>
+    </section>
+
+    <section>
       <title>Каньон Антилопы</title>
 
       <section>
@@ -41869,267 +41916,565 @@
       </section>
 
       <section>
-        <title>Гранит Фолс - ретро-авто и гранитный карьер</title>
+        <title>Гранит Фолс</title>
 
-        <para>Поездка была 2 августа 2025 года.</para>
+        <section>
+          <title>Ретро-авто</title>
 
-        <para>Недалеко (по американским меркам) от Сиэтла есть маленький
-        городок Гранит Фолс (Granit Falls). "31 декабря мы с друзьями ходим в
-        баню. Это у нас такая традиция." (С) "Ирония судьбы". А в Гранит Фолс
-        есть традиция в выходной день в начале августа устраивать выставку
-        ретро-автомобилей. Удовольствие владеть ретро-машиной - очень не
-        дешёвое, но достаточно распространённое, и участников оказывается
-        много. Машинка должна быть в идеальном состоянии, покрашена и начищена
-        до блеска. Может быть и не на ходу, но некоторые добираются
-        самостоятельно. Городок маленький, все друг друга знают. Дочка забыла
-        кепку, а солнце было очень жаркое. Обратился к знакомому местному, где
-        купить? Он сказал "Сейчас!", куда-то сбегал, принёс панамку. "Только,"
-        - говорит, - "ценник не отрывай, я её вечером сдам, я
-        договорился".</para>
+          <para>Поездка была 2 августа 2025 года.</para>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_1">
-          <title>Гранит Фолс - карта Гугл</title>
+          <para>Недалеко (по американским меркам) от Сиэтла есть маленький
+          городок Гранит Фолс (Granit Falls). "31 декабря мы с друзьями ходим
+          в баню. Это у нас такая традиция." (С) "Ирония судьбы". А в Гранит
+          Фолс есть традиция в выходной день в начале августа устраивать
+          выставку ретро-автомобилей. Удовольствие владеть ретро-машиной -
+          очень не дешёвое, но достаточно распространённое, и участников
+          оказывается много. Машинка должна быть в идеальном состоянии,
+          покрашена и начищена до блеска. Может быть и не на ходу, но
+          некоторые добираются самостоятельно. Городок маленький, все друг
+          друга знают. Дочка забыла кепку, а солнце было очень жаркое.
+          Обратился к знакомому местному, где купить? Он сказал "Сейчас!",
+          куда-то сбегал, принёс панамку. "Только," - говорит, - "ценник не
+          отрывай, я её вечером сдам, я договорился".</para>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/005_usa_seattle_granit_falls_map.png"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_1">
+            <title>Гранит Фолс - карта Гугл</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_2">
-          <title>Гранит Фолс - выставка ретро-автомобилей</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/005_usa_seattle_granit_falls_map.png"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/040_usa_seattle_granit_falls_old_cars.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_2">
+            <title>Гранит Фолс - выставка ретро-автомобилей</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_3">
-          <title>Блестит, несмотря на почтенный возраст, "Форд" 1930
-          года</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/040_usa_seattle_granit_falls_old_cars.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/010_usa_seattle_granit_falls_old_car_1.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_3">
+            <title>Блестит, несмотря на почтенный возраст, "Форд" 1930
+            года</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_4">
-          <title>Ухоженные и красивые</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/010_usa_seattle_granit_falls_old_car_1.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/020_usa_seattle_granit_falls_old_car_2.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_4">
+            <title>Ухоженные и красивые</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_5">
-          <title>А где задние колёса?</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/020_usa_seattle_granit_falls_old_car_2.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/030_usa_seattle_granit_falls_weels.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_5">
+            <title>А где задние колёса?</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_6">
-          <title>Занижена</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/030_usa_seattle_granit_falls_weels.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/050_usa_seattle_granit_falls_down.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_6">
+            <title>Занижена</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_7">
-          <title>Приподнята</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/050_usa_seattle_granit_falls_down.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/060_usa_seattle_granit_falls_up.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_7">
+            <title>Приподнята</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_8">
-          <title>Медвежонок</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/060_usa_seattle_granit_falls_up.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/070_usa_seattle_granit_falls_bear.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_8">
+            <title>Медвежонок</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_9">
-          <title>Купер как был маленьким, так и не вырос</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/070_usa_seattle_granit_falls_bear.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/080_usa_seattle_granit_falls_cuper_small.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_9">
+            <title>Купер как был маленьким, так и не вырос</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_10">
-          <title>Корыто. В хорошем смысле этого слова</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/080_usa_seattle_granit_falls_cuper_small.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/090_usa_seattle_granit_falls_koryto.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_10">
+            <title>Корыто. В хорошем смысле этого слова</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_11">
-          <title>Неплохо выглядит в 102 года</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/090_usa_seattle_granit_falls_koryto.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/100_usa_seattle_granit_falls_old_car_100.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_11">
+            <title>Неплохо выглядит в 102 года</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_12">
-          <title>Багажник на крыше заполнен</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/100_usa_seattle_granit_falls_old_car_100.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/110_usa_seattle_granit_falls_staff.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_12">
+            <title>Багажник на крыше заполнен</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_13">
-          <title>Комплектация с золотыми колёсами</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/110_usa_seattle_granit_falls_staff.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/120_usa_seattle_granit_falls_gold_set.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_13">
+            <title>Комплектация с золотыми колёсами</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_14">
-          <title>Сел на обогреватель и поехал - во до чего техника
-          дошла!</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/120_usa_seattle_granit_falls_gold_set.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/130_usa_seattle_granit_falls_heater.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_14">
+            <title>Сел на обогреватель и поехал - во до чего техника
+            дошла!</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_15">
-          <title>Год от года декорации меняются</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/130_usa_seattle_granit_falls_heater.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/140_usa_seattle_granit_falls_2024_25.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_15">
+            <title>Год от года декорации меняются</title>
 
-        <para>Кроме выставок, город Гранит Фолс знаменит гранитным карьером.
-        Посетил парк, где его добывали раньше, теперь заброшено и это зона
-        отдыха.</para>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/140_usa_seattle_granit_falls_2024_25.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+        </section>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_16">
-          <title>Характерно для влажных мест штата Вашингтон, самый зелёный
-          штат</title>
+        <section>
+          <title>Гранитный карьер</title>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/200_usa_seattle_granit_falls_wet.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <para>Кроме выставок, город Гранит Фолс знаменит гранитным карьером.
+          Посетил парк, где его добывали раньше, теперь заброшено и это зона
+          отдыха. Добыча гранита ведётся где-то в другом месте, в городе есть
+          небольшой завод, занимающийся распиловкой каменных глыб и
+          производством гранитной плитки; отходы производства местные могут
+          забирать бесплатно, чем они и пользуются. Какое-то время в карьере
+          тренировались пожарные: до сих пор висит трос с одного берег на
+          другой, по которому они передвигались. Есть дикие звери, к местным
+          жителям на участки приходят, например, рыси (tomcat), поэтому
+          домашних животных и птицу надо содержать в защищённых вольерах, но
+          даже это не всегда помогает.</para>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_17">
-          <title>Это рукотворный овраг - здесь велась добыча гранита</title>
+          <figure xml:id="pic_usa_seattle_granit_falls_16">
+            <title>Характерно для влажных мест штата Вашингтон, самый зелёный
+            штат</title>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/205_usa_seattle_granit_falls_river_1.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/200_usa_seattle_granit_falls_wet.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_18">
-          <title>Сейчас сделали место для прогулок, смотровые площадки, даже
-          пляж есть</title>
+          <figure xml:id="pic_usa_seattle_granit_falls_17">
+            <title>Это рукотворный овраг - здесь велась добыча гранита</title>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/210_usa_seattle_granit_falls_river_2.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/205_usa_seattle_granit_falls_river_1.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_19">
-          <title>Вода прозрачная, не холодная, поток мощный, берег скользкий.
-          Знакомая хотела помыть руку, и упала целиком</title>
+          <figure xml:id="pic_usa_seattle_granit_falls_18">
+            <title>Сейчас сделали место для прогулок, смотровые площадки, даже
+            пляж есть</title>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/220_usa_seattle_granit_falls_river_3.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/210_usa_seattle_granit_falls_river_2.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_20">
-          <title>В американском обществе своя атмосфера: "Иисус умер для меня,
-          я живу для него"</title>
+          <para>При добыче гранита изменили рельеф, и пороги на реке стали
+          слишком крутыми для прохода вверх лосося на нерест. Поэтому был
+          построен "лососепровод" - под смотровыми площадками проходит
+          искусственный водоотвод с небольшим уклоном вверх, по которому рыба
+          может подняться против течения.</para>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/230_usa_seattle_granit_falls_writings.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_19">
+            <title>Вода прозрачная, не холодная, поток мощный, берег
+            скользкий. Знакомая хотела помыть руку, и упала целиком</title>
 
-        <figure xml:id="pic_usa_seattle_granit_falls_21">
-          <title>Высоко и глубоко</title>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/220_usa_seattle_granit_falls_river_3.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
 
-          <mediaobject>
-            <imageobject>
-              <imagedata fileref="usa/seattlschina/granitfalls/240_usa_seattle_granit_falls_wall.jpg"
-                         format="PNG" width="750"/>
-            </imageobject>
-          </mediaobject>
-        </figure>
+          <figure xml:id="pic_usa_seattle_granit_falls_20">
+            <title>В американском обществе своя атмосфера: "Иисус умер для
+            меня, я живу для него"</title>
 
-        <para>Спуск и подъём по лесенке, лесенка длинная. Воды обычно больше.
-        Хорошее спокойное место.</para>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/230_usa_seattle_granit_falls_writings.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattle_granit_falls_21">
+            <title>Высоко и глубоко</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/granitfalls/240_usa_seattle_granit_falls_wall.jpg"
+                           format="PNG" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Спуск и подъём по лесенке, лесенка длинная. Воды обычно
+          больше. Хорошее спокойное место.</para>
+        </section>
+
+        <section>
+          <title>Ледяные пещеры</title>
+
+          <para>Поездка была 1 августа 2026 года. Пещеры находятся на севере
+          штата Вашингтон, примерно в получасе езды от города Гранит
+          Фолс.</para>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave0">
+            <title>Ледяные пещеры на карте Гугла</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/005__Ledanie_peseri_na_karte_Gugla_.png"
+                           format="png" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave1">
+            <title>Дорога к пещерам красивая</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/010_Doroga_k_peseram_krasivaa.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Вдоль дороги много мест для кемпингов, и они заполнены.
+          Видели, как на одну из этих площадок заезжал почтовый фургон FedEx -
+          кому-то что-то срочно понадобилось заказать.</para>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave2">
+            <title>Дорога вдоль берега горной реки</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/020_Doroga_vdol__berega_gornoj_reki.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Парковка асфальтированная, достаточно большая. Есть туалет,
+          карта местности, замотанный скотчем ящик для сбора платы за
+          посещение и надпись на нём, что нужно оплатить $5 за визит,
+          отсканировав QR-код. Никакого персонала замечено не было. От
+          парковки до самих пещер около 20 минут пешком, по тропинке, подъёмам
+          и спускам, и по камням. Погода была характерная для самого зелёного
+          штата - то дождь, то солнце; к дождю в штате Вашингтон надо быть
+          готовым всегда.</para>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave3">
+            <title>Через лес по тропинке и деревянным мостикам</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/030_Cerez_les_po_tropinke_i_derevannim_mostikam.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave4">
+            <title>Путаются под ногами слизни, улиток не наблюдалось</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/035_Putautsa_pod_nogami.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Тропинка пересекает горную речку, через которую переброшен
+          алюминиевый мост: доставить тяжёлые детали сложно, поэтому такой
+          выбор материала - секции получились максимально лёгкими. Мост новый.
+          Предыдущий тоже был алюминиевым, но его смыло во время паводка.
+          "Алюминиевые огурцы" (С) В. Цой.</para>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave5">
+            <title>Через алюминиевый мост</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/040_Cerez_aluminievij_most.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave6">
+            <title>Цвет воды в горной реке под алюминиевым мостом</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/050_Cvet_vodi_v_gornoj_reke_pod_aluminievim_mostom.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave7">
+            <title>Водопад виден и слышен издалека</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/060_Vodopad_viden_i_slisen_izdaleka.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave8">
+            <title>Дождь то есть, то нет</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/070_Dogd__to_est__to_net.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>На пути встретился камень с надписью: "Люди погибали за этим
+          местом. Природные условия постоянно меняются. Вы отвечаете за свою
+          безопасность. Вопрос жизни или смерти". </para>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave9">
+            <title>Камень при дороге с надписями</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/080_Kamen__pri_doroge_s_nadpisami.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave20">
+            <title>Зимой здесь сходят лавины - об этом предупреждает жёлтая
+            табличка</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/170_Zimoj_zdes__shodat_lavini.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Пещеры вымыты в снегу талой водой горного водопада. Форма,
+          размер и количество могут отличаться год от года и месяц от
+          месяца.</para>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave10">
+            <title>Ледяные пещеры в августе 2026</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/090_Pesera.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave11">
+            <title>Перед пещерой значительно холоднее, чем в лесу и на
+            парковке</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/100_A_pered_peseroj.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave12">
+            <title>Пещера поближе</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/110_Pesera_poblige.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave13">
+            <title>Снег грязный, почти лёд</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/120_Sneg_graznij__pocti_led.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <para>Вода водопада проходит сквозь камни и течёт перед пещерами
+          небольшими ручейками, приходилось обходить, перебираться и
+          перепрыгивать - было не трудно, но требовало внимания, промочить
+          ноги не хотелось.</para>
+
+          <para>Вокруг - живописная долина.</para>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave14">
+            <title>Небо всё в облаках</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/130_Vidi_vokrug.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave15">
+            <title>Внезапно в тучах возникают оконца</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/133_Vidi_vokrug.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave16">
+            <title>Через оконца сквозь тучи пробивается солнце и освещает горы
+            </title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/135_Vidi_vokrug.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave17">
+            <title>Облака цепляются за вершины</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/140_Tuci_na_gorah.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave18">
+            <title>Ещё один водопад</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/150_Ese_odin_vodopad.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+
+          <figure xml:id="pic_usa_seattlschina_ice_cave19">
+            <title>Насмотрелись, уходим</title>
+
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="usa/seattlschina/ice_caves/160_Nasmotrelis___uhodim.jpg"
+                           format="jpg" width="750"/>
+              </imageobject>
+            </mediaobject>
+          </figure>
+        </section>
       </section>
 
       <section>
@@ -43059,6 +43404,268 @@
 
         <para>Нам повезло, но лучше посещение бронировать, и выезжать
         пораньше.</para>
+      </section>
+
+      <section>
+        <title>Боинг. День открытых дверей</title>
+
+        <para/>
+      </section>
+
+      <section>
+        <title>Эритрейская кухня</title>
+
+        <para>Пока гостил в августе 2026 в штате Вашингтон, был приглашён в
+        гости семьёй из Эритреи - попробовать традиционную кухню и
+        поучаствовать в кофейной церемонии по-эритрейски.</para>
+
+        <figure xml:id="pic_usa_erithrea0">
+          <title>Эритрея на карте от Гугла</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/005__Eritrea_na_karte_ot_Gugla.png"
+                         format="png" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Основные блюда эритрейской кухни:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>мясо ягнёнка - покупают напрямую у фермеров; чаще всего
+            тушат со специями. Специи привозят из Эритреи - груз не тяжёлый, и
+            запрета на ввоз специй в США нет, если это не целые семена,
+            которые можно прорастить</para>
+          </listitem>
+
+          <listitem>
+            <para>чечевица - в приготовленном виде чем-то напомнила кабачковую
+            икру, но остренькая - тоже специи</para>
+          </listitem>
+
+          <listitem>
+            <para>хлебные лепёшки - используются как подложка для остальных
+            блюд</para>
+          </listitem>
+
+          <listitem>
+            <para>брокколи после термообработки, салаты из привычных нам
+            овощей</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Мне, как дикарю, дали столовые приборы, но традиционно едят
+        руками: от хлебной лепёшки отламывается кусочек, и, взяв его пальцами,
+        набираешь в кусочек порцию блюда.</para>
+
+        <para>Мясо едят не каждый день - это, скорее, праздничная еда; в
+        остальном кухня не разнообразная, но выглядит здоровой и полезной;
+        вкусно. Вместо чая популярен напиток на основе гибискуса.</para>
+
+        <figure xml:id="pic_usa_erithrea1">
+          <title>Основные блюда Эритрейской кухни</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/010_Osnovnie_bluda_Eritrejskoj_kuhni.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Гвоздём программы была кофейная церемония.</para>
+
+        <figure xml:id="pic_usa_erithrea2">
+          <title>Кофейная церемония начинается с обжарки кофе</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/020_Kofejnaa_ceremonia_nacinaetsa_s_obgarki_kofe.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Не обжаренные зёрна кофе стараются тоже привезти с родины; в
+        крайнем случае покупают в давно проверенных местах. Для обжарки
+        используется стальная посуда, сваренная кустарным способом (между дном
+        и стенками кривые швы разной толщины); ручка длинная, сделана из
+        алюминия.</para>
+
+        <figure xml:id="pic_usa_erithrea3">
+          <title>Жарим на печке в аутентичной посуде помешивая</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/030_Garim_na_pecke_v_autenticnoj_posude_pomesivaa.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_erithrea4">
+          <title>Посуда стальная, дно приварено кустарным способом, ручка из
+          алюминия</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/040_Posuda_stal_naa__dno_privareno_kustanim_sposobom__rucka_iz_alluminia.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_erithrea5">
+          <title>Свежеобжаренный кофе выкладывается на традиционной подложке -
+          тоже привезена из Эритреи</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/050_Svegeobgarennij_kofe_na_tradicionnoj_poldogke.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_erithrea6">
+          <title>Мелем обычной кофемолкой</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/060_Melem_obicnoj_kofemolkoj.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_erithrea7">
+          <title>Завариваем в специальном сосуде - конечно же привезён из-за
+          моря</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/070_Zavarivaem_v_special_nom_sosude.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_erithrea8">
+          <title>Засыпка кофе в сосуд</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/080_Zasipka_kofe_v_sosud.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_erithrea9">
+          <title>Добавление сушёного имбиря</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/090_Dobavlenie_susennogo_imbira.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_erithrea10">
+          <title>Когда закипел - затыкается фильтром из коровьего
+          волоса</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/100_Kogda_zakipel_zatikaetsa_fil_trom_iz_korov_ego_volosa.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Если проворонить момент закипания, то нужно много-много
+        убирать.</para>
+
+        <figure xml:id="pic_usa_erithrea11">
+          <title>Подаётся с попкорном, печеньем, ягодами и молоком</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/110_Podaetsa_s_popkornom__pecen_em__agodami_i_molokom.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Специально уточнил о попкорне - да, это блюдо знают в Эритрее, и
+        оно для них традиционное. Чаша для попкорна - национальная,
+        заморская.</para>
+
+        <figure xml:id="pic_usa_erithrea12">
+          <title>Пар идёт из кувшина</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/120_Par_idet_iz_kuvsina.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_erithrea13">
+          <title>Традиционные чашки - маленькие, без ручек</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/130_Tradicionnie_caski_-_malen_kie_bez_rucek.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_erithrea14">
+          <title>Фильтр не пускает гущу</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/140_Fil_tr_ne_puskaet_gusu.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_erithrea15">
+          <title>Разлил, свинтус</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/erithrea/150_Razlil__svintus.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Сосуд могут снова залить водой и сварить вторую порцию кофе.
+        Первая порция - ароматная, с сильным непривычным кофейным вкусом.
+        Приготовление кофе в соответствии с описанной процедурой занимает
+        много времени, но хозяйка говорит, что это позволяет ей расслабиться и
+        отдохнуть. Хорошая кофе-машина стоит в доме (чей-то подарок), но ни
+        разу не использовалась.</para>
+      </section>
+
+      <section>
+        <title>Авиашоу</title>
+
+        <para/>
+      </section>
+
+      <section>
+        <title>Редмонд</title>
+
+        <para/>
       </section>
     </section>
 
@@ -51553,6 +52160,1102 @@
 
       <para>Хороший, интересный тур, с красивыми видами всю дорогу, и классной
       природой в точках остановки.</para>
+    </section>
+
+    <section>
+      <title>Боко-Которский залив</title>
+
+      <para>Боко-Которский залив - одно из самых живописных мест Черногории.
+      Море заходит глубоко меж гор, создавая красивые бухты. Вокруг всего
+      залива по берегу идёт дорога; узкая, извилистая, но с хорошим состоянием
+      покрытия. Есть дорога через перевал, на ней - смотровые площадки. Эта
+      дорога называется Ловченский серпантин - из Котора в Цетинье и
+      дальше.</para>
+
+      <note>
+        <para>Черногорцы говорят, что во времена строительства Ловченской
+        дороги (1879-1884), её автор Йосип Сладе был покорен красотой королевы
+        Милены, которая приезжала на стройку, чтобы следить за процессом.
+        Очарование архитектора вылилось в творческом порыве – он проложил
+        участок дороги в виде первой буквы имени королевы – М.</para>
+
+        <para>(С) "Сел и поехал"</para>
+      </note>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_0_1">
+        <title>Вид с Ловченской дороги на Которский залив</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/005_Zaliv_view.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Предлагается много автомобильных туров вокруг залива, но мы
+      выбрали кораблик. Маршрут кораблика зависит, в том числе, от погоды -
+      при сильной волне купание в Голубой пещере невозможно; в нашем случае
+      волна была сильная. Также в Голубую пещеру нет смысла ехать в пасмурный
+      день - ничего голубого там не будет. Подходили ли мы к Херцег-Нови - не
+      помню, возможно, что и "да". В Херцег-Нови оказывался в другой раз,
+      проездом, - город неделю сидел без воды, на заправках не пускали в
+      туалеты; насколько я понял - перерывы в водоснабжении обычны для
+      северного побережья залива.</para>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_0_2">
+        <title>Маршрут на карте Гугла</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/007_map.png"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Стартовая точка морской прогулки - порт Тивата, туда свозят группы
+      на автобусах, и происходит посадка на кораблик. Порт Тивата очень близко
+      к аэродрому.</para>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_0">
+        <title>Кто-то уплывает, а кто-то улетает</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/010_Kto-to_uplivaet__a_kto-to_uletaet.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_1">
+        <title>Боко-Которский залив</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/020_Boka-Kotorskij_zaliv.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_2">
+        <title>Набережная Тивата</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/030_Naberegnaa_Tivata.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>На судне есть буфет, там можно взять чашку кофе и использовать её
+      как реквизит при фотографировании. Также предлагают заказать обед на
+      корабле, когда будет стоянка в Которе, но мы решили пообедать в кафе в
+      старом городе Котора.</para>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_3">
+        <title>Мореплаватель</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/040_Moreplavatel_.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_4">
+        <title>Типичный прогулочный корабль</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/050_Tipicnij_progulocnij_korabl_.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_5">
+        <title>Штурвал</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/060_Sturval.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_6">
+        <title>Поехали (С) Ю. А. Гагарин</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/070_v_put_.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_7">
+        <title>Узкий проход к Перасту</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/080_uzkij_prohod_k_Perastu.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_8">
+        <title>Побережье</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/090_Pobereg_e.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Во времена Югославии подводные лодки стояли в специальных
+      убежищах, выдолбленных в горах залива. Сейчас всё заброшено.</para>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_9">
+        <title>Стоянка подводных лодок</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/100_Stoanka_podvodnih_lodok.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_10">
+        <title>Внутри стоянки подлодок. В конце - просто тупик</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/105_Vnutri_stoanki_podlodok.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>В солнечный день цвет воды - восхитительный!</para>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_11">
+        <title>Море на выходе из базы полдлодок</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/107_More_na_vihode_iz_bazi_poldlodok.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_12">
+        <title>Лентяи на моторе</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/110_Lentai_na_motore.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_13">
+        <title>Купание</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/120_Kupanie.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_14">
+        <title>"Объект типа 'сортир'???" (С) "Бриллиантовая рука"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/130_MG.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_15">
+        <title>Виллы вдоль берегов</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/140_villi_vdol__beregov.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_16">
+        <title>Посёлок у моря</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/150_Poselok_u_mora.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_17">
+        <title>Вид обратно на Тиват</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/160_Obratno_na_Tivat.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_18">
+        <title>Паром Лепетане - Каменяри</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/170_Parom.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_19">
+        <title>Узость Лепетане - Каменяри</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/180_Uzost__Lepetane_-_Kamenari.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Пераст - город художников и других творческих людей. По некоторым
+      статистическим данным - самый маленький по населению город
+      страны.</para>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_20">
+        <title>Пераст</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/200_Perast.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Напротив Пераста - два маленьких островка, ставшие визитными
+      карточками Черногории. Один из островов закрыт для посещения - на нём
+      католический монастырь. Другой - церковь "Богоматерь на скале"; остров
+      полу-искусственного происхождения - построен поверх отмели после того,
+      как два моряка из Пераста в 1452 году нашли на рифе икону Богородицы, и
+      она излечила одного из них от болезни.</para>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_21">
+        <title>Закрытый остров - католический монастырь</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/210_Zakritij_ostrov_-_katoliceskij_monastir_.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_22">
+        <title>Богоматерь на скале</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/220_Bogomater__na_utese.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_23">
+        <title>Швартовка</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/230_Svartovka.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_24">
+        <title>Монастырь, вид со скалы Богоматери</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/240_Monastir__s_utesa_Bogomateri.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_25">
+        <title>Туристы из Пераста, 2021</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/250_Turisti_iz_Perasta.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_25_1">
+        <title>Монастырь в 2024</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/255_Monastir_2024.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_26">
+        <title>Наш кораблик</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/260_Nas_korablik.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_27">
+        <title>Церковь</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/270_Cerkov_.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>В церкви над входом висят венки невест. Если девушка выходит замуж
+      девственницей, то венок чудесным образом никогда не вянет. Свежих венков
+      не видел.</para>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_28">
+        <title>Венки</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/280_Venki.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_29">
+        <title>Музей</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/290_Muzej.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_30">
+        <title>Явка провалена</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/300_Avka_provalena.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Если честно, то с моря островок выглядит значительно поинтереснее,
+      чем когда на нём оказываешься.</para>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_31">
+        <title>Пераст поближе</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/310_Perast_poblige.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_32">
+        <title>И закончился Пераст</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/320_I_zakoncilsa_Perast.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_33">
+        <title>Окраины Котора</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/330_Okraini_Kotora.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_34">
+        <title>Котор</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/340_Kotor.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_35">
+        <title>Котор</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/350_Kotor.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_36">
+        <title>Котор</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/360_Kotor.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_37">
+        <title>Котор</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/370_Kotor.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_38">
+        <title>Котор</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/380_Kotor.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_39">
+        <title>Стены Котора</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/390_Steni_Kotora.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_40">
+        <title>От Котора до Пераста. "Пройденного пути у нас никто не отберёт"
+        (С) В. Конецкий</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/400_Ot_Kotora_do_Perasta.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>В старом городе Котора есть оборонительная стена, идущая по склону
+      горы, и лестница на ней.</para>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_41">
+        <title>Лезть на стену по жаре не стал</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/410_Lezt__na_stenu_po_gare_ne_stal.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_42">
+        <title>Бьют часы на старой башне (С) К\ф "Приключения
+        Электроника"</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/420_Casi_na_staroj_basne.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_43">
+        <title>Старый город Котор</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/430_Starij_gorod_Kotor.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_44">
+        <title>Старая церковь</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/440_Staraa_cerkov_.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_45">
+        <title>Действительно старая</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/450_Dejstvitel_no_staraa.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_46">
+        <title>Ресторан на площади</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/460_Restoran_na_plosadi.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_47">
+        <title>Гоблет</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/470_Goblet.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_48">
+        <title>Чёрный Черногорский</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/480_Cernij_Cernogorskij.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_49">
+        <title>Заповеди</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/490_Zapovedi.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_50">
+        <title>"Ничего своего не отдадим" (С) И.Б. Тито</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/500_1944_Nicego_svoego_ne_otdatim_Tito.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_crna_gora_boka_kotor_51">
+        <title>В ожидании посадки на автобус</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="cernogoria/05_Boka-Kotor/510_V_ogidanii_posadki_na_avtobus.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+    </section>
+
+    <section>
+      <title>Монастырь Острог</title>
+
+      <figure xml:id="pic_cernogorija_monastir0">
+        <title>Буря мглою небо кроет</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/010_Bura_mglou_nebo_kroet.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir1">
+        <title>Подгорица танец Оро</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/020_Podgorica_tanec_Oro.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir2">
+        <title>Новостройки</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/030_Novostrojki.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir3">
+        <title>Храм Христова воскресенья</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/040_Xram_Xristova_voskresen_a.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir4">
+        <title>Мост Миллениум</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/050_Most_Millenium.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir5">
+        <title>Гужевый транспорт</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/055_Gugevij_transport.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir6">
+        <title>Обычная черногорская дорога</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/060_Obicnaa_cernogorskaa_doroga.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir7">
+        <title>А потом поворот</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/070_A_potom_povorot.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir8">
+        <title>Гидроэлектростанция</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/080_Gidroelektrostancia.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir9">
+        <title>Отель над обрывом</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/085_Otel__nad_obrivom.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir10">
+        <title>Кафе в отеле</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/090_Kafe_v_otele.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir11">
+        <title>Бражник</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/100_Bragnik.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir12">
+        <title>Чашка кофе над бездной</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/110_Caska_kofe_nad_bezdnoj.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir13">
+        <title>Генератор</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/120_Generator.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir14">
+        <title>Православни манастир Острог</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/130_Pravoslavni_manastir_Ostrog.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir15">
+        <title>Освящено в монастыре</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/140_Osvaseno_v_monastire.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir16">
+        <title>От монастыря вид на долину</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/150_Ot_monastira_vid_na_dolinu.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir17">
+        <title>Монастырский двор</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/160_Monastirskij_dvor.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir18">
+        <title>Церковь</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/170_Cerkov_.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir19">
+        <title>Крест над обрывом</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/180_Krest_nad_obrivom.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir20">
+        <title>Путь к храму</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/190_Put__k_hramu.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir21">
+        <title>Изображения в пещере</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/210_Izobragenia_v_pesere.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir22">
+        <title>Лоза не должна расти на такой высоте, но чудесным образом
+        растёт</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/220_Loza_ne_dolgna_rasti_na_takoj_visote__no_cudesnim_obrazom_rastet.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir23">
+        <title>Экскурсия в монастыре</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/230_Ekskursia_v_monastire.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir24">
+        <title>Спуск из верхнего монастыря Острог в его нижнюю часть</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/240_Spusk_iz_verhnego_monastira_Ostrog_v_ego_nignuu_cast_.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir25">
+        <title>Указатели</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/242_Ukazateli.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir26">
+        <title>Аллея к церкви святой Троицы</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/245_Allea_k_cerkvi_svatoj_Troici.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir27">
+        <title>Церковь святой Троицы</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/250_Cerkov__svatoj_Troici.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir28">
+        <title>Свечи снаружи</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/260_Sveci_snarugi.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir29">
+        <title>Обереги</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/270_Oberegi.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir30">
+        <title>Монастырские корпуса</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/280_Monastirskie_korpusa.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir31">
+        <title>Этот монастырь называется нижний</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/290_Etot_monastir__nazivaetsa_nignij.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir32">
+        <title>Сытный обед в ресторане под Острогом</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/300_Sitnij_obed_v_restorane_pod_Ostrogom.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir33">
+        <title>Пейзажи на обратном пути</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/310_Pejzagi_na_obratnom_puti.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir34">
+        <title>Бывшая столица - город Цетине</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/320_Bivsaa_stolica_-_gorod_Cetine.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir35">
+        <title>Низзя всем кроме машин митрополии</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/330_Nizza_vsem_krome_masin_mitropolii.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir36">
+        <title>Цетинский монастырь XVIII века из белого камня</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/340_Cetinskij_monastir__XVIII_veka_iz_belogo_kamna.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <figure xml:id="pic_cernogorija_monastir37">
+        <title>Вид от монастыря</title>
+
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sernogoria/06_Monastir_/350_Vid_ot_monastira.jpg"
+                       format="jpg" width="750"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
     </section>
   </chapter>
 
