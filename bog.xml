@@ -6690,7 +6690,7 @@
     <section>
       <title>Копенгаген</title>
 
-      <section>
+      <section xml:id="sec_denmark_cph_1st">
         <title>Первое знакомство</title>
 
         <para>Первый раз я оказался в Копенгагене в трёхдневной командировке,
@@ -42327,7 +42327,7 @@
 
           <para>На пути встретился камень с надписью: "Люди погибали за этим
           местом. Природные условия постоянно меняются. Вы отвечаете за свою
-          безопасность. Вопрос жизни или смерти". </para>
+          безопасность. Вопрос жизни или смерти".</para>
 
           <figure xml:id="pic_usa_seattlschina_ice_cave9">
             <title>Камень при дороге с надписями</title>
@@ -42431,8 +42431,8 @@
           </figure>
 
           <figure xml:id="pic_usa_seattlschina_ice_cave16">
-            <title>Через оконца сквозь тучи пробивается солнце и освещает горы
-            </title>
+            <title>Через оконца сквозь тучи пробивается солнце и освещает
+            горы</title>
 
             <mediaobject>
               <imageobject>
@@ -43409,7 +43409,655 @@
       <section>
         <title>Боинг. День открытых дверей</title>
 
-        <para/>
+        <para>День открытых дверей (Family day, день семьи) проходил на заводе
+        Боинга в Эверетте 16 августа 2026 года.</para>
+
+        <para>В старые добрые времена это мероприятие было ежегодным, но в
+        период COVID и последовавших проблем с авариями самолётов у Боинга
+        была пауза в несколько лет, и традиция возобновилась только в 2026
+        году.</para>
+
+        <para>Я хотел пойти в обычный день в музей Боинга (Boeing Future of
+        Flight), там можно забронировать и экскурсию по цехам; но выдалась
+        возможность увидеть завод в день открытых дверей.</para>
+
+        <para>Вход не свободный - нужно найти работника Боинг, который тебя
+        проведёт через проходную и будет сопровождать в ходе посещение.
+        Экскурсионное обслуживание не предлагалось, но у работников обычно
+        есть что рассказать самим, например, как бывшему директору выплатили
+        $42M компенсации за то, чтобы он взял на себя вину за аварии и ушёл в
+        закат - сильно происшествие отпечаталось в умах сотрудников; многие
+        готовы взять на себя вину за такие деньги, учитывая, что потом тебе
+        ничего не будет, как не было и директору.</para>
+
+        <para>На Боинге очень сильный профсоюз. Периодически устраиваются
+        профсоюзом забастовки, и какие-то плюшки для работников выбиваются. Но
+        в целом за последние годы очень много соцпакета руководство Боинга
+        порезало. Для предприятия характерна неравномерная загрузка
+        контрактами, поэтому случаются большие увольнения персонала, и большие
+        наборы. При увольнении играет роль, как долго ты уже проработал на
+        Боинге - в первую очередь прощаются с недавно пришедшими; качество
+        работы при этом не учитывается. </para>
+
+        <para>Театр начинается с вешалки (С) К. Станиславский, а американское
+        шоу - с парковки. Когда мы приехали, свободных парковок уже не было;
+        покружив минут 10, привёзшая нас работница Боинга запарковалась на
+        запрещающей это делать разметке, повесила в авто знак инвалида и
+        сказала, что надеется - никто машину не утянет (таки да, не утянули).
+        Мораль: приезжать надо пораньше.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing0">
+          <title>Боинг на карте Гугла</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/010__Boing_na_karte_Gugla.png"
+                         format="png" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing1">
+          <title>Стелла Боинга в Эверетте</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/015_Stella_Boinga_v_Everette.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Подразделение Боинга, расположенное в Эверетте, специализируется
+        на широкофюзеляжных самолётах, сейчас выпускаются модели 767, 777 и
+        787. Боинги 787 делает другой завод, но красят их в Эверетте. Раньше
+        строили 747, но он уже снят с производства.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing2">
+          <title>Боинг-787 пригнали для покраски</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/030_787_prignali_dla_pokraski.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing3">
+          <title>Боинг-787 анфас</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/035_787_anfas.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Окраска самолёта - существенный элемент, в том числе отражает
+        принадлежность заказчику. На просторах завода стоял белый Боинг-777X -
+        ничейный, первоначальный заказчик отказался.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing4">
+          <title>Боинг-777X в белом цвете - ничейный</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/040_777X_nicejnij.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing5">
+          <title>Боинг-777X анфас - крылышки загнуты на концах</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/045_777X_anfas.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Раньше выпускались и пассажирские Боинг-767, но сейчас - только
+        грузовые (например, для UPS) или военные транспорты и воздушные
+        топливозаправщики.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing6">
+          <title>Транспортный Боинг-767</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/050_Transportnij_767.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Заявляют, что в Эверетте - самое большое в мире по объёму крытое
+        помещение; это - сборочный цех Боинга.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing7">
+          <title>Сборочные цеха Боинга объединены под одной крышей</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/060_Sborocnie_ceha.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Покрасочный цех - в другом здании, разделяет здания
+        автомагистраль, а соединяет их - мостик со складывающимися перилами.
+        Когда самолёт перегоняют между зданиями, то перила складывают, и он
+        проезжает по мосту над дорогой. Обычно это происходит ночью, и
+        водители могут наблюдать зрелище.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing8_">
+          <title>Мостик со складывающимися перилами на карте Гугла</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/075_%20most-map.png"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing8">
+          <title>Мостик со складывающимися перилами</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/070_Mostik_so_skladivausimisa_perilami.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing9">
+          <title>Боинг-777 в покрасочном цеху</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/080_777_v_pokrasocnom_cehu.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Боинг-777X - очень большой самолёт, а размер места на
+        авиапарковках аэродромов ограничен и стандартизирован; поэтому края
+        крыльев у него складываются, чтобы вписываться в габариты. </para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing10">
+          <title>У Боинг-777 края крыльев складываются</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/090_U_777_kril_a_skladivautsa.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing11">
+          <title>И зад у Боинг-777 - рубленной формы</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/100_I_zad_u_777_rublennoj_formi.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing12">
+          <title>Диаметр турбины Боинг-777X сравним с фюзеляжем
+          Боинг-737</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/110_Diametr_turbini_777X_sravnim_s_fuzelagem_737.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing13">
+          <title>В отличие от Airbus, нос у Боинга - вытянутый</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/120_V_otlicie_ot_Airbasa_nos_u_Boinga_vitanutij.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing14">
+          <title>Всё такое огромное</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/130_Vse_takoe_ogromnoe.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing15">
+          <title>Передняя стойка шасси</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/140_Perednaa_stojka_sassi.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Разобравшись с основными производимыми моделями, пошли
+        осматривать остальную экспозицию. Организация мероприятия была на
+        очень высоком уровне:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>детям для поднятия настроения можно было нарисовать
+            что-нибудь на лице - было много художниц, делающих это, и даже
+            большая очередь двигалась быстро; бесплатно</para>
+          </listitem>
+
+          <listitem>
+            <para>для детей были развлекающие палатки, где они могли рисовать,
+            собирать фанерные самолётики и другими способами познавать мир под
+            руководством инструкторов; тоже всё бесплатно</para>
+          </listitem>
+
+          <listitem>
+            <para>пожарные разрешали посидеть в пожарных машинах и раздавали
+            красные пластмассовые каски (не настоящие)</para>
+          </listitem>
+
+          <listitem>
+            <para>для всех была организована бесплатная раздача фирменных
+            сумок-холодильников Боинг, давали по одной в руки, на руке ставили
+            штампик в виде звёздочки</para>
+          </listitem>
+
+          <listitem>
+            <para>для всех была раздача еды - традиционный хот-дог, в тёплом
+            состоянии; несколько очередей обслуживались одновременно, ждать
+            пришлось не долго. С некоторым трудом нашли сидячие места под
+            навесом для приёма пищи</para>
+          </listitem>
+
+          <listitem>
+            <para>не бесплатные лотки, где продавались вещи с фирменной
+            символикой, мне досталась хлопковая футболка; самые красивые вещи
+            - 100% синтетика</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Учитывая количество людей, всё было организовано очень
+        хорошо.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing16">
+          <title>Выставочная площадка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/150_Vistavocnaa_plosadka.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing17">
+          <title>Раскладушка, для авианосцев</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/160_Raskladuska.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing18">
+          <title>Летающая лодка</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/170_Letausaa_lodka.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В летающую лодку можно было залезть.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing19">
+          <title>Он до сих пор действительно летает. Надпись на красном
+          блокировщике - "убрать перед полётом"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/180_On_do_sih_por_dejstvitel_no_letaet.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing20">
+          <title>Шасси летающей лодки и фонарь задней кабины</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/190_Sassi_letausej_lodki_i_fonar__zadnej_kabini.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing21">
+          <title>Внутри летающей лодки сидения совсем не самолётные</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/200_Vnutri_letausej_lodki_sidenia_sovsem_ne_samoletnie.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing26">
+          <title>Летающая лодка, вид изнутри</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/210_Letausaa_lodka__vid_iznutri.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing27">
+          <title>В летающей лодке можно комфортно спать</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/220_V_letausej_lodke_mogno_komfortno_spat_.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing28">
+          <title>Двое в одной лодке</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/230_Dvoe_v_odnoj_lodke.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing29">
+          <title>Наглядная агитация в лодке</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/240_Nagladnaa_agitacia_v_lodke.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Агитация:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>Американцы всегда будут воевать за свободу</para>
+          </listitem>
+
+          <listitem>
+            <para>Вы девушка с усыпанным звёздами сердцем? Присоединяйтесь к
+            женским отрядам армии США</para>
+          </listitem>
+        </itemizedlist>
+
+        <para>Выбравшись из летающей лодки, подошли к тягачу. Такие тягачи
+        используются ВМФ США - у флота более высокие требования по радиусу
+        разворота, а тягач модульный (передняя и задняя часть), и может
+        изгибаться в повороте (модули соединены подвижно). Представленный
+        экземпляр - в частной собственности, хозяин его купил помодульно
+        задёшево на разных распродажах, и соединял сам.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing30">
+          <title>DRAGON WAGON</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/250_DRAGON_WAGON.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing31">
+          <title>Отстояв очередь, можно бибикнуть</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/260_Otstoav_ocered___mogno_bibiknut_.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing32">
+          <title>На этом самолёте в 1963 году одноглазый пилот совершил
+          кругосветное путешествие (с посадками)</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/270_Na_etom_samolete_v_1963_godu_odnoglazi_pilot_soversil_krugosvetnoe_putesestvie.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing33">
+          <title>Mooney M20C 1962 года постройки</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/280_Mooney_M20C_1962_goda_postrojki.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing34">
+          <title>Румынский IAR-823</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/290_Ruminskij_IAR-823.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>IAR-823 румыны начали выпускать с 1974 года, в 1996 году снят с
+        вооружения в Румынии, но до сих пор используется в других странах,
+        например, в Анголе. Раскрашен в честь румынского аса Второй мировой Di
+        Cesare. Он был увлечён скачками, и надпись переводится как "Come on,
+        girl!" Он сбил 16 самолётов за время войны. А на чьей стороне воевала
+        Румыния во Второй мировой?</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing35">
+          <title>Приборная доска IAR-823</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/295_Pribornaa_doska_IAR-823.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>L-17 NAVION был разработан в 1948 году и преподносился как
+        "семейный самолёт" для лётчиков, вернувшихся с войны. Использовался в
+        войне с Кореей как самолёт для наблюдения и связи, корректировки
+        артиллерии, и перевозки особо важных персон. Генерал Мак-Артур имел
+        такой и даже лично им управлял.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing36">
+          <title>L-17 NAVION</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/300_NAVIon.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing37">
+          <title>Патруль</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/310_Patrul_.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing38">
+          <title>Малая авиация, которой так много в США</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/320_Malaa_aviacia__kotoroj_tak_mnogo_v_SSA.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing39">
+          <title>Можно было посидеть в кабине</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/330_Mogno_bilo_posidet__v_kabine.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing41">
+          <title>Супербыстрая суперлодка, при неаккуратном управлении может
+          летать</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/337_Superbistraa_superlodka.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing42">
+          <title>Кому не интересны самолёты - может поглазеть на
+          машинки</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/338_Komu_ne_interesni_samoleti_-_moget_poglazet__na_masinki.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing43">
+          <title>Много павильонов различной тематики, где с тобой побеседуют
+          волонтёры</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/340_Mnogo_pavil_onov_razlicnoj_tematiki__gde_s_toboj_pobeseduut_volonteri.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing44">
+          <title>Очередь за бесплатными хотдогами, некоторые стоят в
+          подаренных им пожарных касках</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/350_Ocered__za_besplatnimi_hotdogami.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing45">
+          <title>Добыл добычу добытчик</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/360_Dobil_dobicu.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В сопровождении сопровождающего можно было зайти в цеха, но
+        фотографировать в них уже нельзя. Прошли мимо нескольких строящихся
+        Боинг-777X, Боинг-767 (в т.ч. для военных), и вышли на воздух.</para>
+
+        <figure xml:id="pic_usa_seattlschina_boeing46">
+          <title>Рукомойник на авиазаводе должен быть особенным</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/370_Rukomojnik_na_aviazavode_dolgen_bit__osobennim.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing47">
+          <title>Не пустили в этот залезть - шоу закончилось</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/400_Ne_pustili_-_sou_zakoncilos_.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_boeing48">
+          <title>После сборки изделия на верстаке остаются лишние детали (С)
+          закон Мерфи</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/boeing/410_Posle_sborki_izdelia_na_verstake_ostautsa_lisnie_detali_(S)_Merfi.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
       </section>
 
       <section>
@@ -43665,7 +44313,309 @@
       <section>
         <title>Редмонд</title>
 
-        <para/>
+        <para>Поездка была 19 и 22 августа 2026 года. С общественным
+        транспортом в США всё очень печально, но в Редмонд из Сиэтла ходит
+        поезд, который Гугл называет трамваем. Маршрут проходит по красивым
+        местам.</para>
+
+        <figure xml:id="pic_usa_seattlschina_redmond1">
+          <title>Трамвай идёт мимо даунтауна Сиэтла</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/020_Tramvaj_idet_mimo_dauntauna_Sietla.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond0">
+          <title>Трамвай проезжает по мосту через озеро Вашингтон и по острову
+          Мерсер</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/010_V_Redmond_iz_Sietla_hodit_tramvaj.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond2">
+          <title>Трамвай останавливается в Белвью</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/030_Tramvaj_proezgaet_Belav_u.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Конечная остановка - Редмонд; за две остановки до конца, на
+        Redmond Technology, находится штаб-квартира Микрософт в здании №92
+        (Building 92 на указателях). От остановки до штаб-квартиры ведёт
+        пешеходный мостик. Много людей ходят с бирками раба; многие из них
+        несут в руках лаптопы; у некоторых лаптопы открыты и включены, и они
+        на ходу смотрят в экран.</para>
+
+        <figure xml:id="pic_usa_seattlschina_redmond3">
+          <title>Пешеходный мостик перед штаб-квартирой Микрософт</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/040_Pesehodnij_mostik_pered_Mikrosoft.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond4">
+          <title>Под сенью мостика</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/050_Pod_sen_u_mostika.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond5">
+          <title>Мелкомягкие</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/060_Melkomagkie.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Стелла Microsoft - популярное место фотографирования. Дочка
+        решила сфоткаться со своим плюшевым пингвином, проходившие мимо индусы
+        на это посмотрели и почему-то засмеялись.</para>
+
+        <figure xml:id="pic_usa_seattlschina_redmond6">
+          <title>Дочка со своим пингвином</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/070_Docka_so_svoej_igruskoj.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond7">
+          <title>Внутри приёмная, магазин и кафетерий</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/080_Vnutri_priemnaa__magazin_i_kafeterij.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond8">
+          <title>Кофе они делать умеют вкусный, но эспрессо в бумажных
+          стаканчиках</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/090_Kofe_oni_delat__umeut.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond9">
+          <title>В 2025 году праздновали юбилей</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/100_V_proslom_godu_prazdnovali_ubilej.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond10">
+          <title>Юбилейная тематика отражена и в кружках</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/110_Ubilejnaa_tematika_otragena_i_v_krugkah.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond11">
+          <title>Симулятор автогонок</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/115_Simulator_avtogonok.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Можно порулить на симуляторе автогонок, порубиться в x-Box,
+        накупить сувениров. Наверное, за цену этого симулятора можно купить
+        настоящую и ездить с реалистичной графикой; только вот сохраниться
+        нельзя будет.</para>
+
+        <figure xml:id="pic_usa_seattlschina_redmond12">
+          <title>Зона ожидания в приёмной</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/120_Zona_ogidania_v_priemnoj.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond13">
+          <title>Накупился</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/130_Nakupilsa.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Дальше - обратно на трамвай. При въезде в город Редмонд
+        почему-то вспомнилась Дания, с надземным метро и футуристическим
+        дизайном зданий в новых районах (<xref
+        linkend="sec_denmark_cph_1st"/>).</para>
+
+        <figure xml:id="pic_usa_seattlschina_redmond14">
+          <title>Редмонд. По архитектуре напомнило новые районы
+          Копенгагена</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/140_Po_arhitekture_napomnilo_novie_rajoni_Kopengagena.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond14c">
+          <title>А это - Копенгаген</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="denmark/Copenhagen/1st/150_cph_1st_metro_5.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond15">
+          <title>Знак "Редмонд"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/150_Redmond.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>В городе просторные улицы, очень много баров, ресторанов и
+        платных парковок. Можно запакроваться возле какого нибудь банка
+        (например Columbia Bank рядом со знаком "Редмонд") или на плазе возле
+        Trader Joe, тоже не далеко. Возле банка на асфальте нашли чьи-то
+        права, занесли в банк и отдали сотруднице; думаю, что поступили
+        правильно. Улицы чистые, но видели на асфальте в разных местах двух
+        раздавленных крыс. Светофоры на пешеходных переходах ждать приходится
+        долго, но есть переходы, где разрешено пересекать проезжую часть
+        пешком по диагонали - соответствующая разметка, и во все стороны
+        одновременно горит красный.</para>
+
+        <figure xml:id="pic_usa_seattlschina_redmond16">
+          <title>Вкусно поели французских сладостей - кафе напротив знака
+          "Редмонд"</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/160_Vkusno_poeli_francuzskih_sladostej.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond17">
+          <title>Возле трамвайной остановки - большой торговый центр</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/160_Vozle_tramvajnoj_ostanovki_-_bol_soj_torgovij_centr.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond18">
+          <title>В торговом центре всё красиво и ухожено</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/170_V_torgovom_centre_vse_krasivo_i_uhogeno.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond19">
+          <title>Развлекательные площадки и много магазинов</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/180_Razvlekatel_nie_plosadki_i_mnogo_magazinov.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond20">
+          <title>Музыкальная группа готовилась к концерту</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/185_Gotovilis__k_koncertu.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <figure xml:id="pic_usa_seattlschina_redmond21">
+          <title>Отметился</title>
+
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="usa/seattlschina/redmond/190_Otmetilsa.jpg"
+                         format="jpg" width="750"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+
+        <para>Город также славится парками и культурными программами. В день
+        посещения был концерт в парке Marymoor, на всех парковках (а они
+        платные даже в обычные дни) стояли таблички "не для зрителей концерта"
+        - думаю, что на представления лучше ехать трамваем. Много велодорожек,
+        встречаются велосипедисты - город называют велосипедной столицей
+        штата.</para>
+
+        <para>Дочке понравились магазины игрушек - богатый выбор, и много
+        необычного.</para>
       </section>
     </section>
 
